@@ -1,0 +1,281 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A7,1,大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の手荷物および受託手荷物の制限事項は以下の通りです。
+
+* **機内持ち込み手荷物（韓国公式サイトFAQ Q22基準）：** 三辺の合計が200cm以内、30kg以内であれば、条件を満たしていれば数量無制限で無料です。釜山国際ターミナルの出入境審査エリア内では荷物カートの使用ができません。
+* **受託手荷物：** 無料枠はなく、1階の手荷物エリアで重量に応じて料金がかかります：1～20kgは₩10,000、5kg増すごとに₩5,000追加（料金ページ）。受託には「受託手荷物免責同意書」への署名が必要です。なお、本人搭乗時のみ預けることができ、荷物のみの寄託はできません（Q19）。
+* **日本語約款の対照（2020年）：** 預け入れは三辺合計200cm、30kg、持ち込みは150cm、15kg、受託手荷物の賠償上限は1人3万円です。両者の数字が異なるため、公式の現行説明が優先されます。
+* **貴重品・割れ物：** 預ける前にカウンターへ事前告知する必要があり、怠ると賠償が制限される場合があります。自転車、楽器、絵画などの高価品は預け入れ不可で、スイートルーム客室内に置く必要があります（Q20）。
+* **食品・薬材：** 持ち込み可能ですが、下船前に食べ切る必要があります。日本へ持ち込む場合は、日本の検疫・通関規定をご自身でご確認ください（Q21）。
+* **ゴルフバッグ：** 客室への持ち込みは不可で、必ず受託手荷物にする必要があります。出航日の3日前までの事前申請で無料バウチャーが発行されますが、当日の窓口申請の場合は片道 ₩20,000、往復 ₩40,000となります（往復はバウチャー1枚のみ発行）。バウチャーのないバッグは預け入れできません。
+* **自転車：** 客室には置けず、受託となります（折りたたみ式含む）：一般自転車は片道 ₩40,000、折りたたみ式は片道 ₩20,000です。受託免責同意書への署名が必要です。
+* **電池および危険物の制限：**
+  * 内蔵リチウム電池の電動自転車、電動キックボードなどの移動手段は持ち込み禁止です。
+  * 持ち込み制限：内蔵リチウム電池の携帯電子機器、モバイルバッテリー。リチウム電池は100Wh以下、一般電池は160Wh以下、160Wh超は持ち込み禁止、1人最大5個まで。
+  * 船内での充電および電池の使用は禁止されています。電池は機器から取り外して保管し、スーツケースに入れず、手荷物として持ち運ぶか座席の前のポケットに入れてください。
+  * 例外として、移動の不自由な方の電動車椅子などの歩行補助器具は、事前に船会社の承認を得る必要があります。
+
+ソース：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price；https://www.panstarcruise.com/support/notice/313；https://www.panstarcruise.com/support/notice/256（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A7,2,大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪港から釜山までのパンスターミラクル号の手荷物制限に関する情報は以下の通りです。
+
+* **手荷物（FAQ Q22、大阪航路）**：三辺合計200cm以内、30kg以内であれば、条件を満たす限り数量無制限・無料で持ち込み可能です。釜山国際客運ターミナル出入境審査区内では荷物用カートは使用できません。
+* **受託手荷物**：無料枠はありません。1階の手荷物エリアで重量に応じて料金が発生します（1～20kgは片道₩10,000、5kg増加ごとに片道₩5,000追加）。受託の際は「受託手荷物免責同意書」への署名が必要です。
+* **注意事項**：本人が乗船する場合のみ受託可能で、荷物だけの預け入れはできません。貴重品や割れ物は事前にカウンターへ告知してください。自転車、楽器、絵画などの高額品は受託不可であり、スイート客室内に置く必要があります。
+* **日本語約款の対照（2020年修訂・古い情報）**：受託は三辺200cm・30kg、随身（機内持ち込み等）は150cm・15kg、受託手荷物の賠償上限は1人あたり30,000円です。両者の数値が異なる場合は、公式ウェブサイトの現行説明が優先されます。
+* **特殊・大型荷物**：
+  * **ゴルフバッグ**：客室への持ち込み不可。出航日3日前までの事前申請で無料バウチャーが発行されます。当日券売機での申請は片道₩20,000、往復₩40,000（往復でバウチャーは1枚発行）です。
+  * **自転車**：客室内に置けず、受託手荷物となります（折りたたみ式含む）。一般自転車は片道₩40,000、折りたたみ式自転車は片道₩20,000です。
+* **電池・危険物制限**：内蔵リチウム電池の電動自転車や電動キックボードなどのモビリティは持ち込み禁止です。モバイルバッテリー等の携帯電子機器はリチウム電池100Wh以下、一般電池160Wh以下（160Wh超は不可、1人最大5個）で、船内での充電や使用は禁止されています。
+
+来源：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/ ；https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/notice/256（確認日期 2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A8,1,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,False,,,,False,"For the Osaka-Busan ferry (パンスターミラクル号), the required documents and related regulations are as follows:
+
+- **Passport**: A passport is required for ticket pickup and immigration. You cannot pick up your ticket without a passport.
+- **Passport Validity**: The official website states that your international travel passport must have a remaining validity of at least 6 months. Depending on the remaining validity on the day of boarding, you may not be able to exit the country. Actual regulations are subject to each government.
+- **Japanese Visa**: The official website states that sightseeing and visiting purposes allow a visa-free stay of up to 90 days, while other purposes require prior inquiry to the Japanese consulate. (Note: The FAQ does not specify applicable nationalities, as the website is in Korean and presumed to be for Korean travelers. Other nationalities cannot apply this directly and should check with their respective foreign ministries or the Immigration Services Agency of Japan.)
+- **Korean Entry**: According to the announcement on January 6, 2026, when entering Korea via this ship, the concurrent use period of paper arrival cards and electronic arrival (e-Arrival card) is extended until further notice.
+- **Student ID**: Students must present a student ID.
+- **Discount Proof**: Discount proof documents must be submitted on the day of departure when picking up tickets, and failure to bring them may result in additional charges.
+
+Source: https://www.panstarcruise.com/support/faq (Q9, Q10, Q51); https://www.panstar.jp/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A8,2,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,False,,,,False,"For the Osaka–Busan ferry (パンスターミラクル号), the required documents and related regulations are as follows:
+
+- **Passport**: A passport is required for ticket pickup and immigration. You cannot pick up your ticket without a passport.
+- **Passport Validity**: According to FAQ Q10, the official website states that your overseas travel passport must have a remaining validity of at least 6 months. Depending on the remaining validity on the day of boarding, you may not be able to exit the country. Actual regulations are subject to each government's rules.
+- **Japanese Visa**: According to FAQ Q9, the official website states that sightseeing and visiting purposes allow a visa-free stay of up to 90 days; other purposes require prior inquiry to a Japanese consulate. (Note: The FAQ does not specify applicable nationalities, as the website is in Korean and presumed to be for Korean travelers. Other nationalities cannot apply this directly and should check with their respective foreign ministries or the Immigration Services Agency of Japan.)
+- **Korea Entry**: Per the notice on January 6, 2026, when entering South Korea via this ship, the concurrent use period for paper arrival cards and electronic arrival cards (e-Arrival card) is extended until further notice.
+- **Discount Proofs**: Discount proof documents must be handed over on the day of departure when picking up your tickets; failure to bring them may result in additional charges.
+- **Students**: Students must present their student ID.
+
+Source: https://www.panstarcruise.com/support/faq（Q9, Q10, Q51）; https://www.panstar.jp/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A15,1,How much is a ferry ticket from Osaka to Busan?,True,True,ok,,True,,,,,ok,False,,,,False,"The one-way ferry ticket prices from Osaka to Busan on the パンスターミラクル号 are as follows (including two meals: dinner and breakfast; taxes, fuel surcharges, and peak season fees are extra):
+
+- PRESIDENTIAL SUITE: one-way ₩1,200,000 (occupancy: 2)
+- ROYAL SUITE: one-way ₩700,000 (occupancy: 3)
+- BALCONY SUITE: one-way ₩500,000 (occupancy: 2)
+- OCEAN VIEW: one-way ₩250,000 (occupancy: 4)
+- INSIDE CABIN: one-way ₩200,000 (occupancy: 4)
+- GROUP: one-way ₩180,000 (occupancy: 8)
+
+Source: https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）（Confirmation Date: 2026-11-21）
+
+Prices and schedules may change. Please check the latest official announcements.",
+A15,2,How much is a ferry ticket from Osaka to Busan?,True,True,ok,,True,,,,,ok,False,,,,False,"Here are the one-way ticket prices for the ferry from Osaka to Busan on the パンスターミラクル号:
+
+- 總統套房 PRESIDENTIAL SUITE: one-way ₩1,200,000 (occupancy: 2)
+- 皇家套房 ROYAL SUITE: one-way ₩700,000 (occupancy: 3)
+- 陽台套房 BALCONY SUITE: one-way ₩500,000 (occupancy: 2)
+- 海景房 OCEAN VIEW: one-way ₩250,000 (occupancy: 4)
+- 內側房 INSIDE CABIN: one-way ₩200,000 (occupancy: 4)
+- 團體房 GROUP: one-way ₩180,000 (occupancy: 8)
+
+Source: https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Confirmation Date: 2026-11-21）
+
+Prices and schedules may change. Please check the latest official announcements.",
+A16,1,大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の運賃は、以下の通りです。
+
+- 總統套房 PRESIDENTIAL SUITE：片道 ₩1,200,000 / 往復 ₩2,400,000（客室人数：2名）
+- 皇家套房 ROYAL SUITE：片道 ₩700,000 / 往復 ₩1,400,000（客室人数：3名）
+- 陽台套房 BALCONY SUITE：片道 ₩500,000 / 往復 ₩1,000,000（客室人数：2名）
+- 海景房 OCEAN VIEW：片道 ₩250,000 / 往復 ₩500,000（客室人数：4名）
+- 內側房 INSIDE CABIN：片道 ₩200,000 / 往復 ₩400,000（客室人数：4名）
+- 團體房 GROUP：片道 ₩180,000 / 往復 ₩360,000（客室人数：8名）
+
+- 片道運賃には2食（夕食、朝食）が含まれています。税金や燃油サーチャージなどは別途かかります。
+- 4名客室（内側、海景）を1名で予約される場合は、同性の他のお客様と客室を相部屋としてご利用いただきます（1名での独占利用はできません）。2名様以上で独占利用をご希望の場合は、空きベッド1床につき片道 ₩100,000の追加料金がかかります。
+- 日本円の運賃は公式に発表されていません。価格ページには更新日の記載がありません。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A16,2,大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,False,,,,False,"パンスターミラクル号（大阪—釜山航線）の片道および往復運賃（1名あたり）は以下の通りです。大阪発の片道運賃には2食（夕食、朝食）が含まれていますが、税金や燃油附加費などは別途必要となります。
+
+- 總統套房 PRESIDENTIAL SUITE：片道 ₩1,200,000／往復 ₩2,400,000（客室人数：2名）
+- 皇家套房 ROYAL SUITE：片道 ₩700,000／往復 ₩1,400,000（客室人数：3名）
+- 陽台套房 BALCONY SUITE：片道 ₩500,000／往復 ₩1,000,000（客室人数：2名）
+- 海景房 OCEAN VIEW：片道 ₩250,000／往復 ₩500,000（客室人数：4名）
+- 內側房 INSIDE CABIN：片道 ₩200,000／往復 ₩400,000（客室人数：4名）
+- 團體房 GROUP：片道 ₩180,000／往復 ₩360,000（客室人数：8名）
+
+※ 4人部屋（海景房、內側房）を1名で予約される場合は同性の他のお客様と相部屋となり、1名での貸切利用はできません。2名以上で貸切利用を希望される場合、空ベッド1床につき片道 ₩100,000の追加料金がかかります。日本円の運賃は公式に発表されていません。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A17,1,How are cancellation fees calculated for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,False,,,,False,"Cancellation fees for the Osaka–Busan ferry (パンスターミラクル号) are calculated based on two different policies provided by the official website, as the Korean and Japanese official sites show inconsistent rules, and the company has not specified which one applies to tickets purchased in Japan.
+
+- **Korean Official Website Policy (General Tickets):**
+  - From payment until 3 days before departure: Full refund
+  - 2 days before departure: 10% cancellation fee
+  - 1 day before departure: 30% cancellation fee
+  - From departure day up to 2 hours before departure: 50% cancellation fee
+  - From 2 hours before departure onwards: No refund
+  - *Note for Discount Tickets:* First 24 hours after booking, changes or cancellations are free of charge. After 24 hours until 7 days before departure, a 30% fee applies; 6 to 1 day before, 50% fee; no refund on the day of departure.
+- **Japanese Official Website Policy (Passenger Transport Terms, revised 2020-02-15; same writing on Japanese purchase page without date):**
+  - Cancellation fees as a percentage of the fare:
+  - 10 days or more before departure: 10%
+  - 9 to 7 days before departure: 15%
+  - 6 to 1 day before departure: 20%
+  - From the day of departure up to 2 hours before departure: 30%
+  - From 2 hours before departure onwards: No refund
+  - *Company Cancellations:* Full refund if the shipping company cancels or suspends the voyage.
+  - *Procedure:* Cancellations must be made by phone at 06-6614-2516 before departure. Refunds can only be processed at the ticketing location, and you must bring your ID and boat ticket.
+- **Round Trips and Additional Services:**
+  - Round-trip tickets: The outbound trip cannot be canceled alone; the return trip can be partially canceled subject to terms and fees.
+  - Additional services (such as onboard meals): Full refund if canceled 1 day before departure, no refund on the day.
+
+Please confirm the applicable policy with your point of purchase.
+
+Source: https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A17,2,How are cancellation fees calculated for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,False,,,,False,"For the Osaka–Busan ferry (パンスターミラクル号), there are two different cancellation fee policies provided by the official website, as the Korean and Japanese official websites state different rules and the official site does not specify which one applies to tickets purchased in Japan. Please check with your point of purchase.
+
+* **Korean Official Website (General Tickets)**:
+  * From payment until 3 days before departure: Full refund
+  * 2 days before departure: 10% deduction
+  * 1 day before departure: 30% deduction
+  * From departure day up to 2 hours before departure: 50% deduction
+  * From 2 hours before departure onwards: No refund
+  * *Note*: Free change or cancellation within 24 hours of initial booking. Discount tickets follow a different schedule.
+* **Japanese Official Website (Passenger Conditions of Carriage)**:
+  * Cancellation fees as a percentage of the fare:
+  * 10 days or more before departure: 10%
+  * 9 to 7 days before departure: 15%
+  * 6 to 1 day before departure: 20%
+  * From departure day up to 2 hours before departure: 30%
+  * From 2 hours before departure onwards: No refund
+  * *Note*: Full refund if the shipping company cancels or suspends the voyage. Cancellations must be made by phone at 06-6614-2516 before departure, and refunds can only be processed at the ticketing location with ID and the ticket.
+* Round-trip tickets: The outbound portion cannot be canceled separately; the return portion can be partially canceled subject to cancellation fees under the terms.
+* Additional services (such as onboard meals): Full refund up to 1 day before departure, no refund on the day of departure.
+
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.panstarcruise.com/support/faq（Q48） ; https://www.panstar.jp/article/ ; https://www.panstar.jp/ticketpurchase/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A18,1,大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪―釜山航路（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる2つの規定が存在します。
+
+・**韓国公式サイトの規定**（大阪航線一般票）：
+  - 支払い後～出航3日前：全額返金
+  - 出航2日前：10%控除
+  - 出航1日前：30%控除
+  - 出航当日～2時間前：50%控除
+  - 出航2時間前以降：返金不可
+  - 割引票の場合：支払い後24時間以内は無料。支払い24時間後～出航7日前は30%控除、6～1日前は50%控除、当日は返金不可。初めての予約後24時間以内の変更・キャンセルは手数料無料。
+  - 往復票：購入後、往路のみのキャンセルは不可。復路は一部キャンセル可能で約款に基づき手数料がかかる。追加サービス（船内食など）：出航1日前まで全額返金、当日は返金不可。
+
+・**日本語公式サイトの規定**（旅客運送約款）：
+  - 出航10日前以前：10%
+  - 9～7日前：15%
+  - 6～1日前：20%
+  - 当日～2時間前：30%
+  - 2時間前以降：返金不可
+  - 船会社の運休・欠航：全額返金
+  - キャンセルは出航前に電話（06-6614-2516）で行う必要があり、返金は購入窓口のみで身分証明書と乗船券が必要。
+
+両方の数値が一致せず、韓国版の方が寛大な規定となっていますが、公式からどちらが日本での購入に適用されるかの説明はありません。ご購入時の船会社の最新の説明をご確認ください。
+
+ソース：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A18,2,大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪―釜山航路（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる2つの規定が存在します。
+
+・**韓国公式サイト（大阪航線一般票）**
+  - 支払い後～出航3日前：全額返金
+  - 2日前：10%控除
+  - 1日前：30%控除
+  - 出航当日の～2時間前：50%控除
+  - 出航2時間前以降：返金不可
+  - 割引票の場合：支払い24時間後～出航7日前30%控除、6～1日前50%控除、当日返金不可。初回予約後24時間以内の変更・取消は手数料無料。
+  - 往復票：購入後に出航側のみの取消は不可。帰国側は一部取消可能で約款の手数料がかかる。
+  - 船内食などの追加サービス：出航1日前まで全額返金、当日は返金不可。
+
+・**日本語公式サイト（旅客運送約款、2020-02-15改定）**
+  - 取消料（運賃のパーセンテージ）：出航10日前以前10%、9～7日前15%、6～1日前20%、当日～2時間前30%、2時間前以降返金不可。
+  - 船会社の運航休止や取消：全額返金。
+  - 取消手続きは出航前に電話（06-6614-2516）で行う必要があり、返金は購入窓口のみで身分証明書と乗船券が必要。
+
+※2つの数字が一致せず、韓国版のほうが条件が緩くなっています（3日前まで全額返金）。公式には日本での購入にどちらが適用されるかの説明がないため、ご購入時の窓口へご確認ください。
+
+来源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A19,1,Is the Shanghai ferry running now?,True,True,ok,,True,,,,,ok,False,ok,,,False,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+According to the official announcement on December 8, 2025, passenger services on the *鑑真号* (Jian Zen Hao) were temporarily suspended due to a request from the Chinese side stating that the safety of passenger travel between Japan and China could not be ensured. As of November 21, 2026, the official website's operation status page and schedules still list *鑑真号* sailings, but they do not distinguish between passengers and cargo, and there is no official announcement stating that passenger transport has resumed. Please contact Nissin-China International Ferry directly for confirmation.
+
+Source: https://www.shinganjin.com/news/ ; https://www.shinganjin.com/status/?pram=jianzhenhao ; https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A19,2,Is the Shanghai ferry running now?,True,True,ok,,True,,,,,ok,False,ok,,,False,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+According to the official announcement on December 8, 2025, passenger services on the 鑑真号 have been temporarily suspended at the request of the Chinese side, as the safety of travel between Japan and China cannot be ensured for the time being. 
+
+Although the official operation status page and schedules still list voyages for the 鑑真号, they do not distinguish between passengers and cargo, and the official website has not announced the resumption of passenger transportation. Please contact 日中国際フェリー directly for confirmation.
+
+Source: https://www.shinganjin.com/news/ ; https://www.shinganjin.com/status/?pram=jianzhenhao (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A20,1,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,False,ok,,,False,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。官方在 2025 年 12 月 08 日公告暫停旅客服務，再開時間未定；雖然官網的運航狀況與時刻表仍有列出「鑑真号」的船班，但並未區分旅客或貨物，請直接向日中国際フェリー確認是否恢復載客。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A20,2,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,False,ok,,,False,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式に 2025 年 12 月 8 日付で旅客輸送中断の案内が出されており、再開は未定です。なお、公式サイトの運航状況や運航表には「鑑真号」の航次が引き続き掲載されていますが、旅客と貨物の区別や運航再開については明記されていません。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A22,1,大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪から釜山へパンスターミラクル号に乗船する際には、以下の書類や情報が必要です。
+
+* **旅券（パスポート）**：領収証の受け取り（発券）および出国手続きに必須であり、旅券がないと発券できません。また、海外旅行用パスポートの有効残存期間は少なくとも6ヶ月以上必要とされています（乗船当日の残存期間によっては出国できない場合があります）。
+* **予約情報**：予約の際には、氏名、ローマ字氏名、生年月日、旅券番号、連絡先、居住地が必要です。
+* **その他証明書類**：学生の場合は学生証の提示が必要です。また、割引適用証明書がある場合は、出港当日の発券時に提出する必要があります（持参しない場合、追加料金が発生する場合があります）。
+* **ビザ関連**：観光・訪問目的の場合、日本国籍などの条件に応じた規定がありますが、公式FAQには適用国籍についての明記がないため、各国政府や関係機関にご確認ください。
+* **韓国入札書類**：韓国に入国する際、紙の入国カードと電子入国カード（e-Arrival card）の併用期間が延長されています（2026年1月6日時点の公告）。
+
+來源：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstarcruise.com/support/notice/265 ；https://www.panstar.jp/（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A22,2,大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪—釜山（パンスターミラクル号）に乗船する際、以下の書類や情報が必要となります。
+
+- **パスポート**：領事館でのチケット発券および出国・韓国入国手続きに必須です。パスポートがないとチケットを受け取れません。また、海外旅行用パスポートの有効残存期間は少なくとも6ヶ月以上必要とされる場合があります（実際の規定は各国政府によるためご注意ください）。
+- **予約・連絡先情報**：予約の際には、氏名、ローマ字氏名、生年月日、パスポート番号、連絡先、居住住所が必要です。
+- **学生証**：学生割引を適用する場合、出港当日のチケット受取時に学生証の提示が必要です。
+- **割引証明書類**：各種割引を利用する場合、出港当日のチケット受取時に証明書類の提出が必要です。
+- **日本ビザ**：観光および訪問目的の場合は免除される場合がありますが、適用国籍の条件については必ず各国外交部や日本出入国在留管理庁へご確認ください。
+- **韓国入境**：搭乗して韓国に入国する際、紙の入国カードと電子入国（e-Arrival card）が併用されます（別途通知されるまで）。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+
+來源：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/ （確認日期：2026-11-21）",
+A24,1,What is the luggage limit from Osaka to Busan?,True,True,ok,,True,,,ok,,ok,False,,,,False,"Passenger baggage limits on the Osaka to Busan route (Pan Star / パンスターミラクル号) are divided into carry-on and checked luggage:
+
+- Carry-on baggage (FAQ Q22, Osaka route): Within 200cm in total dimensions (length + width + height) and under 30kg. Quantity is unlimited and free of charge if conditions are met. Luggage carts cannot be used inside the immigration examination area at Busan International Passenger Terminal.
+- Checked baggage: There is no free allowance. Fees are charged by weight at the 1st-floor luggage area: 1–20kg is ₩10,000, with an additional ₩5,000 for every extra 5kg. Checking luggage requires signing a ""Checked Baggage Disclaimer.""
+- Only passengers traveling themselves can check luggage; luggage cannot be shipped without boarding (Q19).
+- Valuables and fragile items must be reported to the counter beforehand, otherwise compensation may be limited. High-value items such as bicycles, musical instruments, and paintings cannot be checked and must be kept in the suite cabin (Q20).
+- Food and medicinal materials can be brought, but must be consumed before disembarking; passengers must check Japanese quarantine and customs regulations themselves to bring them into Japan (Q21).
+- Japanese terms and conditions reference (2020): Checked luggage total dimensions 200cm, 30kg; carry-on 150cm, 15kg; checked luggage compensation limit up to 30,000 yen per person. Since both numbers differ, current website explanations prevail.
+
+Source: https://www.panstarcruise.com/support/faq (Q19, Q20, Q21, Q22); https://www.panstarcruise.com/product/osaka/price; https://www.panstar.jp/article/ (Confirmation Date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A24,2,What is the luggage limit from Osaka to Busan?,True,True,ok,,True,,,ok,,ok,False,,,,False,"Passenger luggage limits from Osaka to Busan (on the *パンスターミラクル号*) are as follows:
+
+- **Carry-on luggage (Osaka route):** Within 200 cm (total of three dimensions) and under 30 kg. If conditions are met, the quantity is unlimited and free of charge. Luggage carts cannot be used within the immigration inspection area of Busan International Passenger Terminal.
+- **Checked luggage:** There is no free allowance, and fees are charged by weight at the 1st-floor luggage area: 1–20kg is ₩10,000, with an additional ₩5,000 for every extra 5 kg. Checking luggage requires signing a checked luggage liability waiver. Only passengers actually traveling may check luggage; luggage cannot be shipped without taking the ship.
+
+Source: https://www.panstarcruise.com/support/faq (Q19, Q20, Q21, Q22); https://www.panstarcruise.com/product/osaka/price ; https://www.panstar.jp/article/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
