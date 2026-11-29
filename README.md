@@ -4,7 +4,7 @@
 
 > 日本語版：[README.ja.md](README.ja.md)
 >
-> **狀態（2026-11-22）**：Phase 1 進行中。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證已完成；剩餘：整理文件。多語言回答只部分改善，已決定延後。
+> **狀態（2026-11-30）**：Phase 1 進行中。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證已完成；多語言回答已大幅改善（見下方「已知限制」）。
 
 ## 目錄
 
@@ -96,7 +96,7 @@ LLM 這一步由系統提示詞的規則決定怎麼回答（完整規則與每�
 
 ### 已知限制
 
-- 日文、英文提問目前仍常得到中文內容：加入語言規則後，日英單語題的正文語言正確率約 8/20（原本 0/15），三語合一按鈕約 3/15（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)，其餘已決定延後；設計選項見 [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
+- 日文、英文提問的回答語言：原本幾乎都得到中文（0/15）。把語言規則放到提示詞最前面，並在檢索結果之後再放一次，三處中文範例改成三語各一句後（提示詞 v5.4），日英單語題的正文語言正確率為 20/20（啟發式檢查，樣本小），三語合一按鈕為 14/15。仍有的瑕疵：三語按鈕問上海航線狀態時，會在日文狀態句後多印一句中文版（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)；設計選項見 [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
 - 使用 Gemini 免費層，額度與暫時過載會影響測試（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
 
 ## 問題處理狀態
@@ -104,8 +104,8 @@ LLM 這一步由系統提示詞的規則決定怎麼回答（完整規則與每�
 | 狀態 | 數量 | 項目 |
 |---|---|---|
 | Done | 4 | FKB-002、003、004、012 |
-| Mitigated（已有處置，樣本小） | 5 | FKB-001、007、008、010、013（金額輸出驗證，已接進 Dify） |
-| Open | 3 | FKB-006（模型比較）、009（多語言，延後）、011（測試工具限制） |
+| Mitigated（已有處置，樣本小） | 6 | FKB-001、007、008、009（多語言，v5.4）、010、013（金額輸出驗證，已接進 Dify） |
+| Open | 2 | FKB-006（模型比較）、011（測試工具限制） |
 | In Progress | 1 | FKB-005（回答層測試） |
 
 詳見 [`docs/issues/README.md`](docs/issues/README.md)；數字幻覺的處理層級與實例見 [`docs/hallucination-mitigation-options.md`](docs/hallucination-mitigation-options.md)。
@@ -137,7 +137,7 @@ japan-ferry-kb/
     ├── sources.md                  資料來源與查證紀錄
     ├── coverage-matrix.md          航線 × 主題的資料覆蓋盤點
     ├── hallucination-mitigation-options.md  數字幻覺的處理選項（含本專案實例）
-    ├── multilingual-design-options.md       多語言設計選項（已決定延後）
+    ├── multilingual-design-options.md       多語言設計選項
     ├── issues/                     問題與改善紀錄（Jira 格式，FKB-001～）
     └── assets/
         ├── dify-flow.png              Dify 回答流程圖（一張完整圖，已標註編號）

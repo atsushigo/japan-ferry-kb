@@ -4,7 +4,7 @@
 
 > 中文版：[README.md](README.md)
 >
-> **状況（2026-11-22）**：Phase 1 進行中。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証までが完了。残りは文書の整理。多言語での回答は一部しか改善しておらず、延期しています。
+> **状況（2026-11-30）**：Phase 1 進行中。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証までが完了。多言語での回答も大きく改善しました（下の「既知の制限」を参照）。
 > 問題と対応の経過は、Jira 形式で [`docs/issues/`](docs/issues/README.md) に 1 件ずつ記録しています（各ファイルは中国語、一覧には日本語の概要つき）。
 
 ## 目次
@@ -97,7 +97,7 @@ LLM の段階では、システムプロンプトのルールが回答の仕方�
 
 ### 既知の制限
 
-- 日本語・英語の質問に、中国語中心の回答が返ることがまだあります。言語ルールを加えた結果、日英の単一言語の質問で本文の言語が正しかったのは約 8/20（以前は 0/15）、3 言語を 1 つにしたボタンでは約 3/15 です（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)。残りは延期。設計の選択肢は [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
+- 日本語・英語の質問への回答言語：以前はほぼ中国語で返っていました（0/15）。言語ルールをプロンプトの先頭に置き、検索結果の後にもう一度置き、3 か所の中国語の例文を 3 言語併記に直した結果（プロンプト v5.4）、日英の単一言語の質問で本文の言語が正しかったのは 20/20（簡易チェック・サンプル小）、3 言語を 1 つにしたボタンでは 14/15 でした。残る不具合：3 言語ボタンで上海航路の状況を聞くと、日本語の状況文の後に中国語版が 1 文重複して出ることがあります（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)。設計の選択肢は [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
 - Gemini の無料枠を使っているため、利用上限や一時的な過負荷がテストに影響します（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
 
 ## 問題の対応状況
@@ -105,8 +105,8 @@ LLM の段階では、システムプロンプトのルールが回答の仕方�
 | ステータス | 件数 | 項目 |
 |---|---|---|
 | Done | 4 | FKB-002、003、004、012 |
-| Mitigated（暫定対処済み・サンプル小） | 5 | FKB-001、007、008、010、013（金額の出力検証。Dify に組み込み済み） |
-| Open | 3 | FKB-006（モデル比較）、009（多言語・延期）、011（テストツールの制限） |
+| Mitigated（暫定対処済み・サンプル小） | 6 | FKB-001、007、008、009（多言語・v5.4）、010、013（金額の出力検証。Dify に組み込み済み） |
+| Open | 2 | FKB-006（モデル比較）、011（テストツールの制限） |
 | In Progress | 1 | FKB-005（回答レベルのテスト） |
 
 詳細は [`docs/issues/README.md`](docs/issues/README.md)。数値の誤り（ハルシネーション）への対処レベルと実例は [`docs/hallucination-mitigation-options.md`](docs/hallucination-mitigation-options.md) にあります。
@@ -137,7 +137,7 @@ japan-ferry-kb/
     ├── sources.md                  情報源と調査記録
     ├── coverage-matrix.md          航路 × トピックの情報カバレッジ
     ├── hallucination-mitigation-options.md  数値ハルシネーションへの対処レベル
-    ├── multilingual-design-options.md       多言語設計の選択肢（延期）
+    ├── multilingual-design-options.md       多言語設計の選択肢
     ├── issues/                     問題・改善の記録（Jira 形式、FKB-001〜）
     └── assets/                     図（dify-flow.png は番号つきの回答フロー画面）とグラフ生成スクリプト
 ```

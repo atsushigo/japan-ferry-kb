@@ -14,6 +14,9 @@ do not type the placeholder by hand.
 | v3 | 2026-11-22 | Add rule 10-1: fixed one-line-per-cabin price format, person count after the price. Experiment for [FKB-007](../docs/issues/FKB-007-nondeterministic-price-hallucination.md) | **deployed** (published 2026-11-22); chat-004 A1 x20: 0 wrong prices (FKB-007 mitigated, small sample) |
 | v4 | 2026-11-22 | Rewrite rule 3: any question about a suspended route must open with the status and say the fare does not mean tickets can be bought now. For [FKB-010](../docs/issues/FKB-010-suspension-not-stated-first.md) | **deployed** (published 2026-11-22); chat-005: A10 10/10 status first + not-buyable caveat, A2 10/10 (FKB-010 mitigated) |
 | v5 / v5.1 | 2026-11-22 | v5 (language section, three closing sentences, rule 8 pointer) plus **one line** in rule 5: the closing sentence must use the same language as the answer body (= v5.1). For [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) | **deployed** (v5.1). chat-010: Chinese regression 12/12, closings all Chinese. chat-011/012: language only partly fixed (see section below) |
+| v5.2 | 2026-11-30 | Append a short section **after** the retrieval result: 「輸出前最後檢查：回答語言」 (ja → whole answer in Japanese incl. closing sentence and translate the Chinese content item by item; en → English; multi-language question → Japanese; keep amounts, ship names, cabin names, URLs). One variable only. For [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) | **deployed** (published 2026-11-30). chat-017: ja/en body language 14/20 (was 8/20); chat-018: buttons 11/15 (was 3/15); chat-019/020: Chinese regression 15/15, no violations |
+| v5.3 | 2026-11-30 | Rule 3 status sentence given once per language (zh/ja/en); rule 10-1 price-line labels per language; language rule 3 adds "do not announce which language you chose". For FKB-009 | **deployed**. chat-021/022: ja/en body language 20/20, buttons 13/15, Chinese regression 15/15. Side effects: A26 got the Shanghai sentence once, A27 printed a Chinese duplicate 3/3 |
+| v5.4 | 2026-11-30 | Rule 3: output only the sentence in the answer language, and only for Shanghai questions; tail section: multi-language question → Japanese "even if the first language is Chinese" | **deployed**. chat-025/026: ja/en 20/20, buttons 14/15, Chinese regression 15/15, no wrong-route sentence; Chinese duplicate status sentence remains in A27 (2/3) and A20 (1/20) |
 
 ## 為什麼有這些規則（每條規則的依據）
 
@@ -147,3 +150,36 @@ The line added to rule 5: 「結尾句必須與你的回答正文使用同一種
 
 Reading: v5.1 fixes the closing-sentence defect and partly improves the language of the body, but about 60% of ja/en answers (and about 80% of button answers) are still mostly Chinese. The language check is a heuristic (share of kana or CJK characters), so borderline mixed answers are counted as failures. The model recognises the language (closing sentence 20/20 correct) but the body follows the Chinese retrieval result.
 Untried ideas for later: repeat the language rule after the retrieval result (end of the prompt), or pass the language in the user message. Not done: multilingual work is deferred.
+
+## v5.2 change (deployed 2026-11-30; one variable only)
+
+Append at the very end of the SYSTEM field, **after** the retrieval-result variable chip (the rules above stay unchanged). Publish and confirm 「已發布 幾秒前」.
+
+```text
+# 輸出前最後檢查：回答語言
+上面的檢索結果是繁體中文。先看使用者問題用哪種語言：
+- 日本語 → 整個回答（條列、說明、結尾句）都寫成日本語。把檢索結果的中文內容逐項翻譯，不要貼出中文原文。
+- English → 同上，整個回答寫成英文。
+- 繁體中文 → 用繁體中文。
+- 同一則問題含多種語言 → 用日本語。
+金額、貨幣符號、船名、艙等英文名稱、URL 保持原樣；翻譯不得改變數字與規則。
+```
+
+Rationale: the language rule sat at the top, the Chinese retrieval result at the very end; the model copied the nearest text. Results: [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) (chat-017 to chat-020).
+
+## v5.3 and v5.4 changes (deployed 2026-11-30)
+
+v5.3 (three edits; all are the same kind of fix: a Chinese example or fixed format pulling the answer back to Chinese):
+1. Answer rule 3: replace the Chinese example with one fixed status sentence per language:
+   - 中文：上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+   - 日本語：上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+   - English: Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+   If the Shanghai status changes, change these three sentences together.
+2. Rule 10-1: price-line labels per language (中文 `單程 … 客房人數：N 人`, 日本語 `片道 … 客室人数：N名`, English `one-way … occupancy: N`); order and amount rules unchanged.
+3. Language rule 3: add 「直接開始回答，不要說明你選了哪種語言，也不要寫「使用日本語回答」這類句子。」
+
+v5.4 (two edits):
+1. Answer rule 3, appended: 「只輸出回答語言的那一句，不要同時輸出其他語言版本。這一句只用在與上海航線有關的問題；問題是關於其他航線時，不要加這一句。」
+2. Tail section, multi-language bullet: 「同一則問題含多種語言 → 用日本語（即使第一種語言是中文也一樣），直接開始回答，不要說明選了哪種語言。」
+
+Results and the remaining defect: [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) (chat-021 to chat-028).
