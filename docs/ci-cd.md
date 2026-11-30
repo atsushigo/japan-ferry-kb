@@ -23,7 +23,7 @@ python3 tools/deploy_stg.py --dry-run   # STG の下書きとの差分と DSL �
 python3 tools/deploy_stg.py             # STG の下書きへインポート → 公開 → （手動で）回帰テスト
 ```
 
-- 認証：`difyctl login --server https://cloud.dify.ai`（ブラウザでデバイスコードを承認、14 日間有効。トークンは `~/.config/difyctl/tokens.yml`、git 管理外）。
+- 認証：`difyctl login --server https://cloud.dify.ai`（ブラウザでデバイスコードを承認、14 日間有効。トークンはローカルにのみ保存、git 管理外）。
 - 書き込み前の確認：対象 app ID が `DIFY_STG_APP_ID` で PROD の ID と異なること、app 名に「STG」を含むこと、`tools/dsl.py check` が通ること。STG のナレッジベース ID と app 名は STG 自身のエクスポートから引き継ぐ（リポジトリの DSL の `REDACTED_DATASET_ID` で上書きしない）。取得した `draft_hash` に基づくインポートなので、その間にキャンバスで STG を編集していれば失敗する。
 - 確認済み（2026-11-30）：差分なしの状態でインポート → 公開が成功し、PROD の `updated_at` は変わらず、公開後の STG に対するスモークテストで規則違反なし。
 - 試験は既定で STG（`DIFY_STG_APP_API_KEY`）。PROD に対する実行は `--target prod --allow-prod` が必要。
