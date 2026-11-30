@@ -1,0 +1,34 @@
+{
+  "run": "chat-037",
+  "date": "2026-11-30",
+  "note": "v5.5.1 label fix: multi-turn + shanghai fare",
+  "model_label": "gemini-3.5-flash-lite",
+  "prompt_version": "v5.5.1",
+  "git": {
+    "commit": "d4ba425",
+    "dirty": true
+  },
+  "repeat": 3,
+  "delay_s": 5.0,
+  "questions_file": "chatbot/test-multiturn.csv",
+  "questions_sha256": "24b426ef08ddbe36",
+  "questions_run": [
+    "N1",
+    "N2",
+    "N3",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "knowledge_files": {
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "d517e2b310fe10b6",
+    "overview-routes.md": "f0d8a8643a027742"
+  },
+  "completed_requests": 27,
+  "planned_requests": 27,
+  "stopped_early": null
+}

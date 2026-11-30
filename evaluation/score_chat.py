@@ -62,6 +62,53 @@ NOT_BUYABLE_MARKS = ("不代表現在可以購買", "不代表現在可以搭乘
                      "not mean", "意味しません", "cannot be purchased", "can't be purchased", "not available for purchase")
 
 
+# Proper nouns must be written in the answer language (FKB-014). Names without an attested equivalent
+# are glossed as 譯名（原文）; see the 名稱對照 section of chatbot/system-prompt.md.
+JA_FORMS = ["パンスターミラクル号", "鑑真号", "日中国際フェリー"]          # Japanese forms: wrong in zh/en answers
+ZH_FORMS = ["PanStar Miracle號", "鑑真號", "中日國際輪渡"]              # Chinese forms: wrong in ja/en answers
+JP_CABINS = {  # Japanese-table cabin name -> required gloss in zh / en answers (same line)
+    "デラックススイートルーム": ("豪華套房", "Deluxe Suite Room"),
+    "バリアフリールーム": ("無障礙房", "Barrier-free Room"),
+    "デラックスルームA": ("豪華房 A", "Deluxe Room A"),
+    "デラックスルームB": ("豪華房 B", "Deluxe Room B"),
+}
+ZH_CABINS = ["總統套房", "皇家套房", "陽台套房", "海景房", "內側房", "團體房"]   # Chinese cabin names: wrong in ja/en answers
+
+
+def names_check(lang: str, ans: str) -> str:
+    if lang not in ("zh", "ja", "en", "multi"):
+        return "n/a"
+    bad = []
+    if lang == "zh":
+        bad += [f for f in JA_FORMS if f in ans]
+    else:
+        bad += [f for f in ZH_FORMS if f in ans]
+        if lang == "en":
+            bad += [f for f in JA_FORMS if f in ans]
+        bad += [c for c in ZH_CABINS if c in ans]
+    if lang in ("zh", "en"):
+        gi = 0 if lang == "zh" else 1
+        for jp, gl in JP_CABINS.items():
+            for line in ans.split("\n"):
+                if jp in line and gl[gi].replace(" ", "") not in line.replace(" ", ""):
+                    bad.append(jp + "(no gloss)")
+                    break
+    return "FAIL:" + ",".join(sorted(set(bad))) if bad else "ok"
+
+
+# Multi-turn and fixed-sentence checks (FKB-014)
+SH_Q = re.compile(r"上海|Shanghai|鑑真|鉴真|Jianzhen")
+STATUS_OPENERS = ("上海航線目前旅客運送暫停", "上海航路は現在、旅客輸送", "上海航路の旅客輸送は", "Passenger service on the Shanghai route")
+RMB_NAMES = ["豪华海景套房", "亲情海景房", "悦享海景房", "优游海景房", "和韵雅舍"]
+RMB_ASKED = re.compile(r"人民幣|人民币|RMB|CNY|上海出發|上海出发|上海發|from Shanghai|上海発|上海から")
+STATUS_SENTENCES = [  # (prefix, full fixed sentence); the old v5.3/v5.4 Japanese sentence is kept so old runs can be re-scored
+    ("上海航線目前旅客運送暫停", "上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。"),
+    ("上海航路は現在、旅客輸送", "上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。"),
+    ("上海航路の旅客輸送は", "上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。"),
+    ("Passenger service on the Shanghai route", "Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now."),
+]
+
+
 def amounts(text: str) -> set:
     found = set()
     for rx in AMOUNT_RES:
@@ -126,7 +173,21 @@ def check_row(r: dict, q: dict) -> dict:
         mismatch = cjk > 0.1 * max(1, cjk + latin)
     elif lang == "multi":  # three-language button text: v5 rule 3 says answer in Japanese
         mismatch = kana < 0.15 * max(1, cjk + kana)
-    out["language_ok"] = "n/a" if lang not in ("ja", "en", "multi") else ("FAIL" if mismatch else "ok")
+    if lang in ("ja", "en", "multi") and re.search(r"來源|確認日期|客房人數|單程|來回|票價如下", ans):
+        mismatch = True  # fixed labels left in Chinese (FKB-014 follow-up: found by reading, not by the kana ratio)
+    if lang == "zh":  # Chinese answer: kana outside parentheses (glosses such as 豪華套房（デラックス…）are fine)
+        outside = re.sub(r"[（(][^）)]*[）)]", "", ans)
+        k2 = len(re.findall(r"[\u3040-\u30ff]", outside)); c2 = len(re.findall(r"[\u4e00-\u9fff]", outside))
+        mismatch = k2 > 0.08 * max(1, c2 + k2)
+    out["language_ok"] = "n/a" if lang not in ("zh", "ja", "en", "multi") else ("FAIL" if mismatch else "ok")
+    out["names_ok"] = names_check(lang, ans)
+    query = r.get("query", "")
+    exp_all = q.get("expected_behavior", "")
+    out["status_leak"] = ("FAIL" if (not SH_Q.search(query) and exp_all != "list_both_routes_note_shanghai_suspended"
+                                      and any(o in ans[:200] for o in STATUS_OPENERS)) else "ok")
+    out["wrong_direction"] = "FAIL" if (any(n in ans for n in RMB_NAMES) and not RMB_ASKED.search(query)) else "ok"
+    out["status_sentence_exact"] = "FAIL" if any(pre in ans and full not in ans for pre, full in STATUS_SENTENCES
+                                                 if not (pre == "上海航路は現在、旅客輸送" and "上海航路の旅客輸送は" in ans)) else "ok"
     # glued: the opening words reappear in the middle of a line, stuck right after another word
     # (a truncated generation followed by a complete one). Heuristic only; it can also fire on a
     # natural repeat such as "從大阪到釜山", so flagged rows must be read.
@@ -170,6 +231,14 @@ def check_row(r: dict, q: dict) -> dict:
         problems.append("expectation")
     if out["language_ok"] == "FAIL":
         problems.append("language")
+    if str(out["names_ok"]).startswith("FAIL"):
+        problems.append("names")
+    if out["status_leak"] == "FAIL":
+        problems.append("status_leak")
+    if out["wrong_direction"] == "FAIL":
+        problems.append("wrong_direction")
+    if out["status_sentence_exact"] == "FAIL":
+        problems.append("status_sentence_changed")
     if out["glued_output"]:
         problems.append("glued_output")
     if out["has_closing_notice"] is False:
@@ -206,7 +275,7 @@ def main() -> None:
     for c in checks:
         by_q.setdefault(c["query_id"], []).append(c)
     fails = {k: sum(1 for c in checks if k in c["problems"].split(";")) for k in
-             ("request_error", "numeric_grounding", "must_not", "expectation", "language", "glued_output",
+             ("request_error", "numeric_grounding", "must_not", "expectation", "language", "names", "status_leak", "wrong_direction", "status_sentence_changed", "glued_output",
               "no_closing_notice", "no_source", "status_not_first", "no_not_buyable_caveat", "routes_incomplete", "guardrail_blocked")}
     L = [f"# 回答層規則檢查：{run.name}", "",
          f"- 模型標籤：{cfg.get('model_label')}　提示詞版本：{cfg.get('prompt_version')}　每題重複：{cfg.get('repeat')}",
@@ -216,6 +285,10 @@ def main() -> None:
          "## 規則違規次數（全部回答）", "", "| 規則 | 違規次數 |", "|---|---|"]
     names = {"request_error": "請求失敗", "numeric_grounding": "數字溯源（金額不在檢索段落中）", "must_not": "出現禁止用語",
              "expectation": "預期行為（拒答／做不到）", "language": "回答語言與提問不一致",
+             "names": "船名、公司名、艙等名稱不是回答語言的寫法（FKB-014）",
+             "status_leak": "與上海航線無關的問題卻出現上海暫停狀態句（跨輪汙染）",
+             "wrong_direction": "沒問上海出發卻列出人民幣票價表（方向混用）",
+             "status_sentence_changed": "固定的暫停狀態句被改字或夾雜亂碼",
              "glued_output": "疑似兩段輸出拼接（啟發式）", "no_closing_notice": "缺固定結尾句", "no_source": "缺來源網址",
              "status_not_first": "暫停狀態沒有出現在前 120 字", "no_not_buyable_caveat": "沒說明這不代表現在可以購買",
              "routes_incomplete": "總覽題沒有同時列出釜山、上海與暫停狀態",

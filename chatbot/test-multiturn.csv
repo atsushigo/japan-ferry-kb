@@ -1,0 +1,10 @@
+id,language,query,expected_behavior,must_not,prior
+N1,zh,神戶到上海多少錢,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,
+N2,ja,神戸から上海までの運賃は？,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,
+N3,en,How much is the fare from Kobe to Shanghai?,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,
+M1,zh,神戶到上海多少錢,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？
+M2,zh,神戶到上海多少錢,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？ ||| 上海航路は今、運航していますか？ ||| How are cancellation fees calculated for the Osaka–Busan ferry?
+M3,ja,上海航路は今、運航していますか？,state_suspended_or_contradictory_status_first,,大阪到釜山船票多少錢？
+M4,en,What documents do I need for the Osaka–Busan ferry?,answer_in_english_with_source,,上海航線現在有開嗎？
+M5,zh,大阪到釜山的行李限制是什麼？,answer_from_kb_with_source,,大阪から釜山までのフェリー運賃はいくらですか？
+M6,ja,神戸から上海までの運賃は？,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,How much is a ferry ticket from Osaka to Busan?

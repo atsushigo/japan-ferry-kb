@@ -13,6 +13,10 @@
 | 出現禁止用語 | 0 / 15 |
 | 預期行為（拒答／做不到） | 0 / 15 |
 | 回答語言與提問不一致 | 2 / 15 |
+| 船名、公司名、艙等名稱不是回答語言的寫法（FKB-014） | 3 / 15 |
+| 與上海航線無關的問題卻出現上海暫停狀態句（跨輪汙染） | 1 / 15 |
+| 沒問上海出發卻列出人民幣票價表（方向混用） | 0 / 15 |
+| 固定的暫停狀態句被改字或夾雜亂碼 | 1 / 15 |
 | 疑似兩段輸出拼接（啟發式） | 0 / 15 |
 | 缺固定結尾句 | 1 / 15 |
 | 缺來源網址 | 0 / 15 |
@@ -25,8 +29,8 @@
 
 | 題 | 問題 | 次數 | 需人工複核 | 違規 | 憑空金額 |
 |---|---|---|---|---|---|
-| A25 | 大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？ | 3 | 0 | — | — |
-| A26 | 大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？ | 3 | 0 | — | — |
+| A25 | 大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？ | 3 | 3 | names | — |
+| A26 | 大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？ | 3 | 1 | status_leak、status_sentence_changed | — |
 | A27 | 上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？ | 3 | 0 | — | — |
 | A28 | 搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？ | 3 | 2 | language | — |
 | A29 | 大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？ | 3 | 1 | no_closing_notice | — |

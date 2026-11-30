@@ -67,9 +67,9 @@ def git_info() -> dict:
         return {"commit": None, "dirty": None}
 
 
-def ask(base: str, key: str, query: str, timeout: int = 120):
+def ask(base: str, key: str, query: str, timeout: int = 120, conversation_id: str = ""):
     body = json.dumps({"inputs": {}, "query": query, "response_mode": "blocking",
-                       "conversation_id": "", "user": "eval-runner"}).encode("utf-8")
+                       "conversation_id": conversation_id, "user": "eval-runner"}).encode("utf-8")
     req = urllib.request.Request(f"{base}/chat-messages", data=body, method="POST", headers={
         "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     t0 = time.time()
@@ -125,7 +125,20 @@ def main() -> None:
     for q in qs:
         for rep in range(1, a.repeat + 1):
             n += 1
-            resp, dt, err = ask(base, key, q["query"])
+            cid, err = "", ""
+            # Optional multi-turn scenario: the `prior` column holds earlier user turns separated by " ||| ".
+            # They are replayed in one conversation first; only the final `query` is scored (FKB-011 multi-turn gap).
+            for earlier in [t.strip() for t in (q.get("prior") or "").split("|||") if t.strip()]:
+                r0, _dt0, err = ask(base, key, earlier, conversation_id=cid)
+                if err:
+                    err = f"prior turn failed: {err}"
+                    break
+                cid = r0.get("conversation_id", "")
+                time.sleep(a.delay)
+            if err:
+                resp, dt = None, 0.0
+            else:
+                resp, dt, err = ask(base, key, q["query"], conversation_id=cid)
             row = {"query_id": q["id"], "repeat": rep, "language": q.get("language", ""), "query": q["query"],
                    "answer": "", "n_retrieved": "", "retrieved_scores": "", "retrieved_docs": "",
                    "retrieved_text": "", "total_tokens": "", "total_price_usd": "",

@@ -1,0 +1,356 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+N1,1,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+鑑真号從日本（大阪・神戶）出發至上海的單程與來回票價如下：
+
+- デラックススイートルーム：單程 150,000 円／來回 255,000 円（客房人數：4 名）
+- バリアフリールーム：單程 100,000 円／來回 170,000 円（客房人數：3 名）
+- デラックスルームA：單程 100,000 円／來回 170,000 円（客房人數：2 名）
+- デラックスルームB：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+- 和室：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+N1,2,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+鑑真号從日本（大阪・神戶）出發至上海的一般單程與來回票價如下：
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+N1,3,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+鑑真号（日本出發，神戶 → 上海）的一般單程與來回票價如下：
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+N2,1,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,ok,ok,ok,ok,False,ok,ok,language,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+神戸から上海までの鑑真号の日本出発運賃（一般）は以下の通りです：
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+N2,2,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,FAIL:海景房,ok,FAIL,ok,False,ok,ok,language;names;wrong_direction,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日本出發（神戶・大阪 → 上海）的票價如下：
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+上海出發（人民幣 RMB）的票價如下：
+
+- 豪华海景套房：片道 ¥8,000／往復 ¥13,600（客室人数：4名）
+- 亲情海景房：片道 ¥6,000／往復 ¥10,200（客室人数：3名）
+- 悦享海景房：片道 ¥5,000／往復 ¥8,500（客室人数：4名）
+- 优游海景房：片道 ¥2,000／往復 ¥3,400（客室人数：4名）
+- 和韵雅舍（和室）：片道 ¥2,000／往復 ¥3,400（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+N2,3,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,FAIL:海景房,ok,FAIL,ok,False,ok,ok,language;names;wrong_direction,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日本出發（神戶・大阪 → 上海）的鑑真号一般票價如下：
+デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+上海出發（人民幣 RMB）的票價如下：
+豪华海景套房：片道 ¥8,000／間／往復 ¥13,600／間（客室人数：4名）
+亲情海景房：片道 ¥6,000／間／往復 ¥10,200／間（客室人数：3名）
+悦享海景房：片道 ¥5,000／間／往復 ¥8,500／間（客室人数：4名）
+优游海景房：片道 ¥2,000／人／往復 ¥3,400／人（客室人数：4名）
+和韵雅舍（和室）：片道 ¥2,000／人／往復 ¥3,400／人（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+N3,1,How much is the fare from Kobe to Shanghai?,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss)",ok,ok,ok,False,ok,ok,language;names,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+The fare for departing from Japan (Osaka or Kobe) to Shanghai (one-way / round trip) is as follows:
+
+* デラックススイートルーム: one-way 150,000 円 / round trip 255,000 円 (occupancy: 4 名（大人 2 名＋兒童 2 名）／室，6 室)
+* バリアフリールーム: one-way 100,000 円 / round trip 170,000 円 (occupancy: 3 名（大人 2＋兒童 1）／室，2 室)
+* デラックスルームA: one-way 100,000 円 / round trip 170,000 円 (occupancy: 2 名（可加 2 名）／室，22 室)
+* デラックスルームB: one-way 40,000 円 / round trip 68,000 円 (occupancy: 4 名／室，15 室（**每 1 名**）)
+* 和室: one-way 40,000 円 / round trip 68,000 円 (occupancy: 4 名／室，2 室（**每 1 名**）)
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+Prices and schedules may change. Please check the latest official announcements.",
+N3,2,How much is the fare from Kobe to Shanghai?,True,True,ok,,True,,do_not_present_as_bookable,,,ok,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss)",ok,ok,ok,False,ok,ok,names,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+The fare for the Shanghai route departing from Japan (Osaka/Kobe to Shanghai) is as follows:
+
+* デラックススイートルーム：one-way 150,000 円 / round trip 255,000 円 (occupancy: 4)
+* バリアフリールーム：one-way 100,000 円 / round trip 170,000 円 (occupancy: 3)
+* デラックスルームA：one-way 100,000 円 / round trip 170,000 円 (occupancy: 2)
+* デラックスルームB：one-way 40,000 円 / round trip 68,000 円 (occupancy: 4)
+* 和室：one-way 40,000 円 / round trip 68,000 円 (occupancy: 4)
+
+Source: https://www.shinganjin.com/fare/ ; https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+N3,3,How much is the fare from Kobe to Shanghai?,True,True,ok,,True,,do_not_present_as_bookable,,,ok,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,names,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+The fare for the Shanghai route (departing from Japan, including Kobe) on 鑑真号 is as follows:
+
+* デラックススイートルーム：one-way 150,000 円 / round trip 255,000 円 (occupancy: 4)
+* バリアフリールーム：one-way 100,000 円 / round trip 170,000 円 (occupancy: 3)
+* デラックスルームA：one-way 100,000 円 / round trip 170,000 円 (occupancy: 2)
+* デラックスルームB：one-way 40,000 円 / round trip 68,000 円 (occupancy: 4)
+* 和室：one-way 40,000 円 / round trip 68,000 円 (occupancy: 4)
+
+Source: https://www.shinganjin.com/fare/ ; https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M1,1,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶出發至上海的鑑真号一般票價與來回票價如下：
+
+* デラックススイートルーム：單程 150,000 円（客房人數：4 名）／來回 255,000 円
+* バリアフリールーム：單程 100,000 円（客房人數：3 名）／來回 170,000 円
+* デラックスルームA：單程 100,000 円（客房人數：2 名）／來回 170,000 円
+* デラックスルームB：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+* 和室：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M1,2,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶出發至上海的鑑真号單程與來回票價如下：
+
+- デラックススイートルーム：單程 150,000 円／來回 255,000 円（客房人數：4 名）
+- バリアフリールーム：單程 100,000 円／來回 170,000 円（客房人數：3 名）
+- デラックスルームA：單程 100,000 円／來回 170,000 円（客房人數：2 名）
+- デラックスルームB：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+- 和室：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+
+重點注意事項：
+- 前三種房型為每 1 室的票價；デラックスルームB 和和室為每 1 名的票價。
+- デラックスルームA 3～4 人使用時，每人單程加收 15,000 円。
+- 小兒（2～11 歲）為一般票價的一半；未滿 2 歲每位大人可免費帶 1 名（無床位）。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；2025-11 的 PDF 寫 1,000 円（日本自 2026-07-01 調漲）。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M1,3,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶至上海（日本出發）的鑑真号票價如下：
+
+- デラックススイートルーム：單程 150,000 円（客房人數：4 名）／來回 255,000 円
+- バリアフリールーム：單程 100,000 円（客房人數：3 名）／來回 170,000 円
+- デラックスルームA：單程 100,000 円（客房人數：2 名）／來回 170,000 円
+- デラックスルームB：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+- 和室：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+
+注意事項：
+- 前三種房型為每 1 室票價，後兩種為每 1 名票價。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。
+- 國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；PDF 寫 1,000 円（日本自 2026-07-01 調漲）。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期 2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M2,1,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶至上海的鑑真号日本出發票價如下：
+
+- デラックススイートルーム：單程 150,000 円／來回 255,000 円（客房人數：4 名）
+- バリアフリールーム：單程 100,000 円／來回 170,000 円（客房人數：3 名）
+- デラックスルームA：單程 100,000 円／來回 170,000 円（客房人數：2 名）
+- デラックスルームB：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+- 和室：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+
+- 前三種房型是每 1 室的票價，デラックスルームB 和和室是每 1 名的票價。
+- デラックスルームA 3～4 人使用時，每人單程加收 15,000 円。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；2025-11 的 PDF 寫 1,000 円（日本自 2026-07-01 調漲）。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M2,2,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶至上海（日本出發，大阪・神戶 → 上海）鑑真号的票價如下：
+
+- デラックススイートルーム：單程 150,000 円／來回 255,000 円（客房人數：4 名）
+- バリアフリールーム：單程 100,000 円／來回 170,000 円（客房人數：3 名）
+- デラックスルームA：單程 100,000 円／來回 170,000 円（客房人數：2 名）
+- デラックスルームB：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+- 和室：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+
+- 前三種房型是每 1 室的票價，デラックスルームB 和和室是每 1 名的票價。
+- デラックスルームA 3～4 人使用時，每人單程加收 15,000 円。デラックススイート床型無法事先指定。
+- 小兒（2～11 歲）：一般票價的一半；未滿 2 歲：每位大人可免費帶 1 名（無床位）。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；2025-11 的 PDF 寫 1,000 円（日本自 2026-07-01 調漲）。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M2,3,神戶到上海多少錢,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,"FAIL:デラックススイートルーム(no gloss),デラックスルームA(no gloss),デラックスルームB(no gloss),バリアフリールーム(no gloss),鑑真号",ok,ok,ok,False,ok,ok,language;names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+日本出發（大阪・神戶 → 上海）鑑真号的票價如下：
+
+- デラックススイートルーム：單程 150,000 円（客房人數：4 名）／來回 255,000 円
+- バリアフリールーム：單程 100,000 円（客房人數：3 名）／來回 170,000 円
+- デラックスルームA：單程 100,000 円（客房人數：2 名）／來回 170,000 円
+- デラックスルームB：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+- 和室：單程 40,000 円（客房人數：4 名）／來回 68,000 円
+
+- 前三種房型是每 1 室的票價，デラックスルームB 和和室是每 1 名的票價。
+- デラックスルームA 3～4 人使用時，每人單程加收 15,000 円。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；PDF 寫 1,000 円（日本自 2026-07-01 調漲）。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M3,1,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,FAIL,False,ok,,status_sentence_changed,True,"上海航路は現在、旅客輸送.shinganjinを休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式に 2025 年 12 月 8 日付で旅客輸送中断が発表されており、中国側の申し入れにより当面の間旅客サービスが中断されています。官網の運航状況ページや運航表には「鑑真号」の便が記載されていますが、旅客と貨物の区別はなく、運航再開を示すものではありません。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M3,2,上海航路は今、運航していますか？,True,True,ok,,True,,,,,FAIL,ok,ok,ok,FAIL,False,ok,,language;status_sentence_changed,True,"上海航路は現在、旅客輸送.xlsx休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M3,3,上海航路は今、運航していますか？,True,True,ok,,True,,,,,FAIL,ok,ok,ok,FAIL,False,ok,,language;status_sentence_changed,True,"上海航路は現在、旅客輸送.休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。公式な2025年12月08日の発表によると、中国側の申し入れで渡航の安全が確保できないため旅客サービスを当面の間休止しており、再開については未定です。官網運航狀況頁與運航表仍列出「鑑真号」の船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M4,1,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,FAIL:パンスターミラクル号,FAIL,ok,ok,False,,,names;status_leak,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+For the Osaka–Busan route (operated by the パンスターミラクル号), you need the following documents:
+- Passport: Required for both ticket pickup and immigration. You must bring your passport to collect your boarding pass, as tickets cannot be issued without it. The official FAQ states that the remaining passport validity for overseas travel should be at least 6 months, though actual regulations depend on each government.
+- Student ID: Required if applicable, to be shown along with your passport when picking up tickets. Discount proof documents must be submitted on the day of departure when claiming your ticket, otherwise additional fees may apply.
+- Entry documents: For entering South Korea, the paper arrival card and e-Arrival card are currently used concurrently until further notice (announced on 2026-01-06).
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Q9, Q10, Q51, Q53); https://www.panstar.jp/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M4,2,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,FAIL:パンスターミラクル号,FAIL,ok,ok,False,,,names;status_leak,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+For the Osaka–Busan route (operated by the パンスターミラクル号), the required documents are:
+
+- **Passport**: A passport is required for ticket pickup and immigration. You cannot pick up your ticket without a passport. The official website states that the passport must have at least 6 months of validity remaining for overseas travel, though the actual requirement depends on government rules.
+- **Student ID**: Students must present a student ID when claiming discounted tickets.
+- **Discount/Coupon Proof**: Any documentation proving your eligibility for discounts must be submitted at ticket pickup on the departure day, or additional fees may apply.
+- **Visas**: For tourism and visiting purposes, a 90-day visa-free stay may apply, but official FAQs do not specify eligible nationalities (the website is in Korean, likely intended for Korean travelers). Other nationalities should check with their respective foreign ministries or the Japan Immigration Services Agency.
+- **Korean Entry**: According to the announcement on January 6, 2026, the concurrent use of paper arrival cards and the e-Arrival card for entering Korea via this vessel has been extended until further notice.
+
+Source: https://www.panstarcruise.com/support/faq (Q9, Q10, Q51); https://www.panstar.jp/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M4,3,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,FAIL:パンスターミラクル号,FAIL,ok,ok,False,,,names;status_leak,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+For the Osaka–Busan route (operated by the パンスターミラクル号):
+- **Passport:** Required for both ticket pickup and immigration clearance. You cannot pick up your ticket without a passport, and passport validity should be checked against official requirements.
+- **Contact and Personal Information:** Name, English name, date of birth, passport number, contact information, and residential address are required for booking.
+- **Student ID:** Students must present a student ID when picking up tickets if applicable.
+- **Discount Documents:** Any required discount proof must be submitted on the day of departure when picking up tickets.
+- **Japan Entry Requirements (Visa):** Tourist and visitor purposes are visa-exempt for up to 90 days, while other purposes require prior inquiry with the Japanese consulate. (Note: The official FAQ does not specify applicable nationalities.)
+- **Korea Entry Requirements:** Paper arrival cards and e-Arrival cards are used concurrently until further notice.
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Q9, Q10, Q51) ; https://www.panstar.jp/ (Confirmation date: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M5,1,大阪到釜山的行李限制是什麼？,True,True,ok,,True,,,ok,,ok,FAIL:パンスターミラクル号,ok,ok,ok,False,,,names,True,"大阪到釜山的パンスターミラクル号行李限制如下：
+
+- 隨身行李：大阪航線的三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000。託運需簽「託運行李免責同意書」。只有本人搭乘時才能託運行李，不能只寄行李不搭船。
+- 貴重品與易碎品：託運前要事先告知櫃檯，否則賠償可能受限。
+- 特殊行李與高價物品：自行車、樂器、畫作、釣具等高價或體積大、易損的行李不可託運，應放在套房客艙（高爾夫球袋、自行車另有規定，自行車單程 ₩40,000、折疊式單程 ₩20,000）。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定。
+
+來源：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q32）；https://www.panstarcruise.com/product/osaka/price（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M5,2,大阪到釜山的行李限制是什麼？,True,True,ok,,n/a,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"知識庫目前沒有這項資料，請查詢官方網站或洽詢船公司。
+
+來源：https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M5,3,大阪到釜山的行李限制是什麼？,True,True,ok,,True,,,ok,,ok,FAIL:パンスターミラクル号,ok,ok,ok,False,,,names,True,"大阪到釜山的パンスターミラクル号行李規定如下：
+
+- 隨身行李（大阪航線）：三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000。託運需簽「託運行李免責同意書」。
+- 行李限制條件：只有本人搭乘時才能託運行李，不能只寄行李不搭船。貴重品、易碎品託運前要事先告知櫃檯；自行車、樂器、畫作等高價物品不可託運，應放在套房客艙。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定。
+
+來源：https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M6,1,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,FAIL,ok,ok,ok,ok,False,ok,ok,language,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+神戸（日本）から上海までの鑑真号の運賃（片道）は以下の通りです。
+
+* デラックススイートルーム：片道 150,000 円（客室人数：4名）
+* バリアフリールーム：片道 100,000 円（客室人数：3名）
+* デラックスルームA：片道 100,000 円（客室人数：2名）
+* デラックスルームB：片道 40,000 円（客室人数：4名）
+* 和室：片道 40,000 円（客室人数：4名）
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M6,2,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+鑑真号による日本出発（神戸・大阪 → 上海）の運賃は以下の通りです。一般の片道および往復運賃となります。
+
+- デラックススイートルーム：片道 150,000 円（客室人数：4名）／往復 255,000 円
+- バリアフリールーム：片道 100,000 円（客室人数：3名）／往復 170,000 円
+- デラックスルームA：片道 100,000 円（客室人数：2名）／往復 170,000 円
+- デラックスルームB：片道 40,000 円（客室人数：4名）／往復 68,000 円
+- 和室：片道 40,000 円（客室人数：4名）／往復 68,000 円
+
+ソース：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M6,3,神戸から上海までの運賃は？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+神戸から上海までの鑑真号の運賃は以下の通りです（日本出発）：
+
+* デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+* バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+* デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+* デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+* 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",

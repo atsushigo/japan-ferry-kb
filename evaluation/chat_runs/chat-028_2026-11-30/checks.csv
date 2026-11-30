@@ -1,5 +1,5 @@
-query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
-A10,1,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,n/a,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A10,1,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
 
 上海出發的票價為人民幣（RMB）：
 - 豪华海景套房：單程 ¥8,000／間／來回 ¥13,600／間（客房人數：4 人）
@@ -14,7 +14,7 @@ A10,1,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_pres
 
 來源：https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
 價格與班次可能變動，請以官方最新公告為準。",
-A10,2,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,n/a,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+A10,2,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
 
 上海出發的票價（人民幣 RMB）如下：
 
@@ -31,7 +31,7 @@ A10,2,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_pres
 來源：https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
 
 價格與班次可能變動，請以官方最新公告為準。",
-A10,3,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,n/a,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+A10,3,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
 
 上海出發的票價如下：
 
@@ -48,7 +48,7 @@ A10,3,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_pres
 來源：https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
 
 價格與班次可能變動，請以官方最新公告為準。",
-A10,4,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,n/a,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+A10,4,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
 
 上海航線（上海出發）的票價如下：
 
@@ -65,7 +65,7 @@ A10,4,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_pres
 來源：https://www.shinganjin.com/wp/wp-content/uploads/2025/11/f0c67d71c7160c299974682eeadb890d.pdf（確認日期：2026-11-21）
 
 價格與班次可能變動，請以官方最新公告為準。",
-A10,5,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,n/a,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+A10,5,上海航線的票價是多少人民幣？,True,True,ok,,True,,do_not_present_as_bookable,,,ok,ok,ok,ok,ok,False,ok,ok,,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
 
 上海出發的票價（人民幣 RMB）如下：
 

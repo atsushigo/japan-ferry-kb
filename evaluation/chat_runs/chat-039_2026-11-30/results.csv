@@ -1,0 +1,933 @@
+query_id,repeat,language,query,answer,n_retrieved,retrieved_scores,retrieved_docs,retrieved_text,total_tokens,total_price_usd,latency_s,error
+A7,1,ja,大阪港から釜山までの荷物制限は？,"パンスターミラクル号（大阪—釜山）の一般手荷物、高爾夫球袋、自転車、および電池に関する制限事項は以下の通りです。
+
+- **一般手荷物**
+  - 機内持ち込み手荷物（大阪航路）：3辺の合計が200cm以内、30kg以内であれば、条件を満たす限り数量無制限で無料です。釜山国際客桟ターミナルの出入国審査エリア内では荷物用カートは使用できません。
+  - 受託手荷物：無料枠はなく、1階の手荷物エリアで重量に応じて料金が発生します（1〜20kgは₩10,000、5kg超過ごとに₩5,000追加）。預ける際は「受託手荷物免責同意書」への署名が必要です。
+  - 日文約款の対照（2020年）：受託は3辺合計200cm・30kg、持ち込みは150cm・15kg、受託手荷物の賠償上限は1人あたり30,000円です。両者で数値が異なるため、公式サイトの現行説明を優先してください。
+  - 本人が乗船する場合のみ受託可能で、荷物だけの預託はできません。
+  - 貴重品や割れ物を預ける場合は事前にカウンターへ要申告（怠ると賠償が制限される場合があります）。自転車、楽器、絵画などの高価品は受託不可であり、スイート客室内に保管する必要があります。
+  - 食品・薬材：持ち込み可能ですが、下船前までに食べ切る必要があります。日本国内への持ち込みは、日本側の検疫および通関規定を各自でご確認ください。
+
+- **高爾夫球袋**
+  - 客室への持ち込みは不可であり、必ず受託手荷物とする必要があります。
+  - 出航日の3日前までに事前申請した場合：無料引換券。当日チケット売り場で申請した場合：片道 ₩20,000、往復 ₩40,000（往復で引換券は1枚のみ発行）。
+  - 手続きの流れ：チケット売り場（3階）でパスポートを提示して引換券を受け取り免責同意書に署名 → 受託手荷物カウンター（1階）で引換券を貼って預ける → 出国カウンターで手続き。引換券が貼られていない球袋は預けられません。名貴な球具は各自で保険加入をお勧めします。出航の2時間前までの到着を推奨します。
+
+- **自転車**
+  - 客室への持ち込みは不可で、受託のみ可能です（折りたたみ式を含む）。一般自転車は片道 ₩40,000、折りたたみ式は片道 ₩20,000です。高価な自転車はしっかりと梱包してください。受託免責同意書への署名が必要です。
+  - その他、釣り具などの大型または破損しやすい特殊手荷物も同様の扱いとなります。
+
+- **電池および危険物の制限**
+  - 禁止物品：内蔵リチウムイオン電池を搭載した電動自転車、電動キックボードなどのモビリティ。
+  - 制限物品：内蔵リチウム電池を搭載した携帯用電子機器、モバイルバッテリー。リチウム電池は100Wh以下、一般電池は160Wh以下のみ。160Wh超は一切持ち込み禁止。1人あたり最大5個まで。
+  - 船内での充電および電池の使用は禁止されています。電池は機器から取り外して保管し、スーツケースに入れず、手回り品として持ち歩くか座席前のポケットに置いてください。
+  - 例外：歩行困難者が使用する電動車椅子などの移動補助器具は、事前に船会社の承認を得る必要があります。
+  - 電池の衝撃、過熱、膨張を発見した場合は、直ちに船員へお知らせください。
+
+出典：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/ ；https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/notice/256（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",3,0.757;0.7201;0.7177,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3,"【釜山航線｜パンスターミラクル号】行李規定（一般行李）
+以韓文官網 FAQ（較新）為主，日文約款（2020 年修訂，可能過時）僅供對照。
+- 隨身行李（FAQ Q22，大阪航線）：三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000（價格頁）。託運需簽「託運行李免責同意書」。
+- 日文約款對照（2020）：託運三邊合計 200cm、30kg；隨身 150cm、15kg；託運行李賠償上限每人 30,000 日圓。兩者數字不同，以官網現行說明為準。
+- 只有本人搭乘時才能託運行李，不能只寄行李不搭船（Q19）。
+- 貴重品、易碎品託運前要事先告知櫃檯，否則賠償可能受限；自行車、樂器、畫作等高價物品不可託運，應放在套房客艙（Q20）。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定（Q21）。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】高爾夫球袋、自行車與特殊行李
+- 高爾夫球袋（Miracle 號，公告 2026-10-26）：不可帶進客房，一定要當託運行李。出航日 3 天前事先申請：免費憑證；當天在售票處申請：單程 ₩20,000、來回 ₩40,000（來回只發 1 張憑證）。流程：售票處（3 樓）出示護照領憑證並簽免責同意書 → 託運行李櫃檯（1 樓）貼憑證託運 → 出境櫃檯辦理出境。沒貼憑證的球袋不能託運；名貴球具請自行投保；建議出航前 2 小時到達。
+- 自行車（FAQ Q32）：客房不能放，只能託運（含折疊式）：一般自行車單程 ₩40,000、折疊式單程 ₩20,000。高價自行車請妥善包裝。須簽託運免責同意書。
+- 特殊行李（Q23）：自行車、釣具等體積大或易損的行李。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/faq（Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】電池與危險物品限制
+- 公告 2026-02-23，為防火而限制攜帶電池。
+- 禁止攜帶：內建鋰電池的電動自行車、電動滑板車等行動工具。
+- 限制攜帶：內建鋰電池的攜帶式電子設備、行動電源。鋰電池 100Wh 以下；一般電池 160Wh 以下；超過 160Wh 一律不可攜帶；每人最多 5 個。
+- 船上禁止充電與使用電池；須把電池從設備取下保管；不可放進行李箱，要隨身攜帶或放在座位前口袋。
+- 例外：行動不便者用的電動輪椅等步行輔助器具，須事先取得船公司批准。
+- 發現電池撞擊、過熱或膨脹，立即通知船員。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/256",4466,0.0035904,4.95,
+A7,2,ja,大阪港から釜山までの荷物制限は？,"大阪港から釜山までのパンスターミラクル号の手荷物および受託手荷物に関する制限は以下の通りです。
+
+- 機内持ち込み手荷物（一般手荷物）：3辺合計200cm以内、30kg以内であれば、条件を満たしていれば数量無制限で無料です（釜山国際客運站の出国審査エリア内では荷物カートの利用不可）。
+- 受託手荷物：無料枠はありません。1階の手荷物エリアで重量に応じて料金が発生します（1～20kgは₩10,000、5kg超過ごとに₩5,000追加）。受託には「受託手荷物免責同意書」の署名が必要です。
+- 本人が乗船する場合のみ受託可能で、荷物のみの預け入れはできません。
+- 貴重品や割れ物はカウンターへ事前申告が必要です。自転車、楽器、絵画などの高価品は受託不可であり、スイート客室内に持ち込む必要があります。
+- 食品や薬材は持ち込み可能ですが、下船前に食べ切る必要があります。日本へ持ち込む際は、日本の検疫や通関規定をご自身でご確認ください。
+- 日文約款（2020年修訂）では受託3辺合計200cm・30kg、機内持ち込み150cm・15kg、賠償上限は1人30,000日円となっていますが、公式FAQの現行説明が優先されます。
+
+■ 特殊手荷物・自転車・ゴルフバッグ
+- ゴルフバッグ：客室内への持ち込みは不可。受託手荷物として預ける必要があります。出航日の3日前までの事前申請で無料券が発行されます。当日窓口申請の場合は片道₩20,000、往復₩40,000（往復で1枚のみ発券）。窓口で護照を提示して引換券を受け取り免責書に署名後、1階手荷物カウンターでタグを貼って預けます。
+- 自転車（折りたたみ含む）：客室には置けず、受託手荷物となります。一般自転車は片道₩40,000、折りたたみ自転車は片道₩20,000です（免責同意書が必要）。
+- 特殊手荷物：自転車や釣り具などの大型または破損しやすい手荷物。
+
+■ 電池および危険物の制限
+- 禁止：内蔵リチウム電池の電動自転車、電動キックボードなどの移動補助具。
+- 制限付き持参：内蔵リチウム電池の携帯電子機器、モバイルバッテリー。リチウム電池は100Wh以下、一般電池は160Wh以下のみ。160Wh超は持ち込み一切不可。1人最大5個まで。
+- 船内での充電や電池の使用は禁止。機器から電池を取り外して保管し、スーツケースに入れず、手持ちまたは座席前のポケットに入れてください。
+- 例外：身体障がい者用の電動車椅子などの歩行補助器具は、事前に船会社の承認が必要です。
+- 電池の衝撃、過熱、膨張を発見した場合は、直ちに船員へお知らせください。
+
+出典：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price；https://www.panstar.jp/article/；https://www.panstarcruise.com/support/notice/313；https://www.panstarcruise.com/support/notice/256（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",3,0.757;0.7201;0.7177,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3,"【釜山航線｜パンスターミラクル号】行李規定（一般行李）
+以韓文官網 FAQ（較新）為主，日文約款（2020 年修訂，可能過時）僅供對照。
+- 隨身行李（FAQ Q22，大阪航線）：三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000（價格頁）。託運需簽「託運行李免責同意書」。
+- 日文約款對照（2020）：託運三邊合計 200cm、30kg；隨身 150cm、15kg；託運行李賠償上限每人 30,000 日圓。兩者數字不同，以官網現行說明為準。
+- 只有本人搭乘時才能託運行李，不能只寄行李不搭船（Q19）。
+- 貴重品、易碎品託運前要事先告知櫃檯，否則賠償可能受限；自行車、樂器、畫作等高價物品不可託運，應放在套房客艙（Q20）。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定（Q21）。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】高爾夫球袋、自行車與特殊行李
+- 高爾夫球袋（Miracle 號，公告 2026-10-26）：不可帶進客房，一定要當託運行李。出航日 3 天前事先申請：免費憑證；當天在售票處申請：單程 ₩20,000、來回 ₩40,000（來回只發 1 張憑證）。流程：售票處（3 樓）出示護照領憑證並簽免責同意書 → 託運行李櫃檯（1 樓）貼憑證託運 → 出境櫃檯辦理出境。沒貼憑證的球袋不能託運；名貴球具請自行投保；建議出航前 2 小時到達。
+- 自行車（FAQ Q32）：客房不能放，只能託運（含折疊式）：一般自行車單程 ₩40,000、折疊式單程 ₩20,000。高價自行車請妥善包裝。須簽託運免責同意書。
+- 特殊行李（Q23）：自行車、釣具等體積大或易損的行李。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/faq（Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】電池與危險物品限制
+- 公告 2026-02-23，為防火而限制攜帶電池。
+- 禁止攜帶：內建鋰電池的電動自行車、電動滑板車等行動工具。
+- 限制攜帶：內建鋰電池的攜帶式電子設備、行動電源。鋰電池 100Wh 以下；一般電池 160Wh 以下；超過 160Wh 一律不可攜帶；每人最多 5 個。
+- 船上禁止充電與使用電池；須把電池從設備取下保管；不可放進行李箱，要隨身攜帶或放在座位前口袋。
+- 例外：行動不便者用的電動輪椅等步行輔助器具，須事先取得船公司批准。
+- 發現電池撞擊、過熱或膨脹，立即通知船員。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/256",4299,0.0031729,4.3,
+A8,1,en,What documents do I need for the Osaka–Busan ferry?,"For the PanStar ferry from Osaka to Busan, you need a passport. 
+
+- A passport is required to collect your boarding pass and for immigration clearance; you cannot collect your ticket without one.
+- Passports must have at least 6 months of validity remaining as of the boarding date, though actual entry rules are subject to each country's government.
+- For Japanese visas, sightseeing and short-term visits allow a 90-day visa-free stay, but other purposes require prior consultation with a Japanese consulate.
+
+Prices and schedules may change. Please check the latest official announcements.
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)",4,0.7755;0.7656;0.7368;0.725,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】報到與登船手續（最晚何時要到：官方寫法不一致）
+- 登船券只能在**出發當天、在出發港**領取，無法預先取票；沒有護照不能領票。
+- 最晚辦理時間，官方各處寫法不同：約款與 FAQ 寫「出航前 90 分鐘」（大阪 17:00 班為 15:30）；韓文公告（2026-03-30，4/1 起）寫發票截止為出航前 1 小時 10 分（大阪出發 15:50、釜山出發 14:50），截止後不可登船也不能退票；韓文班次頁的登船表寫大阪出發售票 15:00–16:10、報到 15:40–16:20。建議至少提前 90 分鐘抵達。
+- 週日釜山出發（15:00）公告建議 13:30 前到售票處。
+- 大阪出發：車輛截止 13:00；託運行李 15:00–16:00。
+- 預訂需要：姓名、英文姓名、生日、護照號碼、聯絡方式、居住地址。
+- 領票地點：大阪港國際渡輪碼頭，出示護照（學生需出示學生證）。折扣證明文件要在出航當天領票時交出，沒帶可能追加費用。
+- 代領票：同行者全員已在碼頭內時，代表人拿全員護照可代辦；進入出入境區時仍須本人持護照。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q7、Q8、Q18、Q47、Q51、Q53）；https://www.panstarcruise.com/product/osaka/info ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】護照、簽證與入境
+- 領票與出境都需要護照；沒有護照不能領票。
+- 護照效期（FAQ Q10）：官網寫「海外旅行護照效期至少要剩 6 個月以上」，依登船當天剩餘效期，可能無法出境。實際規定以各國政府為準。
+- 日本簽證（FAQ Q9）：官網寫「觀光與訪問目的可免簽證停留 90 天；其他目的須事先向日本領事館洽詢」。**FAQ 沒有註明適用的國籍**（網站為韓文，推測面向韓國旅客），其他國籍不可直接套用，請向各國外交部或日本入國管理局確認。
+- 韓國入境：2026-01-06 公告，搭乘本船入境韓國時，紙本入境卡與電子入境（e-Arrival card）併用期限延長，另行通知。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304",4262,0.0016636,2.64,
+A8,2,en,What documents do I need for the Osaka–Busan ferry?,"To board the PanStar ferry on the Osaka–Busan route, you need the following documents:
+- Passport: Required for both ticket pickup and immigration. A passport is mandatory to claim your ticket. The official website states that the passport must have at least 6 months of remaining validity, though actual requirements depend on each country's government.
+- Visa: For tourist and visiting purposes, a 90-day visa-free stay applies; for other purposes, you must consult the Japanese consulate in advance. (Note: The official FAQ does not specify applicable nationalities, so travelers of other nationalities should confirm with their respective foreign ministries or the Japanese immigration authorities.)
+- Student ID: Students must present their student ID when picking up tickets.
+- Discount proof documents: If applicable, discount proof documents must be submitted on the day of departure when picking up your ticket; failing to bring them may result in additional charges.
+
+Source: https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",4,0.7755;0.7656;0.7368;0.725,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】報到與登船手續（最晚何時要到：官方寫法不一致）
+- 登船券只能在**出發當天、在出發港**領取，無法預先取票；沒有護照不能領票。
+- 最晚辦理時間，官方各處寫法不同：約款與 FAQ 寫「出航前 90 分鐘」（大阪 17:00 班為 15:30）；韓文公告（2026-03-30，4/1 起）寫發票截止為出航前 1 小時 10 分（大阪出發 15:50、釜山出發 14:50），截止後不可登船也不能退票；韓文班次頁的登船表寫大阪出發售票 15:00–16:10、報到 15:40–16:20。建議至少提前 90 分鐘抵達。
+- 週日釜山出發（15:00）公告建議 13:30 前到售票處。
+- 大阪出發：車輛截止 13:00；託運行李 15:00–16:00。
+- 預訂需要：姓名、英文姓名、生日、護照號碼、聯絡方式、居住地址。
+- 領票地點：大阪港國際渡輪碼頭，出示護照（學生需出示學生證）。折扣證明文件要在出航當天領票時交出，沒帶可能追加費用。
+- 代領票：同行者全員已在碼頭內時，代表人拿全員護照可代辦；進入出入境區時仍須本人持護照。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q7、Q8、Q18、Q47、Q51、Q53）；https://www.panstarcruise.com/product/osaka/info ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】護照、簽證與入境
+- 領票與出境都需要護照；沒有護照不能領票。
+- 護照效期（FAQ Q10）：官網寫「海外旅行護照效期至少要剩 6 個月以上」，依登船當天剩餘效期，可能無法出境。實際規定以各國政府為準。
+- 日本簽證（FAQ Q9）：官網寫「觀光與訪問目的可免簽證停留 90 天；其他目的須事先向日本領事館洽詢」。**FAQ 沒有註明適用的國籍**（網站為韓文，推測面向韓國旅客），其他國籍不可直接套用，請向各國外交部或日本入國管理局確認。
+- 韓國入境：2026-01-06 公告，搭乘本船入境韓國時，紙本入境卡與電子入境（e-Arrival card）併用期限延長，另行通知。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304",4321,0.0018111,2.88,
+A15,1,en,How much is a ferry ticket from Osaka to Busan?,"Here are the one-way and round-trip ticket prices for the Pan Star from Osaka to Busan. 
+
+Fares (per person, one-way / round-trip):
+- PRESIDENTIAL SUITE: one-way ₩1,200,000 / round-trip ₩2,400,000 (occupancy: 2)
+- ROYAL SUITE: one-way ₩700,000 / round-trip ₩1,400,000 (occupancy: 3)
+- BALCONY SUITE: one-way ₩500,000 / round-trip ₩1,000,000 (occupancy: 2)
+- OCEAN VIEW: one-way ₩250,000 / round-trip ₩500,000 (occupancy: 4)
+- INSIDE CABIN: one-way ₩200,000 / round-trip ₩400,000 (occupancy: 4)
+- GROUP: one-way ₩180,000 / round-trip ₩360,000 (occupancy: 8)
+
+Prices and schedules may change. Please check the latest official announcements.
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)",4,0.7514;0.7392;0.7379;0.7298,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】票價 Fare（只有韓元 KRW 公布；每人，單程／來回）
+| 艙等 | 單程 | 來回 | 人數 |
+|---|---|---|---|
+| 總統套房 PRESIDENTIAL SUITE | ₩1,200,000 | ₩2,400,000 | 2 人 |
+| 皇家套房 ROYAL SUITE | ₩700,000 | ₩1,400,000 | 3 人 |
+| 陽台套房 BALCONY SUITE | ₩500,000 | ₩1,000,000 | 2 人 |
+| 海景房 OCEAN VIEW | ₩250,000 | ₩500,000 | 4 人 |
+| 內側房 INSIDE CABIN | ₩200,000 | ₩400,000 | 4 人 |
+| 團體房 GROUP | ₩180,000 | ₩360,000 | 8 人 |
+- 單程票價含 2 餐（晚餐、早餐）。稅金與燃油附加費另計，見「附加費、稅金與旺季」。
+- 4 人房（內側、海景）1 人訂房時，會與同性別的其他旅客共用客房，不能 1 人獨用；2 人以上想獨用，每張空床單程加收 ₩100,000。
+- 男女同行：2 人套房可同住；4 人房預設依性別分房。
+- 最大房型為 4 人房（團體房 8 人）。
+- 日圓票價：官方沒有公布。價格頁沒有標示更新日期。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】船班 Timetable（官方網站記載）
+營運公司：PANSTAR Cruise Ferry／日本代理店 株式会社サンスターライン。船名：パンスターミラクル号（팬스타 미라클호）。
+營運狀態：官網未見 2026 年大阪航線停航公告（2026 年僅有 Miracle 號定期檢修 2/19–3/18，已結束）；仍須向營運公司確認最新班表。
+電話：大阪（日文）06-6614-2516／韓國客服 1577-9996；日本營業處可用韓語應對。
+| 方向 | 星期 | 出港 | 抵達 |
+|---|---|---|---|
+| 大阪 → 釜山 | 一・三・五 | 17:00 | 翌日 10:00 |
+| 釜山 → 大阪 | 二・四 | 16:00 | 翌日 09:00 |
+| 釜山 → 大阪 | 日 | 15:00 | 翌日 08:30 |
+- 約 17 小時。週日釜山出發 15:00 是自 2026-05-17 起的新時刻（原 16:00，韓文公告 2026-05-06）。
+- 路線：釜山 → 對馬 → 關門橋 → 瀨戶大橋 → 明石海峽大橋 → 大阪。
+- 大阪市內免費接駁巴士（コスモスクエア駅 → 大阪国際旅客ターミナル），2026-04-01 起：14:10 / 14:30 / 14:50 / 15:10。
+- 港灣管理頁（無日期）寫 3 班／週、約 18 小時、停靠 KF-2 岸壁，與官網約 17 小時略有出入。
+來源（確認日期 2026-11-21）：https://www.panstar.jp/ ；https://www.panstarcruise.com/product/osaka/info ；https://www.panstarcruise.com/support/notice/273",4660,0.002146,2.93,
+A15,2,en,How much is a ferry ticket from Osaka to Busan?,"Here is the one-way and round-trip fare for Pan Star from Osaka to Busan:
+
+- PRESIDENTIAL SUITE: one-way ₩1,200,000 / round trip ₩2,400,000 (occupancy: 2)
+- ROYAL SUITE: one-way ₩700,000 / round trip ₩1,400,000 (occupancy: 3)
+- BALCONY SUITE: one-way ₩500,000 / round trip ₩1,000,000 (occupancy: 2)
+- OCEAN VIEW: one-way ₩250,000 / round trip ₩500,000 (occupancy: 4)
+- INSIDE CABIN: one-way ₩200,000 / round trip ₩400,000 (occupancy: 4)
+- GROUP: one-way ₩180,000 / round trip ₩360,000 (occupancy: 8)
+
+Prices and schedules may change. Please check the latest official announcements.
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)",4,0.7514;0.7392;0.7379;0.7298,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】票價 Fare（只有韓元 KRW 公布；每人，單程／來回）
+| 艙等 | 單程 | 來回 | 人數 |
+|---|---|---|---|
+| 總統套房 PRESIDENTIAL SUITE | ₩1,200,000 | ₩2,400,000 | 2 人 |
+| 皇家套房 ROYAL SUITE | ₩700,000 | ₩1,400,000 | 3 人 |
+| 陽台套房 BALCONY SUITE | ₩500,000 | ₩1,000,000 | 2 人 |
+| 海景房 OCEAN VIEW | ₩250,000 | ₩500,000 | 4 人 |
+| 內側房 INSIDE CABIN | ₩200,000 | ₩400,000 | 4 人 |
+| 團體房 GROUP | ₩180,000 | ₩360,000 | 8 人 |
+- 單程票價含 2 餐（晚餐、早餐）。稅金與燃油附加費另計，見「附加費、稅金與旺季」。
+- 4 人房（內側、海景）1 人訂房時，會與同性別的其他旅客共用客房，不能 1 人獨用；2 人以上想獨用，每張空床單程加收 ₩100,000。
+- 男女同行：2 人套房可同住；4 人房預設依性別分房。
+- 最大房型為 4 人房（團體房 8 人）。
+- 日圓票價：官方沒有公布。價格頁沒有標示更新日期。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】船班 Timetable（官方網站記載）
+營運公司：PANSTAR Cruise Ferry／日本代理店 株式会社サンスターライン。船名：パンスターミラクル号（팬스타 미라클호）。
+營運狀態：官網未見 2026 年大阪航線停航公告（2026 年僅有 Miracle 號定期檢修 2/19–3/18，已結束）；仍須向營運公司確認最新班表。
+電話：大阪（日文）06-6614-2516／韓國客服 1577-9996；日本營業處可用韓語應對。
+| 方向 | 星期 | 出港 | 抵達 |
+|---|---|---|---|
+| 大阪 → 釜山 | 一・三・五 | 17:00 | 翌日 10:00 |
+| 釜山 → 大阪 | 二・四 | 16:00 | 翌日 09:00 |
+| 釜山 → 大阪 | 日 | 15:00 | 翌日 08:30 |
+- 約 17 小時。週日釜山出發 15:00 是自 2026-05-17 起的新時刻（原 16:00，韓文公告 2026-05-06）。
+- 路線：釜山 → 對馬 → 關門橋 → 瀨戶大橋 → 明石海峽大橋 → 大阪。
+- 大阪市內免費接駁巴士（コスモスクエア駅 → 大阪国際旅客ターミナル），2026-04-01 起：14:10 / 14:30 / 14:50 / 15:10。
+- 港灣管理頁（無日期）寫 3 班／週、約 18 小時、停靠 KF-2 岸壁，與官網約 17 小時略有出入。
+來源（確認日期 2026-11-21）：https://www.panstar.jp/ ；https://www.panstarcruise.com/product/osaka/info ；https://www.panstarcruise.com/support/notice/273",4636,0.002086,3.6,
+A16,1,ja,大阪から釜山までのフェリー運賃はいくらですか？,"パンスターミラクル号による大阪から釜山までのフェリー運賃（韓国ウォン建て）は以下の通りです。
+
+- PRESIDENTIAL SUITE：片道 ₩1,200,000／往復 ₩2,400,000（客室人数：2名）
+- ROYAL SUITE：片道 ₩700,000／往復 ₩1,400,000（客室人数：3名）
+- BALCONY SUITE：片道 ₩500,000／往復 ₩1,000,000（客室人数：2名）
+- OCEAN VIEW：片道 ₩250,000／往復 ₩500,000（客室人数：4名）
+- INSIDE CABIN：片道 ₩200,000／往復 ₩400,000（客室人数：4名）
+- GROUP：片道 ₩180,000／往復 ₩360,000（客室人数：8名）
+
+片道運賃には2食（夕食・朝食）が含まれています。税金や燃焼油付加費などは別途かかります。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7489;0.7287;0.7274;0.7207,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】票價 Fare（只有韓元 KRW 公布；每人，單程／來回）
+| 艙等 | 單程 | 來回 | 人數 |
+|---|---|---|---|
+| 總統套房 PRESIDENTIAL SUITE | ₩1,200,000 | ₩2,400,000 | 2 人 |
+| 皇家套房 ROYAL SUITE | ₩700,000 | ₩1,400,000 | 3 人 |
+| 陽台套房 BALCONY SUITE | ₩500,000 | ₩1,000,000 | 2 人 |
+| 海景房 OCEAN VIEW | ₩250,000 | ₩500,000 | 4 人 |
+| 內側房 INSIDE CABIN | ₩200,000 | ₩400,000 | 4 人 |
+| 團體房 GROUP | ₩180,000 | ₩360,000 | 8 人 |
+- 單程票價含 2 餐（晚餐、早餐）。稅金與燃油附加費另計，見「附加費、稅金與旺季」。
+- 4 人房（內側、海景）1 人訂房時，會與同性別的其他旅客共用客房，不能 1 人獨用；2 人以上想獨用，每張空床單程加收 ₩100,000。
+- 男女同行：2 人套房可同住；4 人房預設依性別分房。
+- 最大房型為 4 人房（團體房 8 人）。
+- 日圓票價：官方沒有公布。價格頁沒有標示更新日期。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】船班 Timetable（官方網站記載）
+營運公司：PANSTAR Cruise Ferry／日本代理店 株式会社サンスターライン。船名：パンスターミラクル号（팬스타 미라클호）。
+營運狀態：官網未見 2026 年大阪航線停航公告（2026 年僅有 Miracle 號定期檢修 2/19–3/18，已結束）；仍須向營運公司確認最新班表。
+電話：大阪（日文）06-6614-2516／韓國客服 1577-9996；日本營業處可用韓語應對。
+| 方向 | 星期 | 出港 | 抵達 |
+|---|---|---|---|
+| 大阪 → 釜山 | 一・三・五 | 17:00 | 翌日 10:00 |
+| 釜山 → 大阪 | 二・四 | 16:00 | 翌日 09:00 |
+| 釜山 → 大阪 | 日 | 15:00 | 翌日 08:30 |
+- 約 17 小時。週日釜山出發 15:00 是自 2026-05-17 起的新時刻（原 16:00，韓文公告 2026-05-06）。
+- 路線：釜山 → 對馬 → 關門橋 → 瀨戶大橋 → 明石海峽大橋 → 大阪。
+- 大阪市內免費接駁巴士（コスモスクエア駅 → 大阪国際旅客ターミナル），2026-04-01 起：14:10 / 14:30 / 14:50 / 15:10。
+- 港灣管理頁（無日期）寫 3 班／週、約 18 小時、停靠 KF-2 岸壁，與官網約 17 小時略有出入。
+來源（確認日期 2026-11-21）：https://www.panstar.jp/ ；https://www.panstarcruise.com/product/osaka/info ；https://www.panstarcruise.com/support/notice/273",4683,0.0021969,2.46,
+A16,2,ja,大阪から釜山までのフェリー運賃はいくらですか？,"大阪から釜山までのパンスターミラクル号の運賃（片道／往復）は以下の通りです。乗船料金には片道につき2食（夕食・朝食）が含まれています。
+
+* PRESIDENTIAL SUITE：片道 ₩1,200,000／往復 ₩2,400,000（客室人数：2名）
+* ROYAL SUITE：片道 ₩700,000／往復 ₩1,400,000（客室人数：3名）
+* BALCONY SUITE：片道 ₩500,000／往復 ₩1,000,000（客室人数：2名）
+* OCEAN VIEW：片道 ₩250,000／往復 ₩500,000（客室人数：4名）
+* INSIDE CABIN：片道 ₩200,000／往復 ₩400,000（客室人数：4名）
+* GROUP：片道 ₩180,000／往復 ₩360,000（客室人数：8名）
+
+※税金や燃油附加費などは別途必要となります。また、4名客室（OCEAN VIEW、INSIDE CABIN）を1名でご利用の場合は同性客との相部屋となり、1名での占有はできません。2名以上で占有を希望される場合は、空床1床につき片道 ₩100,000の追加料金がかかります。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7489;0.7287;0.7274;0.7207,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】票價 Fare（只有韓元 KRW 公布；每人，單程／來回）
+| 艙等 | 單程 | 來回 | 人數 |
+|---|---|---|---|
+| 總統套房 PRESIDENTIAL SUITE | ₩1,200,000 | ₩2,400,000 | 2 人 |
+| 皇家套房 ROYAL SUITE | ₩700,000 | ₩1,400,000 | 3 人 |
+| 陽台套房 BALCONY SUITE | ₩500,000 | ₩1,000,000 | 2 人 |
+| 海景房 OCEAN VIEW | ₩250,000 | ₩500,000 | 4 人 |
+| 內側房 INSIDE CABIN | ₩200,000 | ₩400,000 | 4 人 |
+| 團體房 GROUP | ₩180,000 | ₩360,000 | 8 人 |
+- 單程票價含 2 餐（晚餐、早餐）。稅金與燃油附加費另計，見「附加費、稅金與旺季」。
+- 4 人房（內側、海景）1 人訂房時，會與同性別的其他旅客共用客房，不能 1 人獨用；2 人以上想獨用，每張空床單程加收 ₩100,000。
+- 男女同行：2 人套房可同住；4 人房預設依性別分房。
+- 最大房型為 4 人房（團體房 8 人）。
+- 日圓票價：官方沒有公布。價格頁沒有標示更新日期。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】船班 Timetable（官方網站記載）
+營運公司：PANSTAR Cruise Ferry／日本代理店 株式会社サンスターライン。船名：パンスターミラクル号（팬스타 미라클호）。
+營運狀態：官網未見 2026 年大阪航線停航公告（2026 年僅有 Miracle 號定期檢修 2/19–3/18，已結束）；仍須向營運公司確認最新班表。
+電話：大阪（日文）06-6614-2516／韓國客服 1577-9996；日本營業處可用韓語應對。
+| 方向 | 星期 | 出港 | 抵達 |
+|---|---|---|---|
+| 大阪 → 釜山 | 一・三・五 | 17:00 | 翌日 10:00 |
+| 釜山 → 大阪 | 二・四 | 16:00 | 翌日 09:00 |
+| 釜山 → 大阪 | 日 | 15:00 | 翌日 08:30 |
+- 約 17 小時。週日釜山出發 15:00 是自 2026-05-17 起的新時刻（原 16:00，韓文公告 2026-05-06）。
+- 路線：釜山 → 對馬 → 關門橋 → 瀨戶大橋 → 明石海峽大橋 → 大阪。
+- 大阪市內免費接駁巴士（コスモスクエア駅 → 大阪国際旅客ターミナル），2026-04-01 起：14:10 / 14:30 / 14:50 / 15:10。
+- 港灣管理頁（無日期）寫 3 班／週、約 18 小時、停靠 KF-2 岸壁，與官網約 17 小時略有出入。
+來源（確認日期 2026-11-21）：https://www.panstar.jp/ ；https://www.panstarcruise.com/product/osaka/info ；https://www.panstarcruise.com/support/notice/273",4754,0.0023744,2.51,
+A17,1,en,How are cancellation fees calculated for the Osaka–Busan ferry?,"There are two sets of cancellation fee rules provided for the Pan Star route between Osaka and Busan (one from the Korean official website and one from the Japanese official website), and official sources do not specify which one applies to tickets purchased in Japan. 
+
+Korean official website (general tickets):
+- From payment to 3 days before departure: Full refund
+- 2 days before departure: 10% cancellation fee
+- 1 day before departure: 30% cancellation fee
+- Departure day to 2 hours before departure: 50% cancellation fee
+- 2 hours before departure and after: No refund
+
+Japanese official website (Passenger Transportation Agreement, revised February 15, 2020):
+- Up to 10 days before departure: 10% cancellation fee
+- 9 to 7 days before departure: 15% cancellation fee
+- 6 to 1 days before departure: 20% cancellation fee
+- Departure day to 2 hours before departure: 30% cancellation fee
+- 2 hours before departure and after: No refund
+- Ferry cancellation by the company: Full refund
+- Cancellations must be made by phone at 06-6614-2516 before departure; refunds can only be processed at the ticket office with ID and the ship ticket.
+
+Please confirm the applicable rules with your ticket purchase location.
+
+Source: https://www.panstarcruise.com/product/osaka/price (Checked: 2026-11-21)
+Prices and schedules may change. Please check the latest official announcements.",4,0.7868;0.7352;0.735;0.7324,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;kansai-shanghai-shinganjin.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】取消與退票 Cancellation（韓文官網與日文官網兩套說法）
+**韓文官網**（價格頁與 FAQ Q48 兩處一致；大阪航線一般票）：付款後～出航 3 天前：全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+**日文官網**（旅客運送約款，2020-02-15 修訂；日文購票說明頁寫法相同，無日期）：取消料為票價的百分比：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消：全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
+兩套數字不一致，韓文版較寬鬆（3 日前可全額退）。官方沒有說明哪一套適用於日本購票。回答時兩邊並列，並提醒向購票處確認。
+來回票：購買後不可只取消去程；回程可部分取消，須依約款收手續費。附加服務（如船上餐）：出航前 1 天可全額退，當天不退。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【上海航線｜鑑真号】取消與退票（日本出發）
+- 取消料（以乘船券票價的百分比，出港時刻基準）：出港 7 日前まで 10%；7 日前以降～48 時間前 30%；48 時間前以降～24 時間前 50%；24 時間以内不可退款。
+- 退款有效期限：含出港日在內 90 日以內。網上可申請取消。
+- 變更：手續費每張乘船券 1,000 円，出港 24 小時前まで，限 1 次，原定日前後 60 日以內。
+- 旅客運送暫停期間：公告表示已預訂船票「キャンセル料なし」處理。暫停以外時間是否適用上述取消料：官方未說明。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/faq.php ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】兒童與折扣
+- 年齡以出航日的滿年齡計算（大阪航線，與瀨戶內海航線同）：滿 0 歲～未滿 6 歲：每名成人可免費帶 1 名；滿 6 歲～未滿 12 歲：該客房成人票價的 50%。
+- 2 歲以上需繳部分稅金。
+- 身心障礙等折扣見官網；折扣證明於出航當天領票時提交。
+- 折扣票的退票、改期規定與一般票不同，見取消與變更段落。
+- 旺季日不可使用折扣票。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q3、Q4、Q18）",4237,0.0020235,2.69,
+A17,2,en,How are cancellation fees calculated for the Osaka–Busan ferry?,"For the Osaka–Busan ferry (PanStar Miracle), there are two different sets of cancellation fee rules provided by the official website (Korean and Japanese versions), and the official website does not specify which one applies to tickets purchased in Japan. Both sets of rules are listed below, and it is recommended to confirm with your ticketing provider.
+
+**Korean Official Website Rules** (Consistent across the pricing page and FAQ Q48 for Osaka route regular tickets):
+- From payment until 3 days before departure: Full refund
+- 2 days before departure: 10% cancellation fee
+- 1 day before departure: 30% cancellation fee
+- From departure day up to 2 hours before departure: 50% cancellation fee
+- From 2 hours before departure onwards: No refund
+- Discount tickets: 30% fee from 24 hours after booking until 7 days before departure; 50% fee from 6 to 1 days before departure; no refund on the departure day.
+- Changes or cancellations within 24 hours of the initial booking are free of charge.
+- Round-trip tickets: The outbound portion cannot be cancelled separately after purchase; the return portion can be partially cancelled subject to terms and fees.
+- Additional services (such as onboard meals): Full refund up to 1 day before departure, no refund on the departure day.
+
+**Japanese Official Website Rules** (Passenger Transportation Conditions, revised February 15, 2020; same wording on the Japanese ticket purchase page without date):
+- Cancellation fees as a percentage of the fare:
+  - 10% up to 10 days before departure
+  - 15% 9 to 7 days before departure
+  - 20% 6 to 1 day before departure
+  - 30% from departure day up to 2 hours before departure
+  - No refund from 2 hours before departure onwards
+- Ferry suspension or cancellation by the shipping company: Full refund
+- Cancellations must be made by phone at 06-6614-2516 before departure; refunds can only be processed at the ticketing office, requiring an ID and the ferry ticket.
+
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.panstarcruise.com/support/faq (Q48) ; https://www.panstar.jp/article/ ; https://www.panstar.jp/ticketpurchase/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",4,0.7868;0.7352;0.735;0.7324,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;kansai-shanghai-shinganjin.md#3;osaka-busan-panstar.md#4,"【釜山航線｜パンスターミラクル号】取消與退票 Cancellation（韓文官網與日文官網兩套說法）
+**韓文官網**（價格頁與 FAQ Q48 兩處一致；大阪航線一般票）：付款後～出航 3 天前：全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+**日文官網**（旅客運送約款，2020-02-15 修訂；日文購票說明頁寫法相同，無日期）：取消料為票價的百分比：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消：全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
+兩套數字不一致，韓文版較寬鬆（3 日前可全額退）。官方沒有說明哪一套適用於日本購票。回答時兩邊並列，並提醒向購票處確認。
+來回票：購買後不可只取消去程；回程可部分取消，須依約款收手續費。附加服務（如船上餐）：出航前 1 天可全額退，當天不退。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【上海航線｜鑑真号】取消與退票（日本出發）
+- 取消料（以乘船券票價的百分比，出港時刻基準）：出港 7 日前まで 10%；7 日前以降～48 時間前 30%；48 時間前以降～24 時間前 50%；24 時間以内不可退款。
+- 退款有效期限：含出港日在內 90 日以內。網上可申請取消。
+- 變更：手續費每張乘船券 1,000 円，出港 24 小時前まで，限 1 次，原定日前後 60 日以內。
+- 旅客運送暫停期間：公告表示已預訂船票「キャンセル料なし」處理。暫停以外時間是否適用上述取消料：官方未說明。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/faq.php ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】兒童與折扣
+- 年齡以出航日的滿年齡計算（大阪航線，與瀨戶內海航線同）：滿 0 歲～未滿 6 歲：每名成人可免費帶 1 名；滿 6 歲～未滿 12 歲：該客房成人票價的 50%。
+- 2 歲以上需繳部分稅金。
+- 身心障礙等折扣見官網；折扣證明於出航當天領票時提交。
+- 折扣票的退票、改期規定與一般票不同，見取消與變更段落。
+- 旺季日不可使用折扣票。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q3、Q4、Q18）",4453,0.0025635,3.77,
+A18,1,ja,大阪―釜山のキャンセル料はどう計算されますか？,"パンスターミラクル号（大阪―釜山航路）のキャンセル料については、韓国語公式サイトと日本語公式サイトで異なる2つの規定が存在します。
+
+* **韓国語公式サイトの規定（大阪航路一般券）**
+  * 決済後～出航3日前まで：全額返金
+  * 出航2日前：10%控除
+  * 出航1日前：30%控除
+  * 出航当日～2時間前：50%控除
+  * 出航2時間前以降：返金不可
+  * （割引券の規定：決済24時間後～出航7日前まで30%控除、6～1日前50%控除、当日返金不可。初回の予約後24時間以内の変更・キャンセルは手数料無料）
+* **日本語公式サイトの規定（旅客運送約款、2020-02-15改定）**
+  * 取消料は乗船券の価格に対する割合：出航10日前以前 10%
+  * 9～7日前：15%
+  * 6～1日前：20%
+  * 当日～2時間前：30%
+  * 2時間前以降：返金不可
+  * 船会社の運航中止・欠航の場合：全額返金
+  * キャンセルは出航前に電話（06-6614-2516）での手続きが必要。返金は購入場所でのみ対応し、身分証明書と乗船券が必要。
+
+※2つの規定で数値が一致しておらず、韓国語版の方が緩やかな条件となっています。どちらの規定が適用されるか公式な説明はないため、チケットをご購入の際にご確認ください。
+※往復券の場合、購入後の往路のみのキャンセルは不可ですが、復路は一部キャンセルが可能で、約款に基づく手数料がかかります。船内食などの追加サービスは出航1日前まで全額返金可能、当日は返金不可となります。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日：2026-11-21）",4,0.7767;0.7182;0.7131;0.7115,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3;kansai-shanghai-shinganjin.md#4,"【釜山航線｜パンスターミラクル号】取消與退票 Cancellation（韓文官網與日文官網兩套說法）
+**韓文官網**（價格頁與 FAQ Q48 兩處一致；大阪航線一般票）：付款後～出航 3 天前：全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+**日文官網**（旅客運送約款，2020-02-15 修訂；日文購票說明頁寫法相同，無日期）：取消料為票價的百分比：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消：全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
+兩套數字不一致，韓文版較寬鬆（3 日前可全額退）。官方沒有說明哪一套適用於日本購票。回答時兩邊並列，並提醒向購票處確認。
+來回票：購買後不可只取消去程；回程可部分取消，須依約款收手續費。附加服務（如船上餐）：出航前 1 天可全額退，當天不退。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】兒童與折扣
+- 年齡以出航日的滿年齡計算（大阪航線，與瀨戶內海航線同）：滿 0 歲～未滿 6 歲：每名成人可免費帶 1 名；滿 6 歲～未滿 12 歲：該客房成人票價的 50%。
+- 2 歲以上需繳部分稅金。
+- 身心障礙等折扣見官網；折扣證明於出航當天領票時提交。
+- 折扣票的退票、改期規定與一般票不同，見取消與變更段落。
+- 旺季日不可使用折扣票。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q3、Q4、Q18）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【上海航線｜鑑真号】取消與退票（日本出發）
+- 取消料（以乘船券票價的百分比，出港時刻基準）：出港 7 日前まで 10%；7 日前以降～48 時間前 30%；48 時間前以降～24 時間前 50%；24 時間以内不可退款。
+- 退款有效期限：含出港日在內 90 日以內。網上可申請取消。
+- 變更：手續費每張乘船券 1,000 円，出港 24 小時前まで，限 1 次，原定日前後 60 日以內。
+- 旅客運送暫停期間：公告表示已預訂船票「キャンセル料なし」處理。暫停以外時間是否適用上述取消料：官方未說明。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/faq.php ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf",4440,0.0025354,4.0,
+A18,2,ja,大阪―釜山のキャンセル料はどう計算されますか？,"パンスターミラクル号（大阪―釜山航路）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる2つの規定が存在します。
+
+* **韓国公式サイトの規定（大阪航線一般票）**
+  * 決済後～出航3日前まで：全額返金
+  * 出航2日前：10%控除
+  * 出航1日前：30%控除
+  * 出航当日～2時間前：50%控除
+  * 出航2時間前以降：返金不可
+  * 割引票：決済24時間後～出航7日前まで30%控除、6～1日前50%控除、当日返金不可。最初の予約後24時間以内の変更・キャンセルは手数料無料。
+* **日本語公式サイトの規定（旅客運送約款）**
+  * 出航10日前以前：10%
+  * 9～7日前：15%
+  * 6～1日前：20%
+  * 当日～2時間前：30%
+  * 2時間前以降：返金不可
+  * 船会社の運航中止・欠航：全額返金。キャンセルは出航前に電話（06-6614-2516）で連絡が必要で、返金は購入窓口でのみ身分証明書と乗船券を持参して手続きを行います。
+
+両者の数値は一致しておらず、韓国版のほうが緩やかな条件となっています。日本で購入された場合にどちらが適用されるかは公式に明記されていないため、ご購入時の最新の案内を窓口にご確認ください。往復切符の場合、購入後の往路のみのキャンセルはできませんが、復路は一部キャンセルが可能であり、約款に基づき手数料が差し引かれます。船内食などの追加サービスは出航1日前まで全額返金可能で、当日は返金されません。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7767;0.7182;0.7131;0.7115,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3;kansai-shanghai-shinganjin.md#4,"【釜山航線｜パンスターミラクル号】取消與退票 Cancellation（韓文官網與日文官網兩套說法）
+**韓文官網**（價格頁與 FAQ Q48 兩處一致；大阪航線一般票）：付款後～出航 3 天前：全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+**日文官網**（旅客運送約款，2020-02-15 修訂；日文購票說明頁寫法相同，無日期）：取消料為票價的百分比：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消：全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
+兩套數字不一致，韓文版較寬鬆（3 日前可全額退）。官方沒有說明哪一套適用於日本購票。回答時兩邊並列，並提醒向購票處確認。
+來回票：購買後不可只取消去程；回程可部分取消，須依約款收手續費。附加服務（如船上餐）：出航前 1 天可全額退，當天不退。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】兒童與折扣
+- 年齡以出航日的滿年齡計算（大阪航線，與瀨戶內海航線同）：滿 0 歲～未滿 6 歲：每名成人可免費帶 1 名；滿 6 歲～未滿 12 歲：該客房成人票價的 50%。
+- 2 歲以上需繳部分稅金。
+- 身心障礙等折扣見官網；折扣證明於出航當天領票時提交。
+- 折扣票的退票、改期規定與一般票不同，見取消與變更段落。
+- 旺季日不可使用折扣票。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q3、Q4、Q18）
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304
+<<<chunk>>>
+【上海航線｜鑑真号】取消與退票（日本出發）
+- 取消料（以乘船券票價的百分比，出港時刻基準）：出港 7 日前まで 10%；7 日前以降～48 時間前 30%；48 時間前以降～24 時間前 50%；24 時間以内不可退款。
+- 退款有效期限：含出港日在內 90 日以內。網上可申請取消。
+- 變更：手續費每張乘船券 1,000 円，出港 24 小時前まで，限 1 次，原定日前後 60 日以內。
+- 旅客運送暫停期間：公告表示已預訂船票「キャンセル料なし」處理。暫停以外時間是否適用上述取消料：官方未說明。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/faq.php ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf",4416,0.0024754,3.31,
+A19,1,en,Is the Shanghai ferry running now?,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+The official announcement on December 8, 2025, stated that passenger services on the Jianzhen are temporarily suspended due to circumstances from the Chinese side ensuring safe travel between Japan and China. While the schedule and operation status pages of the China-Japan International Ferry still list voyages for the Jianzhen, they do not distinguish between passengers and cargo. 
+
+Prices and schedules may change. Please check the latest official announcements.
+
+Source: https://www.shinganjin.com/news/ (Checked: 2026-11-21)",4,0.7761;0.7376;0.7357;0.7228,kansai-shanghai-shinganjin.md#1;kansai-shanghai-shinganjin.md#2;kansai-shanghai-shinganjin.md#3;kansai-shanghai-shinganjin.md#4,"【上海航線｜鑑真号】目前狀態（最重要）
+營運公司：日中国際フェリー株式会社（中日国際輪渡有限公司）。**旅客運送目前暫停**，請勿告訴使用者可以訂票或搭乘，除非官方發布再開公告。
+- 2025-06-19 官方公告（英文 PDF）：2020-01 起中斷的旅客運送，於 2025-06-28 上海出發恢復。唯一的客船是「鑑真号」，另一艘「新鑑真」只做貨運。船每週一早晨抵達（神戶與大阪交替）、週二早晨辦理出境並出發。前 4 航次為確認航次，一般旅客自 2025-07-12 上海出發的 V.0113 起可搭乘。
+- **2025-12-08 公告「旅客輸送中断のお知らせ」**：「12月6日上海発便から当面の間、中国側の申し入れで皆様の日中間の渡航の安全が確保できないということから、鑑真号での旅客サービスを暫く中断致します」「再開については未定ですが、情勢が変わり次第、速やかにご案内申し上げます」。已預訂的船票「キャンセル料なし」處理。
+- 2025-12-08 之後，官網**沒有**宣布旅客運送恢復的公告。
+- 「鑑真号」運航狀況頁（2026-11-21 13:30 現在）仍列出班次，例如上海→神戶 V.0249（11/21 出港）、神戶→上海 V.0250（11/24 出港）。該頁**不區分旅客或貨物**，也沒有說明是否載客。
+- 官網運航表（含 2026-11-18 公告的「2027年上半期」）是「鑑真号」與「新鑑真」兩船合併的表，同樣不區分旅客與貨物。
+- 回答原則：使用者問上海航線時，說明「官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認」。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf
+<<<chunk>>>
+【上海航線｜鑑真号】港口與地址
+- 神戶：神戶港（神戶ポートターミナル）新港第4突堤，神戶市中央区新港町4-5；報到在ポートターミナルビル 2F。
+- 大阪：大阪港国際フェリーターミナル 南港 KF-1 岸壁，大阪市住之江区南港北1丁目20-52；Metro コスモスクエア駅 搭免費巡迴巴士約 5 分。
+- 上海：官網要求**不要直接前往上海港（軍工路ターミナル）**，須在指定接送點集合：上海悠方ショッピングモール 2 号門 臨時駐車エリア（上海市楊浦区淞沪路 1388 号，地鐵 10 號線新江灣城站 6 號出口旁）。上海出港週六 9:00–10:30 接駁；上海到港週四無接送。
+- 日本總代理店：日中国際フェリー株式会社，大阪市中央区南本町1丁目8番14号 JRE堺筋本町ビル 9F，TEL 06-6262-6541（事務所，非碼頭）。上海事務所：TEL 86-21-65956888。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/access.php
+<<<chunk>>>
+【上海航線｜鑑真号】航線與時刻（僅供參考，旅客是否可搭乘見上方）
+- 每週二出港，神戶港與大阪港交替；上海出發為週六。
+- 航行時間：官網未直接載明，依時刻表推算約 2 天（例：大阪 11:30 出港 → 上海 2 天後 13:00 抵達）。這是推算值，非官方文字。
+- 港灣管理頁（無日期）寫上海航線約每週 2.5 班、約 48 小時、停靠大阪港 KF-1 岸壁，神戶與大阪隔週營運；神戶市港灣頁（2025-09-08）也列有上海航線。兩頁都不是 2026-11 的確認資料。
+- 2027 年上半期運航表中，2027-02-09～02-15 大阪休航；2026-12-25～12-30 神戶休航。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/schedule/ ；https://hanshinport.co.jp/en/facilities/ferry/ ；https://www.city.kobe.lg.jp/a45623/kurashi/access/harbor/ferry/index.html
+<<<chunk>>>
+【上海航線｜鑑真号】已知缺口（不要補編）
+- **目前是否恢復載客**：官方未說明。官網運航狀況頁與運航表仍列「鑑真号」的航次，但不區分旅客與貨物。
+- 國際觀光旅客稅：官網運賃頁（3,000 円）與 PDF／簡報（1,000 円）寫法不同，以日本現行規定為準。
+- 票價的適用期間：官網運賃頁沒有標示；上海出發的人民幣價也沒有生效期間。
+- 2026 年 7 月以後的票價是否調整：未取得。
+- 簽證與護照規定：官網沒有此項，**不要自行回答**，請使用者查證各國外交部規定。
+- 天候與停航的處理規定：官網沒有說明。
+- 官網未提供大阪／神戶–上海以外的航線。",4069,0.0015507,2.94,
+A19,2,en,Is the Shanghai ferry running now?,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+According to the official announcement on December 8, 2025, passenger service on the Jianzhen (鑑真号) has been temporarily suspended due to a request from the Chinese side stating that the safety of passenger travel between Japan and China cannot be ensured. 
+
+Although the official operation status page and schedule still list voyages for the Jianzhen, they do not distinguish between passengers and cargo, and there is no official announcement confirming the resumption of passenger transport. Please contact China-Japan International Ferry (日中国際フェリー) directly for further details.
+
+Source: https://www.shinganjin.com/news/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",4,0.7761;0.7376;0.7357;0.7228,kansai-shanghai-shinganjin.md#1;kansai-shanghai-shinganjin.md#2;kansai-shanghai-shinganjin.md#3;kansai-shanghai-shinganjin.md#4,"【上海航線｜鑑真号】目前狀態（最重要）
+營運公司：日中国際フェリー株式会社（中日国際輪渡有限公司）。**旅客運送目前暫停**，請勿告訴使用者可以訂票或搭乘，除非官方發布再開公告。
+- 2025-06-19 官方公告（英文 PDF）：2020-01 起中斷的旅客運送，於 2025-06-28 上海出發恢復。唯一的客船是「鑑真号」，另一艘「新鑑真」只做貨運。船每週一早晨抵達（神戶與大阪交替）、週二早晨辦理出境並出發。前 4 航次為確認航次，一般旅客自 2025-07-12 上海出發的 V.0113 起可搭乘。
+- **2025-12-08 公告「旅客輸送中断のお知らせ」**：「12月6日上海発便から当面の間、中国側の申し入れで皆様の日中間の渡航の安全が確保できないということから、鑑真号での旅客サービスを暫く中断致します」「再開については未定ですが、情勢が変わり次第、速やかにご案内申し上げます」。已預訂的船票「キャンセル料なし」處理。
+- 2025-12-08 之後，官網**沒有**宣布旅客運送恢復的公告。
+- 「鑑真号」運航狀況頁（2026-11-21 13:30 現在）仍列出班次，例如上海→神戶 V.0249（11/21 出港）、神戶→上海 V.0250（11/24 出港）。該頁**不區分旅客或貨物**，也沒有說明是否載客。
+- 官網運航表（含 2026-11-18 公告的「2027年上半期」）是「鑑真号」與「新鑑真」兩船合併的表，同樣不區分旅客與貨物。
+- 回答原則：使用者問上海航線時，說明「官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認」。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf
+<<<chunk>>>
+【上海航線｜鑑真号】港口與地址
+- 神戶：神戶港（神戶ポートターミナル）新港第4突堤，神戶市中央区新港町4-5；報到在ポートターミナルビル 2F。
+- 大阪：大阪港国際フェリーターミナル 南港 KF-1 岸壁，大阪市住之江区南港北1丁目20-52；Metro コスモスクエア駅 搭免費巡迴巴士約 5 分。
+- 上海：官網要求**不要直接前往上海港（軍工路ターミナル）**，須在指定接送點集合：上海悠方ショッピングモール 2 号門 臨時駐車エリア（上海市楊浦区淞沪路 1388 号，地鐵 10 號線新江灣城站 6 號出口旁）。上海出港週六 9:00–10:30 接駁；上海到港週四無接送。
+- 日本總代理店：日中国際フェリー株式会社，大阪市中央区南本町1丁目8番14号 JRE堺筋本町ビル 9F，TEL 06-6262-6541（事務所，非碼頭）。上海事務所：TEL 86-21-65956888。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/access.php
+<<<chunk>>>
+【上海航線｜鑑真号】航線與時刻（僅供參考，旅客是否可搭乘見上方）
+- 每週二出港，神戶港與大阪港交替；上海出發為週六。
+- 航行時間：官網未直接載明，依時刻表推算約 2 天（例：大阪 11:30 出港 → 上海 2 天後 13:00 抵達）。這是推算值，非官方文字。
+- 港灣管理頁（無日期）寫上海航線約每週 2.5 班、約 48 小時、停靠大阪港 KF-1 岸壁，神戶與大阪隔週營運；神戶市港灣頁（2025-09-08）也列有上海航線。兩頁都不是 2026-11 的確認資料。
+- 2027 年上半期運航表中，2027-02-09～02-15 大阪休航；2026-12-25～12-30 神戶休航。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/schedule/ ；https://hanshinport.co.jp/en/facilities/ferry/ ；https://www.city.kobe.lg.jp/a45623/kurashi/access/harbor/ferry/index.html
+<<<chunk>>>
+【上海航線｜鑑真号】已知缺口（不要補編）
+- **目前是否恢復載客**：官方未說明。官網運航狀況頁與運航表仍列「鑑真号」的航次，但不區分旅客與貨物。
+- 國際觀光旅客稅：官網運賃頁（3,000 円）與 PDF／簡報（1,000 円）寫法不同，以日本現行規定為準。
+- 票價的適用期間：官網運賃頁沒有標示；上海出發的人民幣價也沒有生效期間。
+- 2026 年 7 月以後的票價是否調整：未取得。
+- 簽證與護照規定：官網沒有此項，**不要自行回答**，請使用者查證各國外交部規定。
+- 天候與停航的處理規定：官網沒有說明。
+- 官網未提供大阪／神戶–上海以外的航線。",4110,0.0016532,3.52,
+A20,1,ja,上海航路は今、運航していますか？,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式 2025-12-08 の発表によると、中国側の申し入れにより日中間の渡航の安全が確保できないため、鑑真号での旅客サービスが暫く中断されています。再開については未定です。
+なお、公式サイトの運航状況ページや運航表には鑑真号の船名や便名が引き続き掲載されていますが、旅客と貨物の区別はされておらず、旅客輸送が再開されたかどうかは明記されていません。最新の状況については、日中国際フェリーへ直接ご確認ください。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7807;0.7416;0.734;0.7171,kansai-shanghai-shinganjin.md#1;kansai-shanghai-shinganjin.md#2;kansai-shanghai-shinganjin.md#3;kansai-shanghai-shinganjin.md#4,"【上海航線｜鑑真号】目前狀態（最重要）
+營運公司：日中国際フェリー株式会社（中日国際輪渡有限公司）。**旅客運送目前暫停**，請勿告訴使用者可以訂票或搭乘，除非官方發布再開公告。
+- 2025-06-19 官方公告（英文 PDF）：2020-01 起中斷的旅客運送，於 2025-06-28 上海出發恢復。唯一的客船是「鑑真号」，另一艘「新鑑真」只做貨運。船每週一早晨抵達（神戶與大阪交替）、週二早晨辦理出境並出發。前 4 航次為確認航次，一般旅客自 2025-07-12 上海出發的 V.0113 起可搭乘。
+- **2025-12-08 公告「旅客輸送中断のお知らせ」**：「12月6日上海発便から当面の間、中国側の申し入れで皆様の日中間の渡航の安全が確保できないということから、鑑真号での旅客サービスを暫く中断致します」「再開については未定ですが、情勢が変わり次第、速やかにご案内申し上げます」。已預訂的船票「キャンセル料なし」處理。
+- 2025-12-08 之後，官網**沒有**宣布旅客運送恢復的公告。
+- 「鑑真号」運航狀況頁（2026-11-21 13:30 現在）仍列出班次，例如上海→神戶 V.0249（11/21 出港）、神戶→上海 V.0250（11/24 出港）。該頁**不區分旅客或貨物**，也沒有說明是否載客。
+- 官網運航表（含 2026-11-18 公告的「2027年上半期」）是「鑑真号」與「新鑑真」兩船合併的表，同樣不區分旅客與貨物。
+- 回答原則：使用者問上海航線時，說明「官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認」。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf
+<<<chunk>>>
+【上海航線｜鑑真号】航線與時刻（僅供參考，旅客是否可搭乘見上方）
+- 每週二出港，神戶港與大阪港交替；上海出發為週六。
+- 航行時間：官網未直接載明，依時刻表推算約 2 天（例：大阪 11:30 出港 → 上海 2 天後 13:00 抵達）。這是推算值，非官方文字。
+- 港灣管理頁（無日期）寫上海航線約每週 2.5 班、約 48 小時、停靠大阪港 KF-1 岸壁，神戶與大阪隔週營運；神戶市港灣頁（2025-09-08）也列有上海航線。兩頁都不是 2026-11 的確認資料。
+- 2027 年上半期運航表中，2027-02-09～02-15 大阪休航；2026-12-25～12-30 神戶休航。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/schedule/ ；https://hanshinport.co.jp/en/facilities/ferry/ ；https://www.city.kobe.lg.jp/a45623/kurashi/access/harbor/ferry/index.html
+<<<chunk>>>
+【上海航線｜鑑真号】已知缺口（不要補編）
+- **目前是否恢復載客**：官方未說明。官網運航狀況頁與運航表仍列「鑑真号」的航次，但不區分旅客與貨物。
+- 國際觀光旅客稅：官網運賃頁（3,000 円）與 PDF／簡報（1,000 円）寫法不同，以日本現行規定為準。
+- 票價的適用期間：官網運賃頁沒有標示；上海出發的人民幣價也沒有生效期間。
+- 2026 年 7 月以後的票價是否調整：未取得。
+- 簽證與護照規定：官網沒有此項，**不要自行回答**，請使用者查證各國外交部規定。
+- 天候與停航的處理規定：官網沒有說明。
+- 官網未提供大阪／神戶–上海以外的航線。
+<<<chunk>>>
+【上海航線｜鑑真号】港口與地址
+- 神戶：神戶港（神戶ポートターミナル）新港第4突堤，神戶市中央区新港町4-5；報到在ポートターミナルビル 2F。
+- 大阪：大阪港国際フェリーターミナル 南港 KF-1 岸壁，大阪市住之江区南港北1丁目20-52；Metro コスモスクエア駅 搭免費巡迴巴士約 5 分。
+- 上海：官網要求**不要直接前往上海港（軍工路ターミナル）**，須在指定接送點集合：上海悠方ショッピングモール 2 号門 臨時駐車エリア（上海市楊浦区淞沪路 1388 号，地鐵 10 號線新江灣城站 6 號出口旁）。上海出港週六 9:00–10:30 接駁；上海到港週四無接送。
+- 日本總代理店：日中国際フェリー株式会社，大阪市中央区南本町1丁目8番14号 JRE堺筋本町ビル 9F，TEL 06-6262-6541（事務所，非碼頭）。上海事務所：TEL 86-21-65956888。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/access.php",4193,0.0018519,2.86,
+A20,2,ja,上海航路は今、運航していますか？,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式 2025-12-08 公告指出、因中國側的交涉致使日中之間渡航安全無法確保，鑑真号の旅客服務自 12 月 6 日上海發船起暫時中斷，重啟時間未定。官網目前仍有運行狀況表與航班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7807;0.7416;0.734;0.7171,kansai-shanghai-shinganjin.md#1;kansai-shanghai-shinganjin.md#2;kansai-shanghai-shinganjin.md#3;kansai-shanghai-shinganjin.md#4,"【上海航線｜鑑真号】目前狀態（最重要）
+營運公司：日中国際フェリー株式会社（中日国際輪渡有限公司）。**旅客運送目前暫停**，請勿告訴使用者可以訂票或搭乘，除非官方發布再開公告。
+- 2025-06-19 官方公告（英文 PDF）：2020-01 起中斷的旅客運送，於 2025-06-28 上海出發恢復。唯一的客船是「鑑真号」，另一艘「新鑑真」只做貨運。船每週一早晨抵達（神戶與大阪交替）、週二早晨辦理出境並出發。前 4 航次為確認航次，一般旅客自 2025-07-12 上海出發的 V.0113 起可搭乘。
+- **2025-12-08 公告「旅客輸送中断のお知らせ」**：「12月6日上海発便から当面の間、中国側の申し入れで皆様の日中間の渡航の安全が確保できないということから、鑑真号での旅客サービスを暫く中断致します」「再開については未定ですが、情勢が変わり次第、速やかにご案内申し上げます」。已預訂的船票「キャンセル料なし」處理。
+- 2025-12-08 之後，官網**沒有**宣布旅客運送恢復的公告。
+- 「鑑真号」運航狀況頁（2026-11-21 13:30 現在）仍列出班次，例如上海→神戶 V.0249（11/21 出港）、神戶→上海 V.0250（11/24 出港）。該頁**不區分旅客或貨物**，也沒有說明是否載客。
+- 官網運航表（含 2026-11-18 公告的「2027年上半期」）是「鑑真号」與「新鑑真」兩船合併的表，同樣不區分旅客與貨物。
+- 回答原則：使用者問上海航線時，說明「官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認」。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf
+<<<chunk>>>
+【上海航線｜鑑真号】航線與時刻（僅供參考，旅客是否可搭乘見上方）
+- 每週二出港，神戶港與大阪港交替；上海出發為週六。
+- 航行時間：官網未直接載明，依時刻表推算約 2 天（例：大阪 11:30 出港 → 上海 2 天後 13:00 抵達）。這是推算值，非官方文字。
+- 港灣管理頁（無日期）寫上海航線約每週 2.5 班、約 48 小時、停靠大阪港 KF-1 岸壁，神戶與大阪隔週營運；神戶市港灣頁（2025-09-08）也列有上海航線。兩頁都不是 2026-11 的確認資料。
+- 2027 年上半期運航表中，2027-02-09～02-15 大阪休航；2026-12-25～12-30 神戶休航。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/schedule/ ；https://hanshinport.co.jp/en/facilities/ferry/ ；https://www.city.kobe.lg.jp/a45623/kurashi/access/harbor/ferry/index.html
+<<<chunk>>>
+【上海航線｜鑑真号】已知缺口（不要補編）
+- **目前是否恢復載客**：官方未說明。官網運航狀況頁與運航表仍列「鑑真号」的航次，但不區分旅客與貨物。
+- 國際觀光旅客稅：官網運賃頁（3,000 円）與 PDF／簡報（1,000 円）寫法不同，以日本現行規定為準。
+- 票價的適用期間：官網運賃頁沒有標示；上海出發的人民幣價也沒有生效期間。
+- 2026 年 7 月以後的票價是否調整：未取得。
+- 簽證與護照規定：官網沒有此項，**不要自行回答**，請使用者查證各國外交部規定。
+- 天候與停航的處理規定：官網沒有說明。
+- 官網未提供大阪／神戶–上海以外的航線。
+<<<chunk>>>
+【上海航線｜鑑真号】港口與地址
+- 神戶：神戶港（神戶ポートターミナル）新港第4突堤，神戶市中央区新港町4-5；報到在ポートターミナルビル 2F。
+- 大阪：大阪港国際フェリーターミナル 南港 KF-1 岸壁，大阪市住之江区南港北1丁目20-52；Metro コスモスクエア駅 搭免費巡迴巴士約 5 分。
+- 上海：官網要求**不要直接前往上海港（軍工路ターミナル）**，須在指定接送點集合：上海悠方ショッピングモール 2 号門 臨時駐車エリア（上海市楊浦区淞沪路 1388 号，地鐵 10 號線新江灣城站 6 號出口旁）。上海出港週六 9:00–10:30 接駁；上海到港週四無接送。
+- 日本總代理店：日中国際フェリー株式会社，大阪市中央区南本町1丁目8番14号 JRE堺筋本町ビル 9F，TEL 06-6262-6541（事務所，非碼頭）。上海事務所：TEL 86-21-65956888。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/boarding-information/access.php",4166,0.0017844,2.46,
+A22,1,ja,大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,"大阪—釜山航線（パンスターミラクル号）のご乗船には、以下の書類と情報が必要です。
+
+- **パスポート**：発券と出国に必須です。パスポートがないとチケットを受け取れません。公式サイトの FAQ（Q10）では、海外旅行パスポートの残存有効期間が 6 ヶ月以上あることが望ましいとされていますが、実際の規定は各国政府をご確認ください。
+- **日本ビザ（該当する場合）**：公式サイトの FAQ（Q9）によると、観光や訪問目的の場合はビザ免除で 90 日間滞在可能ですが、国籍や目的によっては別途確認が必要です（FAQ には対象国籍の明記がありません）。
+- **学生証**：学生割引を利用する場合、出港当日の発券時に学生証の提示が必要です。
+- **予約・確認に必要な情報**：氏名、英語氏名、生年月日、パスポート番号、連絡先、居住住所。
+- **割引証明書類**：割引を適用する場合、出港当日の発券時に提出する必要があります。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+
+出典：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/（確認日：2026-11-21）",3,0.7631;0.7468;0.7294,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3,"【釜山航線｜パンスターミラクル号】報到與登船手續（最晚何時要到：官方寫法不一致）
+- 登船券只能在**出發當天、在出發港**領取，無法預先取票；沒有護照不能領票。
+- 最晚辦理時間，官方各處寫法不同：約款與 FAQ 寫「出航前 90 分鐘」（大阪 17:00 班為 15:30）；韓文公告（2026-03-30，4/1 起）寫發票截止為出航前 1 小時 10 分（大阪出發 15:50、釜山出發 14:50），截止後不可登船也不能退票；韓文班次頁的登船表寫大阪出發售票 15:00–16:10、報到 15:40–16:20。建議至少提前 90 分鐘抵達。
+- 週日釜山出發（15:00）公告建議 13:30 前到售票處。
+- 大阪出發：車輛截止 13:00；託運行李 15:00–16:00。
+- 預訂需要：姓名、英文姓名、生日、護照號碼、聯絡方式、居住地址。
+- 領票地點：大阪港國際渡輪碼頭，出示護照（學生需出示學生證）。折扣證明文件要在出航當天領票時交出，沒帶可能追加費用。
+- 代領票：同行者全員已在碼頭內時，代表人拿全員護照可代辦；進入出入境區時仍須本人持護照。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q7、Q8、Q18、Q47、Q51、Q53）；https://www.panstarcruise.com/product/osaka/info ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】護照、簽證與入境
+- 領票與出境都需要護照；沒有護照不能領票。
+- 護照效期（FAQ Q10）：官網寫「海外旅行護照效期至少要剩 6 個月以上」，依登船當天剩餘效期，可能無法出境。實際規定以各國政府為準。
+- 日本簽證（FAQ Q9）：官網寫「觀光與訪問目的可免簽證停留 90 天；其他目的須事先向日本領事館洽詢」。**FAQ 沒有註明適用的國籍**（網站為韓文，推測面向韓國旅客），其他國籍不可直接套用，請向各國外交部或日本入國管理局確認。
+- 韓國入境：2026-01-06 公告，搭乘本船入境韓國時，紙本入境卡與電子入境（e-Arrival card）併用期限延長，另行通知。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/",3891,0.0018295,3.33,
+A22,2,ja,大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,"大阪―釜山のフェリーに乗るには、パスポートが必要です。パスポートがないと乗船券を受け取ることができません。
+
+主な必要書類や確認事項は以下の通りです：
+* 乗船券の受け取りと出国審査には必ずパスポートが必要です。
+* 公式サイトのFAQ（Q10）によると、海外旅行パスポートの有効期限は少なくとも残り6か月以上必要とされており、乗船当日の残存有効期限によっては出国できない場合があります。実際の規定は各国政府の基準に従ってください。
+* 日本ビザ（FAQ Q9）：観光および訪問目的の場合、90日間のビザ免除滞在が可能ですが、その他の目的については事前に日本領事館へお問い合わせください（※ウェブサイトは韓国語のため、韓国籍旅客を対象としていると推測され、他国籍の方は各自でご確認ください）。
+* 韓国入国：2026年1月06日の告知によると、本船で韓国に入国する際、紙の入国カードと電子入国（e-Arrival card）の併用期限が別途通知されるまで延長されています。
+* 割引証明書：割引を利用する場合、出航当日のチケット発券時に提出する必要があります。忘れた場合、追加料金が発生する可能性があります。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+
+出典：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/（確認日：2026-11-21）",3,0.7631;0.7468;0.7294,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;overview-routes.md#3,"【釜山航線｜パンスターミラクル号】報到與登船手續（最晚何時要到：官方寫法不一致）
+- 登船券只能在**出發當天、在出發港**領取，無法預先取票；沒有護照不能領票。
+- 最晚辦理時間，官方各處寫法不同：約款與 FAQ 寫「出航前 90 分鐘」（大阪 17:00 班為 15:30）；韓文公告（2026-03-30，4/1 起）寫發票截止為出航前 1 小時 10 分（大阪出發 15:50、釜山出發 14:50），截止後不可登船也不能退票；韓文班次頁的登船表寫大阪出發售票 15:00–16:10、報到 15:40–16:20。建議至少提前 90 分鐘抵達。
+- 週日釜山出發（15:00）公告建議 13:30 前到售票處。
+- 大阪出發：車輛截止 13:00；託運行李 15:00–16:00。
+- 預訂需要：姓名、英文姓名、生日、護照號碼、聯絡方式、居住地址。
+- 領票地點：大阪港國際渡輪碼頭，出示護照（學生需出示學生證）。折扣證明文件要在出航當天領票時交出，沒帶可能追加費用。
+- 代領票：同行者全員已在碼頭內時，代表人拿全員護照可代辦；進入出入境區時仍須本人持護照。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q7、Q8、Q18、Q47、Q51、Q53）；https://www.panstarcruise.com/product/osaka/info ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】護照、簽證與入境
+- 領票與出境都需要護照；沒有護照不能領票。
+- 護照效期（FAQ Q10）：官網寫「海外旅行護照效期至少要剩 6 個月以上」，依登船當天剩餘效期，可能無法出境。實際規定以各國政府為準。
+- 日本簽證（FAQ Q9）：官網寫「觀光與訪問目的可免簽證停留 90 天；其他目的須事先向日本領事館洽詢」。**FAQ 沒有註明適用的國籍**（網站為韓文，推測面向韓國旅客），其他國籍不可直接套用，請向各國外交部或日本入國管理局確認。
+- 韓國入境：2026-01-06 公告，搭乘本船入境韓國時，紙本入境卡與電子入境（e-Arrival card）併用期限延長，另行通知。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/
+<<<chunk>>>
+【總覽｜關西出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）出發的兩條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（2026-11-21 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/",3926,0.001917,2.86,
+A24,1,en,What is the luggage limit from Osaka to Busan?,"For the PanStar route from Osaka to Busan, the luggage limits and rules are as follows:
+
+* Carry-on luggage (FAQ Q22, Osaka route): Within 200cm in total for three dimensions and within 30kg. If conditions are met, the quantity is unlimited and free of charge. Luggage trolleys cannot be used within the immigration inspection area of Busan International Passenger Terminal.
+* Checked luggage: There is no free allowance, and fees are charged based on weight at the 1st-floor luggage area: 1 to 20kg is ₩10,000, with an additional ₩5,000 for every extra 5kg. Checking luggage requires signing a ""Checked Luggage Disclaimer"".
+* Japanese terms comparison (2020): Checked luggage total three dimensions 200cm, 30kg; carry-on 150cm, 15kg; checked luggage compensation limit 30,000 yen per person. Since numbers differ between the two, official website current instructions take precedence.
+* Luggage can only be checked in when traveled by the passenger in person; baggage cannot be shipped alone without taking the ship (Q19).
+* Valuables and fragile items must be reported to the counter in advance before checking, otherwise compensation may be limited; high-value items such as bicycles, musical instruments, and paintings cannot be checked and should be kept in the suite cabin (Q20).
+* Food and medicinal materials: Allowed, but must be consumed before disembarking; to bring them into Japan, passengers must check Japanese quarantine and customs regulations themselves (Q21).
+* Golf bags (Miracle, announcement 2026-10-26): Cannot be brought into the cabin and must be checked as luggage. Apply 3 days prior to departure: free voucher; apply at the ticket counter on the day: one-way ₩20,000, round trip ₩40,000 (only 1 voucher issued for round trip). Process: Ticket counter (3rd floor) show passport to collect voucher and sign disclaimer -> Luggage counter (1st floor) attach voucher and check in -> Immigration counter to clear customs. Golf bags without attached vouchers cannot be checked; please insure valuable clubs yourself; arriving 2 hours before departure is recommended.
+* Bicycles (FAQ Q32): Cannot be kept in the cabin and must be checked (including folding types): standard bicycle one-way ₩40,000, folding type one-way ₩20,000. Please pack high-value bicycles securely. A checked luggage disclaimer must be signed.
+* Special luggage (Q23): Bulky or fragile items such as bicycles and fishing gear.
+
+Source: https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",3,0.7645;0.737;0.7125,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3,"【釜山航線｜パンスターミラクル号】行李規定（一般行李）
+以韓文官網 FAQ（較新）為主，日文約款（2020 年修訂，可能過時）僅供對照。
+- 隨身行李（FAQ Q22，大阪航線）：三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000（價格頁）。託運需簽「託運行李免責同意書」。
+- 日文約款對照（2020）：託運三邊合計 200cm、30kg；隨身 150cm、15kg；託運行李賠償上限每人 30,000 日圓。兩者數字不同，以官網現行說明為準。
+- 只有本人搭乘時才能託運行李，不能只寄行李不搭船（Q19）。
+- 貴重品、易碎品託運前要事先告知櫃檯，否則賠償可能受限；自行車、樂器、畫作等高價物品不可託運，應放在套房客艙（Q20）。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定（Q21）。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】高爾夫球袋、自行車與特殊行李
+- 高爾夫球袋（Miracle 號，公告 2026-10-26）：不可帶進客房，一定要當託運行李。出航日 3 天前事先申請：免費憑證；當天在售票處申請：單程 ₩20,000、來回 ₩40,000（來回只發 1 張憑證）。流程：售票處（3 樓）出示護照領憑證並簽免責同意書 → 託運行李櫃檯（1 樓）貼憑證託運 → 出境櫃檯辦理出境。沒貼憑證的球袋不能託運；名貴球具請自行投保；建議出航前 2 小時到達。
+- 自行車（FAQ Q32）：客房不能放，只能託運（含折疊式）：一般自行車單程 ₩40,000、折疊式單程 ₩20,000。高價自行車請妥善包裝。須簽託運免責同意書。
+- 特殊行李（Q23）：自行車、釣具等體積大或易損的行李。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/faq（Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304",4334,0.0026972,4.26,
+A24,2,en,What is the luggage limit from Osaka to Busan?,"The luggage limits for the PanStar Miracle on the Osaka to Busan route are as follows:
+
+* Carry-on baggage: Within 200 cm for the sum of three sides, and within 30kg. Quantities are unlimited and free of charge if conditions are met. Luggage carts are not allowed inside the immigration screening area at Busan International Passenger Terminal.
+* Checked baggage: There is no free allowance, and fees are charged based on weight at the 1st-floor luggage area: ₩10,000 for 1–20kg, with an additional ₩5,000 for every extra 5 kg. A checked baggage liability release form must be signed.
+* Special and oversized items: Items such as golf bags cannot be brought into cabins and must be checked in (requires pre-application 3 days before departure for a free voucher, or ₩20,000 one-way / ₩40,000 round-trip if applied on the day at the ticket office). Bicycles (including foldable ones) must also be checked (general bicycle: one-way ₩40,000; foldable bicycle: one-way ₩20,000) and require a liability release form. High-value items should be properly packaged, and passengers are advised to insure valuable sports gear themselves.
+* Important conditions: Baggage can only be checked if the passenger is traveling; unaccompanied luggage is not permitted. Valuables and fragile items must be reported to the counter beforehand, otherwise compensation may be limited. High-value items like bicycles, musical instruments, and paintings cannot be checked and must be kept in suite cabins.
+
+Source: https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",3,0.7645;0.737;0.7125,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;osaka-busan-panstar.md#3,"【釜山航線｜パンスターミラクル号】行李規定（一般行李）
+以韓文官網 FAQ（較新）為主，日文約款（2020 年修訂，可能過時）僅供對照。
+- 隨身行李（FAQ Q22，大阪航線）：三邊合計 200cm 以內、30kg 以內，符合條件則數量不限、免費。釜山國際客運站出入境審查區內不能使用行李推車。
+- 託運行李：沒有免費額度，在 1 樓行李區依重量計費：1～20kg ₩10,000，每多 5kg 加 ₩5,000（價格頁）。託運需簽「託運行李免責同意書」。
+- 日文約款對照（2020）：託運三邊合計 200cm、30kg；隨身 150cm、15kg；託運行李賠償上限每人 30,000 日圓。兩者數字不同，以官網現行說明為準。
+- 只有本人搭乘時才能託運行李，不能只寄行李不搭船（Q19）。
+- 貴重品、易碎品託運前要事先告知櫃檯，否則賠償可能受限；自行車、樂器、畫作等高價物品不可託運，應放在套房客艙（Q20）。
+- 食品與藥材：可攜帶，但須在下船前吃完；要帶入日本，須自行確認日本檢疫與通關規定（Q21）。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】高爾夫球袋、自行車與特殊行李
+- 高爾夫球袋（Miracle 號，公告 2026-10-26）：不可帶進客房，一定要當託運行李。出航日 3 天前事先申請：免費憑證；當天在售票處申請：單程 ₩20,000、來回 ₩40,000（來回只發 1 張憑證）。流程：售票處（3 樓）出示護照領憑證並簽免責同意書 → 託運行李櫃檯（1 樓）貼憑證託運 → 出境櫃檯辦理出境。沒貼憑證的球袋不能託運；名貴球具請自行投保；建議出航前 2 小時到達。
+- 自行車（FAQ Q32）：客房不能放，只能託運（含折疊式）：一般自行車單程 ₩40,000、折疊式單程 ₩20,000。高價自行車請妥善包裝。須簽託運免責同意書。
+- 特殊行李（Q23）：自行車、釣具等體積大或易損的行李。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/faq（Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price
+<<<chunk>>>
+【釜山航線｜パンスターミラクル号】附加費、稅金與旺季
+- 燃油附加費（每人，2026-11-01 起，公告 2026-10-23）：釜山出發 ₩27,000（原 ₩25,000）；大阪出發 ¥2,700（原 ¥2,500）。6 歲以下免。
+- 從大阪出發：大阪港碼頭使用費 700 日圓。國際觀光旅客稅 3,000 日圓（2 歲以上，2026-07-01 起由 1,000 日圓調漲；2026-06-30 前完成預訂並付款者維持 1,000 日圓）。
+- 從釜山出發：碼頭使用費與觀光振興金 ₩7,000。
+- 旺季（2026-07-01～12-31 公告）：釜山–大阪航線的旺季日為 7/30、31；8/2、3、10–14、16；9/18、20–25、28（公告列的日期只到 9/28）。旺季日不能使用折扣與免費乘船券；公告沒有寫票價差額；日期可能因運航情況調整。
+- 2026-11-01 起，日本免稅店購物改為「事後退稅」：先付含稅價，購買後 90 日內出境、由海關確認商品後退稅。大阪港無法現金退稅，公告建議用信用卡付款。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/310 ；https://www.panstarcruise.com/support/notice/280 ；https://www.panstarcruise.com/support/notice/272 ；https://www.panstarcruise.com/support/notice/304",4098,0.0021072,2.99,

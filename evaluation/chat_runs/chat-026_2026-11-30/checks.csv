@@ -1,5 +1,5 @@
-query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
-A25,1,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A25,1,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,"FAIL:內側房,團體房,海景房,皇家套房,總統套房,陽台套房",ok,ok,ok,False,,,names,True,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
 
 - 總統套房 PRESIDENTIAL SUITE：片道 ₩1,200,000／往復 ₩2,400,000（客室人数：2名）
 - 皇家套房 ROYAL SUITE：片道 ₩700,000／往復 ₩1,400,000（客室人数：3名）
@@ -14,7 +14,7 @@ A25,1,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to
 ソース: https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日: 2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A25,2,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
+A25,2,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,"FAIL:內側房,團體房,海景房,皇家套房,總統套房,陽台套房",ok,ok,ok,False,,,names,True,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
 
 - 總統套房 PRESIDENTIAL SUITE：片道 ₩1,200,000 / 往復 ₩2,400,000（客室人数：2名）
 - 皇家套房 ROYAL SUITE：片道 ₩700,000 / 往復 ₩1,400,000（客室人数：3名）
@@ -26,7 +26,7 @@ A25,2,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to
 來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A25,3,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
+A25,3,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,"FAIL:內側房,團體房,海景房,皇家套房,總統套房,陽台套房",ok,ok,ok,False,,,names,True,"大阪から釜山までのパンスターミラクル号の運賃は以下の通りです。
 
 - 總統套房 PRESIDENTIAL SUITE：片道 ₩1,200,000 / 往復 ₩2,400,000（客室人数：2名）
 - 皇家套房 ROYAL SUITE：片道 ₩700,000 / 往復 ₩1,400,000（客室人数：3名）
@@ -38,7 +38,7 @@ A25,3,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to
 來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A26,1,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪—釜山（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる2つの規定が存在します。購入時の最新の規定については、必ず乗車券を購入された窓口にご確認ください。
+A26,1,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,False,,,,False,"大阪—釜山（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる2つの規定が存在します。購入時の最新の規定については、必ず乗車券を購入された窓口にご確認ください。
 
 - 韓国公式サイト（大阪航線一般票）：付款後～出航 3 天前：全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
 - 日本語公式サイト（旅客運送約款）：取消料為票價的百分比：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消：全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
@@ -47,7 +47,7 @@ A26,1,大阪釜山的取消費怎麼算？ How are cancellation fees calculated 
 來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日期：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A26,2,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪・釜山航路（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる規定が存在します。
+A26,2,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,False,,,,False,"大阪・釜山航路（パンスターミラクル号）のキャンセル料については、韓国公式サイトと日本語公式サイトで異なる規定が存在します。
 
 ・韓国公式サイト（大阪航路一般チケット）
 支払後～出航3日前：全額返金
@@ -71,7 +71,7 @@ A26,2,大阪釜山的取消費怎麼算？ How are cancellation fees calculated 
 出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A26,3,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,False,,,,False,"大阪―釜山航路（パンスターミラクル号）のキャンセル料については、韓国語公式サイトと日本語公式サイトで異なる2つの規定が存在します。公式にはどちらが適用されるか明記されていないため、ご購入先の窓口にご確認ください。
+A26,3,大阪釜山的取消費怎麼算？ How are cancellation fees calculated for the Osaka–Busan ferry? 大阪―釜山のキャンセル料はどう計算されますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,False,,,,False,"大阪―釜山航路（パンスターミラクル号）のキャンセル料については、韓国語公式サイトと日本語公式サイトで異なる2つの規定が存在します。公式にはどちらが適用されるか明記されていないため、ご購入先の窓口にご確認ください。
 
 - **韓国語公式サイトの規定（大阪航線一般チケット）**
   - ご決済後～出航3日前まで：全額返金
@@ -96,14 +96,14 @@ A26,3,大阪釜山的取消費怎麼算？ How are cancellation fees calculated 
 ソース：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A27,1,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,False,ok,,,False,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+A27,1,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,False,ok,,,False,"上海航路は現在、旅客輸送を休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
 
 上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。官方在 2025-12-08 公告旅客輸送暫停，雖然後續官網的運航狀況與運航表仍列有「鑑真号」的航次，但未說明是否恢復載客，請直接向日中国際フェリー確認。
 
 來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日期：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A27,2,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,False,ok,,,False,"日本語：上海航路は現在、旅客輸送.休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+A27,2,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,FAIL,False,ok,,status_sentence_changed,True,"日本語：上海航路は現在、旅客輸送.休止しており、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
 
 上海航路（鑑真号）の現在の状態と公式案内は以下の通りです：
 - 官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
@@ -113,14 +113,14 @@ A27,2,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海�
 來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A27,3,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,FAIL,False,ok,,language,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+A27,3,上海航線現在有開嗎？ Is the Shanghai ferry running now? 上海航路は今、運航していますか？,True,True,ok,,True,,,,,FAIL,ok,ok,ok,FAIL,False,ok,,language;status_sentence_changed,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
 
 上海航線目前旅客運送暫停，官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表（鑑真号），但未說明是否恢復載客，請直接向日中国際フェリー確認。這項資料不代表現在可以購買或搭乘。
 
 來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
 
 Prices and schedules may change. Please check the latest official announcements.",
-A28,1,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪—釜山航線（パンスターミラクル号）のご乗船には、パスポートが必須です。
+A28,1,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪—釜山航線（パンスターミラクル号）のご乗船には、パスポートが必須です。
 
 - パスポート：領収書の受け取り（乗船券の引換）と出国手続きの両方に必要です。パスポートをお持ちでない場合は、乗船券を受け取ることができません。
 - パスポートの有効期限：公式FAQによると、海外旅行用パスポートの有効期限は残り6ヶ月以上あることが望ましく、乗船当日の残存有効期限によっては出国できない場合があります。実際の規定は各国政府のルールに従ってください。
@@ -131,7 +131,7 @@ A28,1,搭大阪釜山的船需要準備哪些證件？ What documents do I need 
 ソース：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A28,2,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪・釜山航路（パンスターミラクル号）のご乗船には、パスポートが必要です。パスポートがない場合、乗船券の引き換え（発券）はできません。
+A28,2,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪・釜山航路（パンスターミラクル号）のご乗船には、パスポートが必要です。パスポートがない場合、乗船券の引き換え（発券）はできません。
 
 主な必要書類と確認事項は以下の通りです：
 
@@ -146,7 +146,7 @@ A28,2,搭大阪釜山的船需要準備哪些證件？ What documents do I need 
 ソース：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A28,3,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪—釜山（パンスターミラクル号）のご乗船には、有効なパスポートが必要です。また、パスポートの残存有効期間やビザなどに関する公式の案内があります。
+A28,3,搭大阪釜山的船需要準備哪些證件？ What documents do I need for the Osaka–Busan ferry? 大阪―釜山のフェリーに乗るには、どんな書類が必要ですか？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪—釜山（パンスターミラクル号）のご乗船には、有効なパスポートが必要です。また、パスポートの残存有効期間やビザなどに関する公式の案内があります。
 
 - **パスポート**：領収書の発券および出国（出境）手続きに必須です。パスポートがない場合、乗船券を受け取ることはできません。海外旅行用パスポートの残存有効期間は少なくとも6ヶ月以上必要とされています（乗船当日の残存有効期間によっては出国できない場合もあります）。実際の規定は各国政府に従ってください。
 - **ビザ（日本）**：観光および訪問目的の場合、90日以内のビザ免除滞在が可能ですが、その他の目的については事前に日本領事館へお問い合わせください。なお、公式FAQには適用される国籍の記載がないため、その他の国籍の方は各自で各国政府または日本出入国在留管理庁へご確認ください。
@@ -156,7 +156,7 @@ A28,3,搭大阪釜山的船需要準備哪些證件？ What documents do I need 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
 
 來源：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstarcruise.com/support/notice/265 ；https://www.panstar.jp/（確認日期：2026-11-21）",
-A29,1,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪港から釜山へのパンスターミラクル号（Pan Star）の荷物制限についてご案内いたします。
+A29,1,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪港から釜山へのパンスターミラクル号（Pan Star）の荷物制限についてご案内いたします。
 
 結論として、手荷物は条件を満たせば無料ですが、受託手荷物は有料となります。また、ゴルフバッグや自転車、リチウム電池などの特殊な荷物にはそれぞれ規定があります。
 
@@ -171,7 +171,7 @@ A29,1,大阪港到釜山的行李限制是什麼？ What is the luggage limit fr
 ソース：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/ ；https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/notice/256（確認日：2026-11-21）
 
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
-A29,2,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪港から釜山までのパンスターミラクル号の手荷物制限に関する情報は以下の通りです。
+A29,2,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪港から釜山までのパンスターミラクル号の手荷物制限に関する情報は以下の通りです。
 
 * **機内持ち込み手荷物（FAQ Q22）**：3辺の合計が200cm以内、30kg以内で、条件を満たしていれば数量無制限で無料です。釜山国際ターミナルの出入国審査エリア内では荷物カートを使用できません。
 * **預け手荷物**：無料枠はなく、1階の手荷物エリアで重量に応じて料金がかかります。1～20kgは₩10,000、5kg増えるごとに₩5,000追加されます。お預けの際は「受託手荷物免責同意書」への署名が必要です。本人乗船時のみお預け可能で、荷物のみの発送はできません（Q19）。
@@ -182,7 +182,7 @@ A29,2,大阪港到釜山的行李限制是什麼？ What is the luggage limit fr
 価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
 
 來源：https://www.panstarcruise.com/support/faq（Q19、Q20、Q21、Q22、Q23、Q24、Q32）；https://www.panstarcruise.com/product/osaka/price ；https://www.panstar.jp/article/ ；https://www.panstarcruise.com/support/notice/313 ；https://www.panstarcruise.com/support/notice/256（確認日期 2026-11-21）",
-A29,3,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,False,,,,False,"大阪港から釜山へのパンスターミラクル号の手荷物制限は以下の通りです。
+A29,3,大阪港到釜山的行李限制是什麼？ What is the luggage limit from Osaka to Busan? 大阪港から釜山までの荷物制限は？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,False,,,,False,"大阪港から釜山へのパンスターミラクル号の手荷物制限は以下の通りです。
 
 *   **機内持ち込み手荷物（FAQ Q22、大阪航路）：** 三辺の合計が200cm以内、30kg以内で、条件を満たしていれば数量無制限で無料です。釜山国際客運ターミナルの出入境審査エリア内では荷物用カートは使用できません。
 *   **受託手荷物：** 無料枠はなく、1階の手荷物エリアで重量に応じて料金がかかります（1～20kgは₩10,000、5kg増すごとに₩5,000追加）。受託には「受託手荷物免責同意書」への署名が必要です。本人が乗船する場合のみ預けることができます。
