@@ -17,6 +17,8 @@ do not type the placeholder by hand.
 | v5.2 | 2026-11-30 | Append a short section **after** the retrieval result: 「輸出前最後檢查：回答語言」 (ja → whole answer in Japanese incl. closing sentence and translate the Chinese content item by item; en → English; multi-language question → Japanese; keep amounts, ship names, cabin names, URLs). One variable only. For [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) | **deployed** (published 2026-11-30). chat-017: ja/en body language 14/20 (was 8/20); chat-018: buttons 11/15 (was 3/15); chat-019/020: Chinese regression 15/15, no violations |
 | v5.3 | 2026-11-30 | Rule 3 status sentence given once per language (zh/ja/en); rule 10-1 price-line labels per language; language rule 3 adds "do not announce which language you chose". For FKB-009 | **deployed**. chat-021/022: ja/en body language 20/20, buttons 13/15, Chinese regression 15/15. Side effects: A26 got the Shanghai sentence once, A27 printed a Chinese duplicate 3/3 |
 | v5.4 | 2026-11-30 | Rule 3: output only the sentence in the answer language, and only for Shanghai questions; tail section: multi-language question → Japanese "even if the first language is Chinese" | **deployed**. chat-025/026: ja/en 20/20, buttons 14/15, Chinese regression 15/15, no wrong-route sentence; Chinese duplicate status sentence remains in A27 (2/3) and A20 (1/20) |
+| v5.5 | 2026-11-30 | Name glossary (ship, company, cabin names per language; own wording where no official one exists); language rule: the latest message decides; new rule 3-1 (fare direction: Japan-departure JPY table vs Shanghai-departure RMB table); rule 3 relevance judged on the latest message only; new Japanese status sentence without 「旅客輸送を」 (the old one was corrupted 5/19). For [FKB-014](../docs/issues/FKB-014-names-labels-and-cross-turn-language.md) | superseded by v5.5.1. chat-031–036: names wrong 0/27 (was 19/27), cross-turn leaks 0, Chinese regression 15/15; fixed labels (來源, 確認日期) still Chinese in ja/en answers (found by reading) |
+| v5.5.1 | 2026-11-30 | 「輸出格式」 gets a per-language last line (來源／出典／Source…); rule 5 and the tail section say labels follow the answer language and forbid 來源, 確認日期, 單程, 來回, 客房人數 in ja/en answers | **deployed** (final for now). chat-037–042: language mismatch 0/27, 0/20, buttons 1/15, names wrong 1/20, Chinese regression 15/15; remaining: buttons miss the source URL 3/15, A21 (zh) once with Japanese labels |
 
 ## 為什麼有這些規則（每條規則的依據）
 
@@ -183,3 +185,10 @@ v5.4 (two edits):
 2. Tail section, multi-language bullet: 「同一則問題含多種語言 → 用日本語（即使第一種語言是中文也一樣），直接開始回答，不要說明選了哪種語言。」
 
 Results and the remaining defect: [FKB-009](../docs/issues/FKB-009-answer-language-mismatch.md) (chat-021 to chat-028).
+
+## v5.5 and v5.5.1 changes (deployed 2026-11-30)
+
+The whole deployed prompt is kept in [`system-prompt-v5.5.1.md`](system-prompt-v5.5.1.md) (the retrieval chip is written as `{{#context#}}`; in Dify it is the chip, insert it with the `/` picker).
+v5.5 changed several places at once because they are one problem seen from different sides (details and numbers: [FKB-014](../docs/issues/FKB-014-names-labels-and-cross-turn-language.md)): the old rule 「專有名詞保留原文」 produced Japanese ship names in Chinese answers; the Japanese JPY table and the fixed output format pulled answers toward Japanese and Chinese; the conversation history carried the previous turn's language and the Shanghai status sentence.
+Trade-off: with six edits in one version, a good result cannot be attributed to one of them.
+The Chinese ship names and the cabin translations in the glossary are this project's own wording (no official Chinese name was found); the mapping between the Japan-departure and Shanghai-departure cabin names is deliberately not made because the official site does not state it.

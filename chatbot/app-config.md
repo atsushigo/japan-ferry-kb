@@ -56,8 +56,33 @@ The ELSE reply also lists three example questions (tested to hit the knowledge b
 | Glued output | cause confirmed (Gemini overload, node retry); with retry off and published, 0/20 | FKB-008 |
 | Suspension first | prompt v4: A10 x10 and A2 x10 state the suspension first | FKB-010 |
 | Overview questions | overview chunk ranks first for general questions; vague Japanese phrasing gets the fixed reply with suggestions | FKB-012 |
-| Language | v5.1: Chinese regression 12/12; ja/en body correct 8/20 (was 0/15), closing sentence 20/20; deferred | FKB-009 |
+| Language | v5.4: ja/en body 20/20, buttons 14/15 (FKB-009); v5.5.1: ship/cabin names and fixed labels in the answer language, one language per answer, latest message decides (names wrong 19/27 -> 0/27, language mismatch 16/27 -> 0/27) | FKB-009, FKB-014 |
 | Cost | about USD 0.002 per request with four chunks (reported by Dify, free tier) | — |
+
+## Features switched on (Dify "Features" panel)
+
+| Feature | Setting |
+|---|---|
+| Opening statement and opening questions | trilingual buttons, see [`opening-questions.md`](opening-questions.md) |
+| Citations and attribution | on |
+| Next-step question suggestions (2026-11-30) | on; model Gemini 3.5 Flash-Lite (same as the answer, to save the free quota); **custom prompt** below |
+
+This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else.
+
+```text
+You suggest follow-up questions for a ferry information chatbot. Predict the three questions the user is most likely to ask next.
+
+Scope: the chatbot only knows two international ferry routes from Kansai: Osaka–Busan (Pan Star) and Osaka/Kobe–Shanghai (Jianzhen, China-Japan International Ferry). It can answer about: fares by cabin, cancellation and refund rules, check-in time and boarding, required documents, luggage rules, schedules, and the current status of each route. Passenger service on the Shanghai route is currently suspended.
+
+Rules:
+- Every question must be answerable within the scope above. Never suggest questions about other routes, domestic ferries, flights, weather, sightseeing, restaurants, hotels, or booking on the user's behalf.
+- Do not repeat a question the user already asked in this conversation.
+- Write in the same language as the assistant's latest response (Traditional Chinese, Japanese, or English). Do not mix languages.
+- Each question is under 20 characters (Chinese/Japanese) or under 10 words (English), and is a complete question.
+- Output only a JSON array like ["question1", "question2", "question3"], nothing else.
+```
+
+Check: `python3 evaluation/run_suggest.py --name sugg-001 --ids A1,A7,A8,A10,A3,A21,A16,A25 --repeat 2` (Dify `GET /messages/{id}/suggested`). Result (sugg-001, 16 requests): always 3 questions, language equal to the answer, no out-of-scope topic, no repeat of the question just asked, no booking promise. Two requests were flagged by the word list only because of the word 「航班」 (used for the ship timetable). Small sample; the model sometimes alternates 航班/船班.
 
 ## Still to do
 
