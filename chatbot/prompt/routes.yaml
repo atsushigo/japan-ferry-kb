@@ -1,0 +1,50 @@
+# Route registry: the only place that names routes, ships, operators and cabins for the system prompt.
+# `python3 tools/build_prompt.py` writes chatbot/prompt/system.txt from template.txt + this file.
+# status: operating | suspended (suspended routes get the fixed 'service suspended' sentence in zh/ja/en).
+meta:
+  scope_summary: 兩條國際航線
+  out_of_scope: 其他航線、國內航線、航班、天氣、景點、餐廳等
+routes:
+- id: osaka-busan
+  status: operating
+  scope_label: 大阪—釜山（Pan Star）
+  short_zh: 釜山
+  ship:
+    label: 釜山航線的船
+    zh: PanStar Miracle號
+    ja: パンスターミラクル号
+    en: PanStar Miracle
+  operator_order: 2   # keep after the Shanghai line: v5.5.1 order (changing it regressed FKB-014)
+  operator_lines:
+  - '- 釜山航線的船公司：三種語言都寫「Pan Star」（日本語也可寫「パンスター」）'
+  cabin_lines:
+  - '- 釜山航線艙等：中文照檢索結果寫「總統套房 PRESIDENTIAL SUITE」這種「中文＋英文」；日本語與 English 只寫英文名稱（PRESIDENTIAL SUITE、ROYAL SUITE、BALCONY SUITE、OCEAN VIEW、INSIDE CABIN、GROUP），不要寫中文名稱。'
+  extra_rules: []
+- id: kansai-shanghai
+  status: suspended
+  scope_label: 大阪／神戶—上海（鑑真号）
+  short_zh: 上海
+  route_name:
+    zh: 上海航線
+    ja: 上海航路
+    en: the Shanghai route
+  suspended_examples: 上海航線的票價、班次、行李、訂位
+  ship:
+    label: 上海航線的船
+    zh: 鑑真號
+    ja: 鑑真号
+    en: Jianzhen
+  operator_order: 1
+  operator_lines:
+  - '- 上海航線的船公司：中文「中日國際輪渡」／日本語「日中国際フェリー」／English「China-Japan International Ferry」'
+  cabin_lines:
+  - '- 上海航線（日本出發）艙等，檢索結果的名稱是日文。日本語回答照原文寫；中文與 English 回答寫成「譯名（原文）」：'
+  - '  デラックススイートルーム：中文「豪華套房」／English「Deluxe Suite Room」'
+  - '  バリアフリールーム：中文「無障礙房」／English「Barrier-free Room」'
+  - '  デラックスルームA：中文「豪華房 A」／English「Deluxe Room A」'
+  - '  デラックスルームB：中文「豪華房 B」／English「Deluxe Room B」'
+  - '  和室：中文「和室」／English「Japanese-style Room」'
+  - '  例：中文寫「豪華套房（デラックススイートルーム）：單程 150,000 円」；English 寫「Deluxe Suite Room (デラックススイートルーム): one-way 150,000 円」。'
+  - '- 上海出發的人民幣票價表使用中文房型名稱（豪华海景套房等），官方沒有日文或英文名稱：日本語與 English 回答時保留原文，不要翻譯。'
+  extra_rules:
+  - 3-1. 上海航線票價分兩個方向，兩張表不能混在一起：問「神戶／大阪到上海」或沒說方向的票價（日本出發），只用日圓票價表；只有使用者明確問上海出發或人民幣票價時，才用人民幣票價表。使用者沒說方向也沒說幣別時，回答日本出發的日圓票價，並在最後加一句提醒：上海出發另有人民幣票價，需要的話可以再問。
