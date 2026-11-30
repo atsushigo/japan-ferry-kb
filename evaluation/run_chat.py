@@ -13,7 +13,8 @@ answers (FKB-007). One preview proves little; use --repeat.
 
 Configuration (environment or .env in the repo root, never committed):
     DIFY_BASE_URL        default https://api.dify.ai/v1
-    DIFY_APP_API_KEY     the chat APP key (not the knowledge-base key)
+    DIFY_STG_APP_API_KEY the STG chat app key (default target)
+    DIFY_APP_API_KEY     the PUBLISHED (PROD) app key; only used with --target prod --allow-prod
 
 The model name is not returned by the API, so pass it with --model (it is only a label stored in
 config.json; the real model is whatever the Dify app is set to at that moment).
@@ -67,6 +68,22 @@ def git_info() -> dict:
         return {"commit": None, "dirty": None}
 
 
+def app_key(target: str, allow_prod: bool) -> str:
+    """Tests run against the STG app by default. The published (PROD) app is only used on purpose:
+    --target prod --allow-prod. A STG key that equals the PROD key is refused."""
+    prod = os.environ.get("DIFY_APP_API_KEY", "")
+    stg = os.environ.get("DIFY_STG_APP_API_KEY", "")
+    if target == "prod":
+        if not allow_prod:
+            raise SystemExit("refusing to test the published (PROD) app: add --allow-prod if you really mean it")
+        return prod
+    if not stg:
+        raise SystemExit("set DIFY_STG_APP_API_KEY in .env (the STG app key); tests no longer default to the PROD key")
+    if stg == prod:
+        raise SystemExit("DIFY_STG_APP_API_KEY equals the PROD key: refusing to run")
+    return stg
+
+
 def ask(base: str, key: str, query: str, timeout: int = 120, conversation_id: str = ""):
     body = json.dumps({"inputs": {}, "query": query, "response_mode": "blocking",
                        "conversation_id": conversation_id, "user": "eval-runner"}).encode("utf-8")
@@ -93,13 +110,15 @@ def main() -> None:
     ap.add_argument("--model", default="unspecified", help="label only; the Dify app decides the real model")
     ap.add_argument("--prompt-version", default="unspecified")
     ap.add_argument("--note", default="")
+    ap.add_argument("--target", choices=["stg", "prod"], default="stg", help="which app to test (default: stg)")
+    ap.add_argument("--allow-prod", action="store_true", help="required together with --target prod")
     ap.add_argument("--out-root", default=str(ROOT / "evaluation" / "chat_runs"))
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
     load_dotenv(ROOT / ".env")
     base = os.environ.get("DIFY_BASE_URL", "https://api.dify.ai/v1").rstrip("/")
-    key = os.environ.get("DIFY_APP_API_KEY", "")
+    key = "" if a.dry_run else app_key(a.target, a.allow_prod)
 
     qs = list(csv.DictReader(open(a.questions, encoding="utf-8", newline="")))
     if a.ids:
@@ -114,7 +133,7 @@ def main() -> None:
         print(f"\n{total} requests, about {total * a.delay / 60:.1f} min at {a.delay}s spacing -> {base}/chat-messages")
         return
     if not key:
-        raise SystemExit("set DIFY_APP_API_KEY in .env (the chat app key, see .env.example)")
+        raise SystemExit("no API key for the selected target (see .env.example)")
 
     out = Path(a.out_root) / f"{a.name}_{date.today().isoformat()}"
     if out.exists():
@@ -177,7 +196,7 @@ def main() -> None:
     config = {
         "run": a.name, "date": date.today().isoformat(), "note": a.note,
         "model_label": a.model, "prompt_version": a.prompt_version,
-        "git": git_info(), "repeat": a.repeat, "delay_s": a.delay,
+        "git": git_info(), "target": a.target, "repeat": a.repeat, "delay_s": a.delay,
         "questions_file": os.path.relpath(a.questions, ROOT), "questions_sha256": sha256(Path(a.questions)),
         "questions_run": [q["id"] for q in qs],
         "knowledge_files": {p.name: sha256(p) for p in sorted((ROOT / "knowledge").glob("*.md"))},
