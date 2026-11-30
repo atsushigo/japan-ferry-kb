@@ -5,7 +5,7 @@ run-name: Offline checks / オフライン検査 (${{ github.event_name }}, ${{ 
 # Online regression tests (evaluation/run_chat.py) are run by hand against the STG app, never from here.
 on:
   push:
-    branches: [main]
+    branches: [main, stg]
   pull_request:
 
 permissions:
