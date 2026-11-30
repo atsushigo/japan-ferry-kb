@@ -18,7 +18,7 @@ PATTERNS = {
     "private key": re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
 }
 PUBLISHED_APP = "zrHrT57PRLr6SimH"  # the public chat URL shared with others; never recreate/replace that app
-ALLOWED_URL_FILES: set[str] = set()  # it lives only in the GitHub About field, not in files
+ALLOWED_URL_FILES = {"tools/check_repo.py"}  # this file holds the id to look for; otherwise it lives only in the GitHub About field
 
 
 def tracked():
