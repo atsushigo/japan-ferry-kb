@@ -1,5 +1,7 @@
 # System prompt (Dify chatflow app `Kansai Ferry Guide`)
 
+**Since v5.5.1 the prompt text lives in [`prompt/system.txt`](prompt/system.txt) (see [`prompt/README.md`](prompt/README.md)); `python3 tools/dsl.py paste` prints the one block to paste and `check` compares it with the exported DSL.**
+
 Paste into the **SYSTEM** field of the LLM node. At the very end, insert the retrieval result
 with the `/` variable picker (choose 「上下文」 / the knowledge-retrieval `result`); it renders as a chip,
 do not type the placeholder by hand.
