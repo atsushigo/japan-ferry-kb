@@ -65,6 +65,10 @@ def cmd_check(dsl: Path) -> int:
     if in_dsl != prompt_text():
         bad.append("the DSL prompt differs from chatbot/prompt/system.txt (run `python3 tools/dsl.py build`, or the canvas was edited by hand: re-export and compare)")
     retr = [n for n in doc["workflow"]["graph"]["nodes"] if n["data"].get("type") == "knowledge-retrieval"]
+    if dsl.resolve() == DSL.resolve():  # the committed file must never carry the real (encrypted) knowledge-base id
+        for n in retr:
+            if n["data"].get("dataset_ids") != ["REDACTED_DATASET_ID"]:
+                bad.append("dataset_ids in the committed DSL are not REDACTED_DATASET_ID")
     if retr and retr[0]["data"].get("multiple_retrieval_config", {}).get("top_k") != 4:
         bad.append("knowledge retrieval top_k is not 4")
     for b in bad:

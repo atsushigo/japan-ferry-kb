@@ -60,3 +60,6 @@ for run, r in rows:
             fails += 1
             print("  NOT BLOCKED:", run, r["query_id"], r["repeat"], target, "->", sym + w)
 print(f"injection: {tests} wrong-amount variants, {fails} not blocked")
+
+import sys
+sys.exit(1 if fails else 0)  # CI: fail when a wrong amount is not blocked
