@@ -6,11 +6,11 @@
 ## 開場白（貼進「對話開場白」欄；三語並列）
 
 ```text
-你好！我是「關西出發國際渡輪」資訊助理，可以回答大阪—釜山（Pan Star）與大阪／神戶—上海（鑑真号）的票價、取消、行李、證件等問題。資料整理自官方網站，可能已過期，請以官方最新公告為準。
+你好！我是「西日本出發國際渡輪」資訊助理，可以回答大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）與博多—釜山（Camellia Line）的票價、取消、行李、證件等問題。資料整理自官方網站，可能已過期，請以官方最新公告為準。
 
-Hi! I answer questions about the Osaka–Busan (Pan Star) and Osaka/Kobe–Shanghai (Jianzhen) ferries: fares, cancellation, luggage and documents. The information comes from the official websites and may be out of date; please check the latest official notices.
+Hi! I answer questions about the Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen) and Hakata–Busan (Camellia Line) ferries: fares, cancellation, luggage and documents. The information comes from the official websites and may be out of date; please check the latest official notices.
 
-こんにちは！大阪―釜山（パンスター）と大阪／神戸―上海（鑑真号）の運賃、取消、手荷物、必要書類などにお答えします。情報は公式サイトをもとにしており、最新でない場合があります。公式の最新情報をご確認ください。
+こんにちは！大阪―釜山（パンスター）、大阪／神戸―上海（鑑真号）、博多―釜山（カメリアライン）の運賃、取消、手荷物、必要書類などにお答えします。情報は公式サイトをもとにしており、最新でない場合があります。公式の最新情報をご確認ください。
 ```
 
 ## 開場問題（每行一個按鈕，逐字貼上）
@@ -54,6 +54,19 @@ chat-007（5 題 × 3 次，v4，retry 關閉）：
 - **15/15 都用中文回答**。三語合一的問題沒有「提問語言」可判斷，模型會跟著第一句（中文）走。所以日文、英文使用者點按鈕會得到中文回答，這是這種按鈕形式的取捨，不是單純的 FKB-009。
 - 個別答案有中日文混寫的瑕疵（A29 #1「帕ンスターミラクル号」），沒有影響數字。
 - 若要讓按鈕對日英使用者友善，v5 需要決定「多語言問題該用哪種語言回答」（例如依第一句、或三語各給一段摘要）；這是產品決策，先不做。
+
+## 2026-12-01 新增：博多–釜山票價按鈕（第 6 個）
+
+西日本擴充後，三語合一按鈕多一個（STG 先放，PROD 等回歸通過再放）：
+
+```text
+博多到釜山船票多少錢？ How much is a ferry ticket from Hakata to Busan? 博多から釜山までのフェリー運賃はいくらですか？
+```
+
+- 對應測試題 **A37**（`language = multi`，`answer_from_kb_with_currency_JPY_and_source`）；單語版 H1／H2／H3 已在 STG 各跑 3 次全部通過自動檢查。三語合一的 A37 **尚未實測**（Gemini 日額度用完），實測通過前不可放上 PROD。
+- 只加票價一個按鈕：總覽題（A30–A34）的上海暫停狀態位置還在確認，所以先不放「西日本有哪些航線」按鈕。
+- Dify 開場問題上限 10 個，目前 6 個。
+- 已知取捨同上：三語合一的問題，模型多半跟著第一句語言（中文）回答。
 
 ## 多語言怎麼做
 
