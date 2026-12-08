@@ -16,6 +16,7 @@ Adding a route is data, not a prompt rewrite. / v5.5.2 以降、プロンプト�
 ## 3. Dify 側（手動 / by hand）
 - [ ] Knowledge base: upload the new files (same chunk settings: `\n\n`, 1500, overlap 50, high quality, gemini-embedding-2). / ナレッジベースに追加。
 - [ ] The fixed texts outside the prompt: 「直接回覆 2」 (the message for no retrieval result lists the routes), opening statement and opening questions (`chatbot/opening-questions.md`), app description. / プロンプト外の固定文（直接回覆 2、開始時の質問、説明文）を更新。
+- [ ] If an existing route shares a place name with the new one (e.g. Osaka–Busan vs Hakata–Busan), rename the old route's labels first (chunk headings in `knowledge/`, glossary lines in `routes.yaml`), re-upload that file, then add the new route. `expected_sections` in `questions.csv` match by substring, so they survive a prefix such as 「大阪–」. Also update the overview file `knowledge/overview-routes.md`. / 地名が被る既存航線は先にラベルを改名する。総覧ファイルも更新。
 - [ ] Retrieval: re-measure the threshold range. Similar chunks of different routes (cancellation, luggage) compete for Top K 4; out-of-scope questions (for example 「福岡到釜山」 once Hakata–Busan is in) become in-scope, so the calibration set must be rewritten. / 閾値の再校正（`evaluation/run_recall.py`）。
 
 ## 4. 測試 / Tests (on STG first)
