@@ -6,13 +6,13 @@
 | App type | Chatflow |
 | Model provider | Google Gemini (API key is stored in Dify's model-provider settings, never in this repo) |
 | LLM | `gemini-3.5-flash-lite` (free tier). Comparison candidate `gemini-3.8-flash` is not usable for repeated tests on the free tier (20 requests/day), see [FKB-006](../docs/issues/FKB-006-llm-model-comparison-and-billing.md) |
-| System prompt | v5.1 deployed, see [`system-prompt.md`](system-prompt.md) |
+| System prompt | v5.6.0 deployed on PROD 2026-12-08 (STG #14), see [`system-prompt.md`](system-prompt.md) |
 | Embedding | `gemini-embedding-2` (**do not change**: scores and the 0.71 threshold depend on it) |
 | Retrieval | vector search, rerank off, **Top K 4 in the flow's retrieval node** (the DSL says `top_k: 4`; the recall tests used Top K 5), score threshold 0.71 (see the note under "Flow"; the DSL has no threshold field in the node). Knowledge base = `osaka-busan-panstar.md`, `kansai-shanghai-shinganjin.md`, `overview-routes.md` |
 | Memory window | off |
 | LLM options | Grounding / URL context / Code execution = False (must stay off: answers come only from the knowledge base). Gemini 3 models expose no temperature setting |
 | Failed-call retry | **off, and published** (see "Publishing" below and [FKB-008](../docs/issues/FKB-008-glued-two-generations.md)) |
-| Opening statement / questions | trilingual greeting plus five buttons, each button holds the zh / en / ja version of one question joined by spaces, see [`opening-questions.md`](opening-questions.md) |
+| Opening statement / questions | trilingual greeting plus six buttons (the sixth is the Hakata–Busan fare), each button holds the zh / en / ja version of one question joined by spaces, see [`opening-questions.md`](opening-questions.md) |
 
 ## Flow
 
@@ -65,7 +65,7 @@ The ELSE reply also lists three example questions (tested to hit the knowledge b
 |---|---|
 | Opening statement and opening questions | trilingual buttons, see [`opening-questions.md`](opening-questions.md) |
 | Citations and attribution | on |
-| Next-step question suggestions (2026-11-30) | on; model Gemini 3.5 Flash-Lite (same as the answer, to save the free quota); **custom prompt** below |
+| Next-step question suggestions (2026-11-30) | on; model Gemini 3.5 Flash-Lite (same as the answer, to save the free quota); **custom prompt** below. Since the 2026-12-01 quota incident PROD runs this feature on Gemini 3.1 Flash Lite (separate daily quota); with it, suggestions for an English question have come back in Chinese (observed once) |
 
 This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else.
 

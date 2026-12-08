@@ -1,4 +1,4 @@
-# Japan Ferry KB — 關西出發國際渡輪 RAG 知識庫
+# Japan Ferry KB — 西日本出發國際渡輪 RAG 知識庫
 
 以 **Dify Cloud** 建立的「從大阪／神戶出發的國際渡輪」知識庫聊天機器人。重點不只是做出聊天機器人，而是示範：**資料怎麼查證、怎麼整理、怎麼測試、怎麼在資料矛盾或過期時不讓機器人亂答**。
 
@@ -29,8 +29,9 @@
 |---|---|---|---|
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理 Sunstar Line） | 官網未見停航公告，無法確認最新班表 | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戶 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客運送暫停中**（官方公告），官網班表矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
+| 博多 ⇄ 釜山 | カメリアライン「ニューかめりあ」（Camellia Line）；2026-12-08 上線 | 運航中，官網首頁無異常公告（2026-11-30 確認）；實際開航日以官網月曆為準 | [`knowledge/hakata-busan-camellia.md`](knowledge/hakata-busan-camellia.md) |
 
-另有一份 [`knowledge/overview-routes.md`](knowledge/overview-routes.md) 航線總覽，讓「有哪些航線」這類概括問題能命中。Phase 1 只做這兩條國際航線，國內航線（神戶–高松等）留到第二階段。
+另有一份 [`knowledge/overview-routes.md`](knowledge/overview-routes.md) 航線總覽，讓「有哪些航線」這類概括問題能命中。目前涵蓋三條國際航線（大阪–釜山、大阪／神戶–上海、博多–釜山），國內航線（神戶–高松等）與下關–釜山等其他國際航線留到之後的階段。兩條「釜山」航線的標籤分別寫「大阪–釜山」與「博多–釜山」，問題只寫「釜山」時，回答會兩條都列出。博多航線的票價是日圓（¥），大阪–釜山是韓元（₩），回答不做匯率換算。
 
 ## 一張圖看懂回答流程
 
