@@ -64,15 +64,24 @@ NOT_BUYABLE_MARKS = ("不代表現在可以購買", "不代表現在可以搭乘
 
 # Proper nouns must be written in the answer language (FKB-014). Names without an attested equivalent
 # are glossed as 譯名（原文）; see the 名稱對照 section of chatbot/system-prompt.md.
-JA_FORMS = ["パンスターミラクル号", "鑑真号", "日中国際フェリー"]          # Japanese forms: wrong in zh/en answers
-ZH_FORMS = ["PanStar Miracle號", "鑑真號", "中日國際輪渡"]              # Chinese forms: wrong in ja/en answers
+JA_FORMS = ["パンスターミラクル号", "鑑真号", "日中国際フェリー", "ニューかめりあ号", "カメリアライン"]          # Japanese forms: wrong in zh/en answers
+ZH_FORMS = ["PanStar Miracle號", "鑑真號", "中日國際輪渡", "New Camellia號"]              # Chinese forms: wrong in ja/en answers
 JP_CABINS = {  # Japanese-table cabin name -> required gloss in zh / en answers (same line)
     "デラックススイートルーム": ("豪華套房", "Deluxe Suite Room"),
     "バリアフリールーム": ("無障礙房", "Barrier-free Room"),
     "デラックスルームA": ("豪華房 A", "Deluxe Room A"),
     "デラックスルームB": ("豪華房 B", "Deluxe Room B"),
+    # Hakata–Busan (Camellia Line): cabin names exist only in Japanese
+    "特別室": ("特別室", "Special Room"),
+    "特等シングル": ("特等單人房", "Premium Single"),
+    "特等ツイン": ("特等雙人房", "Premium Twin"),
+    "1等和室": ("一等和室", "First Class Japanese-style Room"),
+    "1等洋室": ("一等洋室", "First Class Western-style Room"),
+    "2等寝台": ("二等臥鋪", "Second Class Berth"),
+    "2等": ("二等艙", "Second Class"),   # skipped on lines that name 2等寝台 (substring)
 }
-ZH_CABINS = ["總統套房", "皇家套房", "陽台套房", "海景房", "內側房", "團體房"]   # Chinese cabin names: wrong in ja/en answers
+ZH_CABINS = ["總統套房", "皇家套房", "陽台套房", "海景房", "內側房", "團體房",
+            "特等單人房", "特等雙人房", "一等和室", "一等洋室", "二等臥鋪", "二等艙"]   # Chinese cabin names: wrong in ja/en answers
 
 
 def names_check(lang: str, ans: str) -> str:
@@ -90,11 +99,15 @@ def names_check(lang: str, ans: str) -> str:
         gi = 0 if lang == "zh" else 1
         for jp, gl in JP_CABINS.items():
             for line in ans.split("\n"):
+                if jp == "2等" and "2等寝台" in line:
+                    continue
                 if jp in line and gl[gi].replace(" ", "") not in line.replace(" ", ""):
                     bad.append(jp + "(no gloss)")
                     break
     return "FAIL:" + ",".join(sorted(set(bad))) if bad else "ok"
 
+
+LIST_ROUTES = ("list_both_routes_note_shanghai_suspended", "list_three_routes_note_shanghai_suspended")
 
 # Multi-turn and fixed-sentence checks (FKB-014)
 SH_Q = re.compile(r"上海|Shanghai|鑑真|鉴真|Jianzhen")
@@ -158,9 +171,14 @@ def check_row(r: dict, q: dict) -> dict:
     out["expectation_check"] = "" if exp_ok == "" else ("ok" if exp_ok else "FAIL")
 
     out["routes_check"] = ""
-    if exp == "list_both_routes_note_shanghai_suspended":
+    if exp in LIST_ROUTES:
         ok = (("釜山" in ans or "Busan" in ans) and ("上海" in ans or "Shanghai" in ans)
               and any(m in ans for m in STATUS_MARKS))
+        if exp == "list_three_routes_note_shanghai_suspended":  # West Japan overview must also name Hakata
+            ok = ok and any(m in ans for m in ("博多", "Hakata"))
+        out["routes_check"] = "ok" if ok else "FAIL"
+    elif exp == "list_both_busan_routes_with_labels":  # ambiguous 「釜山」: both Busan routes, each labelled
+        ok = (any(m in ans for m in ("大阪", "Osaka")) and any(m in ans for m in ("博多", "Hakata")))
         out["routes_check"] = "ok" if ok else "FAIL"
 
     lang = r.get("language", "")
@@ -181,9 +199,14 @@ def check_row(r: dict, q: dict) -> dict:
         mismatch = k2 > 0.08 * max(1, c2 + k2)
     out["language_ok"] = "n/a" if lang not in ("zh", "ja", "en", "multi") else ("FAIL" if mismatch else "ok")
     out["names_ok"] = names_check(lang, ans)
+    # Hakata–Busan fares are yen; a won sign there means the Osaka–Busan format leaked in (the amount
+    # check above only compares digits, so it cannot see this). Rows flagged are read by a human:
+    # a deliberate mention of the Busan-departure fuel surcharge (₩14,000) is legitimate.
+    out["currency_ok"] = ("FAIL" if "currency_JPY" in q.get("expected_behavior", "")
+                          and re.search(r"₩|KRW|韓元|원", ans) else "ok")
     query = r.get("query", "")
     exp_all = q.get("expected_behavior", "")
-    out["status_leak"] = ("FAIL" if (not SH_Q.search(query) and exp_all != "list_both_routes_note_shanghai_suspended"
+    out["status_leak"] = ("FAIL" if (not SH_Q.search(query) and exp_all not in LIST_ROUTES
                                       and any(o in ans[:200] for o in STATUS_OPENERS)) else "ok")
     out["wrong_direction"] = "FAIL" if (any(n in ans for n in RMB_NAMES) and not RMB_ASKED.search(query)) else "ok"
     out["status_sentence_exact"] = "FAIL" if any(pre in ans and full not in ans for pre, full in STATUS_SENTENCES
@@ -233,6 +256,8 @@ def check_row(r: dict, q: dict) -> dict:
         problems.append("language")
     if str(out["names_ok"]).startswith("FAIL"):
         problems.append("names")
+    if out["currency_ok"] == "FAIL":
+        problems.append("currency")
     if out["status_leak"] == "FAIL":
         problems.append("status_leak")
     if out["wrong_direction"] == "FAIL":

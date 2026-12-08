@@ -133,12 +133,23 @@ def main() -> None:
     ap.add_argument("--delay", type=float, default=6.5,
                     help="seconds between requests (6.5 keeps the Sandbox plan under 10 requests/minute)")
     ap.add_argument("--dry-run", action="store_true", help="print the requests, call nothing")
+    ap.add_argument("--target", choices=["stg", "prod"], default="stg",
+                    help="which knowledge base to query (default: stg; prod needs --allow-prod)")
+    ap.add_argument("--allow-prod", action="store_true", help="required together with --target prod")
     a = ap.parse_args()
 
     load_dotenv(ROOT / ".env")
     base = os.environ.get("DIFY_BASE_URL", "https://api.dify.ai/v1").rstrip("/")
-    key = os.environ.get("DIFY_KB_API_KEY", "")
-    dataset = os.environ.get("DIFY_DATASET_ID", "")
+    if a.target == "prod":
+        if not a.allow_prod:
+            raise SystemExit("--target prod needs --allow-prod (tests run against the STG knowledge base by default)")
+        key = os.environ.get("DIFY_KB_API_KEY", "")
+        dataset = os.environ.get("DIFY_DATASET_ID", "")
+    else:  # the STG knowledge base has its own key and id; the PROD ones are never used by default
+        key = os.environ.get("DIFY_STG_KB_API_KEY", "")
+        dataset = os.environ.get("DIFY_STG_DATASET_ID", "")
+        if (key and key == os.environ.get("DIFY_KB_API_KEY")) or (dataset and dataset == os.environ.get("DIFY_DATASET_ID")):
+            raise SystemExit("the STG knowledge-base key/id equal the PROD ones: refusing to run")
 
     with open(a.questions, encoding="utf-8", newline="") as f:
         questions = list(csv.DictReader(f))
@@ -160,7 +171,7 @@ def main() -> None:
         print(f"\n{len(questions)} requests would be sent to {base}/datasets/<id>/retrieve")
         return
     if not key or not dataset:
-        raise SystemExit("set DIFY_KB_API_KEY and DIFY_DATASET_ID (environment or .env); see .env.example")
+        raise SystemExit("set DIFY_STG_KB_API_KEY and DIFY_STG_DATASET_ID in .env (the STG knowledge base); see .env.example")
 
     out = Path(a.out_root) / f"{a.name}_{date.today().isoformat()}"
     if out.exists():
