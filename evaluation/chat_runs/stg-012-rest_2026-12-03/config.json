@@ -1,0 +1,43 @@
+{
+  "run": "stg-012-rest",
+  "date": "2026-12-03",
+  "note": "",
+  "model_label": "gemini-3.5-flash-lite",
+  "prompt_version": "v5.6.0-draft",
+  "git": {
+    "commit": "a9f9202",
+    "dirty": true
+  },
+  "target": "stg",
+  "repeat": 3,
+  "delay_s": 6.0,
+  "questions_file": "chatbot/test-conversations.csv",
+  "questions_sha256": "8a68db2503cb8912",
+  "questions_run": [
+    "H8",
+    "H9",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "A37"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "32ec9c3fa8d2d247",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "f27176c6ea6b9c4d"
+  },
+  "completed_requests": 48,
+  "planned_requests": 48,
+  "stopped_early": null
+}

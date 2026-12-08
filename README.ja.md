@@ -30,8 +30,9 @@
 |---|---|---|---|
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理店 サンスターライン） | 公式サイトに運休告知なし。最新の時刻表は確認できず | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戸 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客輸送を中断中**（公式告知）。公式サイトの運航表は矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
+| 博多 ⇄ 釜山 | カメリアライン「ニューかめりあ」（Camellia Line）。2026-12-08 公開 | 運航中。公式サイトのトップに異常告知なし（2026-11-30 確認）。実際の運航日は公式サイトのカレンダーで確認 | [`knowledge/hakata-busan-camellia.md`](knowledge/hakata-busan-camellia.md) |
 
-ほかに、航路の概要をまとめた [`knowledge/overview-routes.md`](knowledge/overview-routes.md) があり、「どんな航路があるか」といった概括的な質問でも検索にヒットするようにしています。Phase 1 はこの 2 つの国際航路のみで、国内航路（神戸〜高松など）は第 2 フェーズで扱います。
+ほかに、航路の概要をまとめた [`knowledge/overview-routes.md`](knowledge/overview-routes.md) があり、「どんな航路があるか」といった概括的な質問でも検索にヒットするようにしています。現在は 3 つの国際航路（大阪–釜山、大阪／神戸–上海、博多–釜山）が対象で、国内航路（神戸〜高松など）や下関–釜山などの国際航路は今後のフェーズで扱います。2 つの「釜山」航路はラベルを「大阪–釜山」「博多–釜山」と分けており、質問が「釜山」だけのときは両方を示します。博多航路の運賃は円（¥）、大阪–釜山はウォン（₩）で、為替換算はしません。
 
 ## 1 枚の図で分かる回答フロー
 

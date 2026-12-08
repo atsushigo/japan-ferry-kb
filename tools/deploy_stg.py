@@ -42,6 +42,18 @@ def nodes(doc):
     return {n["id"]: n for n in doc["workflow"]["graph"]["nodes"]}
 
 
+def norm(x):
+    """Dify normalises a draft on import (adds null fields, vision.configs): ignore that noise when diffing."""
+    if isinstance(x, dict):
+        d = {k: norm(v) for k, v in x.items() if v is not None}
+        if d.get("enabled") is False and "configs" in d and set(d) <= {"enabled", "configs"}:
+            d.pop("configs")
+        return d
+    if isinstance(x, list):
+        return [norm(v) for v in x]
+    return x
+
+
 def summarize_diff(old, new):
     """Human summary of what changes in the STG draft (nodes added/removed/changed, prompt, features)."""
     a, b = nodes(old), nodes(new)
@@ -49,8 +61,8 @@ def summarize_diff(old, new):
     for i in sorted(set(a) | set(b)):
         if i not in b: lines.append(f"  - node removed: {a[i]['data'].get('title')}")
         elif i not in a: lines.append(f"  + node added:   {b[i]['data'].get('title')}")
-        elif a[i]["data"] != b[i]["data"]:
-            keys = sorted(k for k in set(a[i]["data"]) | set(b[i]["data"]) if a[i]["data"].get(k) != b[i]["data"].get(k))
+        elif norm(a[i]["data"]) != norm(b[i]["data"]):
+            keys = sorted(k for k in set(a[i]["data"]) | set(b[i]["data"]) if norm(a[i]["data"].get(k)) != norm(b[i]["data"].get(k)))
             lines.append(f"  ~ node changed: {b[i]['data'].get('title')} ({', '.join(keys)})")
     for k in ("features", "environment_variables", "conversation_variables"):
         if old["workflow"].get(k) != new["workflow"].get(k): lines.append(f"  ~ workflow.{k} changed")

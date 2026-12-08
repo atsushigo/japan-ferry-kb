@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from run_chat import ask, load_dotenv, app_key, ROOT  # noqa
 
-OUT_OF_SCOPE = re.compile(r"天氣|天气|景點|景点|餐廳|レストラン|観光|観光地|ホテル|hotel|restaurant|weather|sightseeing|flight|航班|飛行機|東京|Tokyo|博多|Hakata|沖縄|北海道")
+OUT_OF_SCOPE = re.compile(r"天氣|天气|景點|景点|餐廳|レストラン|観光|観光地|ホテル|hotel|restaurant|weather|sightseeing|flight|航班|飛行機|東京|Tokyo|沖縄|北海道")
 BOOKING = re.compile(r"幫我訂|代訂|予約して|book (it|a ticket) for me|可以訂票")
 
 def lang_of(s):

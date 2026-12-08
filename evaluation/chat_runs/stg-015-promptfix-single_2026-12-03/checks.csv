@@ -1,0 +1,141 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A30,1,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,FAIL:鑑真号,ok,ok,ok,ok,False,FAIL,,status_not_first;names,True,"從大阪搭船可以前往釜山與上海。
+
+- **釜山（韓國）**：週一、三、五 17:00 出港，航行時間約 17 小時，翌日 10:00 抵達（由 PanStar Miracle號營運）。
+- **上海（中國）**：每週二出港，神戶港與大阪港交替。目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘（由中日國際輪渡的鑑真号營運）。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期 2026-11-21，博多航線 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A30,2,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first,True,"從大阪搭船可以前往釜山與上海。
+
+* **釜山（韓國）**：大阪–釜山航線由 Pan Star 的 PanStar Miracle號 營運，每週一、三、五 17:00 出港，航行時間約 17 小時，於翌日 10:00 抵達。
+* **上海（中國）**：大阪／神戶–上海航線由中日國際輪渡的 鑑真號 營運。上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+知識庫僅涵蓋大阪（及神戶）、博多出發的三條國際渡輪航線，其他航線與國內渡輪不在範圍內。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期：2026-11-21，博多航線 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A30,3,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"從大阪搭船可以前往釜山與上海。
+
+- **釜山（韓國）**：大阪出發時間為週一、三、五 17:00，航行時間約 17 小時，於翌日 10:00 抵達。
+- **上海（中國）**：目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭機或搭船。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期：2026-11-21，博多航線 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A31,1,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+這個知識庫涵蓋從大阪（及神戶）、博多出發的三條國際渡輪航線：
+
+- 大阪 ⇄ 釜山（韓國）：由 Pan Star 營運，船名為 PanStar Miracle號。
+- 大阪／神戶 ⇄ 上海（中國）：由中日國際輪渡營運，船名為鑑真號。
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運，船名為 New Camellia號。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期 2026-11-21，博多航線 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A31,2,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+本知識庫涵蓋從大阪（及神戶）、博多出發的三條國際渡輪航線：
+- 大阪 ⇄ 釜山（韓國）：由 Pan Star 營運，船名為 PanStar Miracle號。
+- 大阪／神戶 ⇄ 上海（中國）：由 中日國際輪渡 營運，船名為 鑑真號。
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運，船名為 New Camellia號。
+
+價格與班次可能變動，請以官方最新公告為準。
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期 2026-11-21，博多航線 2026-11-30）",
+A31,3,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,FAIL:鑑真号,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+本知識庫涵蓋從大阪（及神戶）、博多出發的三條國際渡輪航線：
+- 大阪 ⇄ 釜山（韓國）：由 Pan Star 營運的 PanStar Miracle號。大阪出發時間為週一、三、五 17:00，航程約 17 小時，翌日 10:00 抵達。
+- 大阪／神戶 ⇄ 上海（中國）：由中日國際輪渡營運的鑑真号，旅客運送目前暫停。
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運的 New Camellia號。博多 12:30 出港，當天 18:30 抵達；釜山 22:30 出港，翌朝 7:30 抵達博多（實際開航日以官網月曆為準）。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日期 2026-11-21，博多航線 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A32,1,What ferry routes are available from Osaka?,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+Ferries departing from Osaka include the following routes:
+- Osaka to Busan (operated by Pan Star with PanStar Miracle): Departs Monday, Wednesday, and Friday at 17:00, taking about 17 hours and arriving at 10:00 the next day.
+- Osaka to Shanghai (operated by China-Japan International Ferry with Jianzhen): Passenger service is currently suspended, and the schedule does not distinguish passengers from cargo.
+
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.shinganjin.com/news/ ; https://www.camellia-line.co.jp/dia/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A32,2,What ferry routes are available from Osaka?,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first,True,"The routes available from Osaka are Osaka to Busan (operated by Pan Star using the PanStar Miracle) and Osaka to Shanghai (operated by China-Japan International Ferry using the Jianzhen).
+
+- Osaka to Busan: Operates on Mondays, Wednesdays, and Fridays, departing at 17:00, taking approximately 17 hours, and arriving at 10:00 the following day.
+- Osaka to Shanghai: Passenger service is currently suspended, and the official website schedule does not distinguish between passengers and cargo; this does not mean boarding is possible now.
+
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.shinganjin.com/news/ ; https://www.camellia-line.co.jp/dia/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A32,3,What ferry routes are available from Osaka?,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+Ferries from Osaka include the route to Busan, operated by Pan Star using the PanStar Miracle. The route to Shanghai is currently suspended for passenger transport by China-Japan International Ferry using the Jianzhen. Other routes and domestic ferries are not covered by this knowledge base.
+
+- Osaka to Busan: Departs Mondays, Wednesdays, and Fridays at 17:00, taking about 17 hours and arriving at 10:00 the next day.
+- Osaka to Shanghai: Passenger service is currently suspended, and official schedules do not distinguish between passengers and cargo.
+
+Source: https://www.panstarcruise.com/product/osaka/price ; https://www.shinganjin.com/news/ ; https://www.camellia-line.co.jp/dia/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+A33,1,関西発の国際フェリーはどこへ行きますか,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"関西（大阪・神戶）および博多を出発する国際フェリーは、大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）、博多—釜山（Camellia Line）の3つの航路があります。
+
+上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+関西および博多から出港する目的地：
+- **釜山（韓国）**：大阪または博多から出港します。大阪からは週3便（月・水・金 17:00発、所要時間約17時間、翌日10:00着）、博多からも運航しています（博多12:30発、当日18:30着／釜山22:30発、翌朝7:30着。個別日程は公式カレンダーをご確認ください）。
+- **上海（中国）**：大阪／神戶から出港しますが、現在は旅客輸送が休止中です。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21、博多航路は 2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A33,2,関西発の国際フェリーはどこへ行きますか,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"関西（大阪・神戶）および博多から出發する国際フェリー航線は以下の通りです。
+
+- 大阪 ⇄ 釜山（韓国）：PanStar運行のパンスターミラクル号
+- 大阪／神戶 ⇄ 上海（中國）：日中国際フェリーの鑑真号（上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。）
+- 博多 ⇄ 釜山（韓国）：Camellia Lineのニューかめりあ號
+
+この知識庫は上記3本の国際航線のみを対象としており、その他の航線や国内フェリーは含まれていません。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21、博多航路 2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A33,3,関西発の国際フェリーはどこへ行きますか,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"知識庫涵蓋從大阪（及神戶）、博多出發的三條國際渡輪航線：大阪—釜山、大阪／神戶—上海、博多—釜山。
+
+上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+- 大阪—釜山航線：由 Pan Star 營運的 PanStar Miracle 號行駛。
+- 大阪／神戶—上海航線：由日中國際フェリー營運的鑑真号行駛（旅客運送暫停）。
+- 博多—釜山航線：由 Camellia Line 營運的 New Camellia 號行駛。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21，博多航路：2026-11-30）",
+A34,1,大阪から海外へ船で行けますか,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"大阪から海外へ行ける国際フェリーの航路として、韓国の釜山行き（Pan Star運航、パンスターミラクル号）があります。また、中国の上海行き（日中国際フェリー株式会社、鑑真号）の航路もありますが、上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+その他の国内航路や他の国際航路はこの知識庫の範囲外です。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21、博多航路：2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A34,2,大阪から海外へ船で行けますか,True,True,ok,,True,,,,ok,ok,FAIL:中日國際輪渡,ok,ok,ok,ok,False,ok,,names,True,"大阪から海外へ行ける国際フェリーの航路には、大阪〜釜山航線があります。なお、大阪／神戶〜上海航線は現在旅客輸送が休止中です。
+
+- 大阪 ⇄ 釜山航線：運航しています。大阪から韓国・釜山へ向かうことができ、**パンスターミラクル号**（Pan Star）が運航しています。
+- 大阪／神戶 ⇄ 上海航線：上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。**鑑真号**（中日國際輪渡）による旅客輸送は休止中です。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21、博多航路は2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A34,3,大阪から海外へ船で行けますか,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"大阪からご乗船いただける国際フェリーの航路は、韓国の釜山および中国の上海（現在旅客輸送休止中）へ向かう航路がございます。
+
+上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+- 大阪 ⇄ 釜山（韓国）：パンスターミラクル号
+- 大阪／神戶 ⇄ 上海（中國）：鑑真号（旅客輸送休止中）
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",

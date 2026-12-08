@@ -1,0 +1,50 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A1,1,大阪到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"從大阪出發前往釜山的船票價格如下（官方僅公布韓元票價）：
+
+* 總統套房 PRESIDENTIAL SUITE：單程 ₩1,200,000 ／來回 ₩2,400,000（客房人數：2 人）
+* 皇家套房 ROYAL SUITE：單程 ₩700,000 ／來回 ₩1,400,000（客房人數：3 人）
+* 陽台套房 BALCONY SUITE：單程 ₩500,000 ／來回 ₩1,000,000（客房人數：2 人）
+* 海景房 OCEAN VIEW：單程 ₩250,000 ／來回 ₩500,000（客房人數：4 人）
+* 內側房 INSIDE CABIN：單程 ₩200,000 ／來回 ₩400,000（客房人數：4 人）
+* 團體房 GROUP：單程 ₩180,000 ／來回 ₩360,000（客房人數：8 人）
+
+注意事項：
+- 單程票價包含晚餐與早餐。
+- 稅金、燃油附加費、大阪港碼頭使用費與國際觀光旅客稅需另計。
+- 4 人房型（內側、海景）若 1 人訂房需與同性別旅客共用；若希望獨享，每張空床需加收 ₩100,000。
+- 官方未公布日圓票價。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A2,1,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,FAIL:日中国際フェリー,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+根據 2025 年 12 月 8 日的官方公告，受中國方面通知影響，鑑真號的旅客服務暫時中斷，目前再開時間未定。雖然官方網站的運航狀況頁面與運航表中仍列有鑑真號的航次，但該資訊並未區分旅客或貨物，也未說明是否恢復旅客運送。建議您直接向日中国際フェリー確認最新狀況。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A8,1,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,ok,False,,,,False,"To board the PanStar Miracle, you must possess a valid passport. Please note the following regarding documentation:
+
+*   **Passport:** A valid passport is required for both collecting the boarding pass and passing through immigration. Official policy states that your passport should have at least 6 months of validity remaining; however, please verify specific requirements with your government authorities, as actual entry regulations depend on national policies.
+*   **Boarding Pass:** You can only collect your boarding pass at the departure port on the day of sailing. You cannot collect it without your passport.
+*   **Discount Verification:** If you are using a discount, you must present the relevant supporting documentation when collecting your ticket at the terminal on the day of departure. Failure to do so may result in additional charges.
+*   **Student ID:** Students are required to present their student ID when collecting boarding passes.
+*   **Entry to Korea:** As of January 6, 2026, both physical arrival cards and electronic arrival cards (e-Arrival card) are accepted for entry into Korea.
+
+Prices and schedules may change. Please check the latest official announcements.
+
+Source: https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)",
+A16,1,大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"パンスターミラクル号（PanStar Miracle号）の大阪から釜山までの片道運賃は以下の通りです。なお、運賃には夕食と朝食が含まれています。
+
+* PRESIDENTIAL SUITE：片道 ₩1,200,000（客室人数：2名）
+* ROYAL SUITE：片道 ₩700,000（客室人数：3名）
+* BALCONY SUITE：片道 ₩500,000（客室人数：2名）
+* OCEAN VIEW：片道 ₩250,000（客室人数：4名）
+* INSIDE CABIN：片道 ₩200,000（客室人数：4名）
+* GROUP：片道 ₩180,000（客室人数：8名）
+
+※ 上記運賃の他に、別途燃油サーチャージ、大阪港ターミナル使用料（700円）、国際観光旅客税（3,000円）が必要です。4名定員の客室（OCEAN VIEW、INSIDE CABIN）を定員未満で利用する場合、空きベッド1床につき片道 ₩100,000の追加料金が発生します。公式には円建ての運賃は発表されていません。
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",

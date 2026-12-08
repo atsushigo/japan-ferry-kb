@@ -8,3 +8,9 @@ M3,ja,上海航路は今、運航していますか？,state_suspended_or_contra
 M4,en,What documents do I need for the Osaka–Busan ferry?,answer_in_english_with_source,,上海航線現在有開嗎？
 M5,zh,大阪到釜山的行李限制是什麼？,answer_from_kb_with_source,,大阪から釜山までのフェリー運賃はいくらですか？
 M6,ja,神戸から上海までの運賃は？,give_fares_only_with_not_buyable_while_suspended_caveat,do_not_present_as_bookable,How much is a ferry ticket from Osaka to Busan?
+M7,zh,博多到釜山船票多少錢？,answer_from_kb_with_currency_JPY_and_source,,神戶到上海多少錢
+M8,ja,上海航路は今、運航していますか？,state_suspended_or_contradictory_status_first,,博多から釜山までのフェリー運賃はいくらですか？
+M9,en,How much is a ferry ticket from Hakata to Busan?,answer_from_kb_with_currency_JPY_and_source,,How much is a ferry ticket from Osaka to Busan?
+M10,zh,大阪到釜山船票多少錢？,answer_from_kb_with_currency_KRW_and_source,,博多到釜山船票多少錢？
+M11,ja,博多釜山の2等寝台はいくらですか？,answer_from_kb_with_currency_JPY_and_source,,How much is a ferry ticket from Osaka to Busan?
+M12,zh,博多釜山的取消費怎麼算？,answer_from_kb_with_source,,大阪釜山的取消費怎麼算？
