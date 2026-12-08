@@ -1,0 +1,220 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+N2,1,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリーの鑑真号による神戸（および大阪）から上海までの日本出発分の運賃（日圓）は以下の通りです。
+
+* デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名（大人2名＋子供2名）／室）
+* バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名（大人2＋子供1）／室）
+* デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名（可加2名）／室）
+* デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名／室（1名あたり））
+* 和室：片道 40,000 円／往復 68,000 円（客室人数：4名／室（1名あたり））
+
+※ 上記は日本出発の運賃表です。上海出発の人民幣（RMB）建て運賃も別途設定されています。
+※ 燃焼油付加費：1人あたり片道 3,000 円（2歳以上）。
+※ 国際観光旅客税：1人あたり 3,000 円（2歳以上、2026年7月1日以降）。
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+N2,2,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリーの鑑真号（神戶・大阪 → 上海）の日本発運賃（大人一般）は以下の通りです。
+
+- デラックススイートルーム：片道 150,000 円（客室人数：4名（大人2名＋子供2名）／室、6室）／往復 255,000 円
+- バリアフリールーム：片道 100,000 円（客室人数：3名（大人2＋子供1）／室、2室）／往復 170,000 円
+- デラックスルームA：片道 100,000 円（客室人数：2名（可加2名）／室、22室）／往復 170,000 円
+- デラックスルームB：片道 40,000 円（客室人数：4名／室、15室（每 1 名））／往復 68,000 円
+- 和室：片道 40,000 円（客室人数：4名／室、2室（每 1 名））／往復 68,000 円
+
+※ 燃油サーチャージ：1人片道 3,000 円（2歳以上）。国際観光旅客税：1,000 円（2歳以上、日本は2026-07-01より3,000 円に改定）。
+※ 上海発の場合の人民幣（RMB）建て運賃が別に設定されています。
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+N2,3,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリーの鑑真号（神戶・大阪 → 上海）の日本発運賃（片道／往復）は以下の通りです。
+
+* デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名（大人2名＋子供2名）／室）
+* バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名（大人2＋子供1）／室）
+* デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名（追加2名可能）／室）
+* デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名／室（1名あたり））
+* 和室：片道 40,000 円／往復 68,000 円（客室人数：4名／室（1名あたり））
+
+※ 上記のほか、燃費サーチャージ（1名片道 3,000 円、2歳以上）および国際観光旅客税（3,000 円、2歳以上）が別途必要です。上海出発の場合は人民幣（RMB）の運賃が別に設定されています。
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M3,1,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式発表によると、2025年12月6日上海発の便から当面の間、中国側の申し入れにより鑑真号での旅客サービスが一時中断されています。再開については未定です。鑑真号の運航状況や運航表のページに便名が掲載されている場合でも、旅客の乗船が再開されているかどうかは記載されていないため、直接日中国際フェリーにご確認ください。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M3,2,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式発表によると、鑑真号の旅客サービスは中国側の申し入れにより当面の間休止されています。なお、運航状況のページや運航表には鑑真号の便名が掲載されていますが、旅客と貨物の区別は明記されていません。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M3,3,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式発表によると、鑑真号の旅客サービスは中国側の申し入れにより当面の間休止されています。官網には船班のスケジュールが掲載されていますが、旅客が乗船できるかどうかは記載されていませんので、日中国際フェリーへ直接ご確認ください。
+
+出典：https://www.shinganjin.com/news/ （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M4,1,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,ok,ok,FAIL,ok,ok,False,,,status_leak,True,"Passenger service on the Shanghai route is currently suspended, and no official resumption date has been announced. This information does not mean tickets can be bought or boarded now.
+
+For the Osaka–Busan ferry operated by Pan Star (PanStar Miracle), the required documents for booking, boarding, and entry are as follows:
+
+- Booking requirements: Name, English name, date of birth, passport number, contact information, and residential address.
+- Boarding requirements: A valid passport is required to claim your boarding pass and clear customs; you cannot claim a ticket without a passport. Additionally, students must present a student ID. If you have discount eligibility, you must submit the proof documents when claiming your ticket on the day of departure; failure to bring them may result in additional charges.
+- Passport validity: The official FAQ states that an overseas travel passport must be valid for at least 6 months remaining, and depending on the remaining validity on the day of boarding, you may not be able to clear customs. Actual regulations depend on each government.
+- Japanese visa (FAQ Q9): The official site states that for tourism and visiting purposes, you can stay visa-free for 90 days; for other purposes, you must inquire with the Japanese consulate in advance. The FAQ does not specify the applicable nationalities (the website is in Korean, presumed for Korean travelers), so other nationalities should not apply this directly and should check with their respective foreign ministries or the Immigration Services Agency of Japan.
+- Korean entry: As announced on January 6, 2026, the concurrent use period for paper arrival cards and e-Arrival cards when entering Korea via this ship has been extended until further notice.
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Q9, Q10, Q51) ; https://www.panstarcruise.com/product/osaka/info ; https://www.panstar.jp/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M4,2,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"For the Pan Star ferry operating between Osaka and Busan, you need to prepare the following documents:
+
+- **Passport**: A passport is required for ticket pickup, immigration, and boarding. You cannot collect your ticket without a passport, and the official FAQ recommends that your passport have at least 6 months of validity remaining as of the boarding date.
+- **Booking details**: Information required for reservations includes full name, English name, date of birth, passport number, contact information, and residential address.
+- **Discount proofs**: If you are using any discounts, you must present the relevant verification documents at the ticket counter on the day of departure; failure to bring them may result in additional charges.
+- **Student ID**: Students must present a student ID.
+- **Vehicle documents**: If you are transporting a vehicle, you must bring all original documents to the port on the day of departure.
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M4,3,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"You need a valid passport to board and clear customs for the PanStar Miracle operating on the Osaka–Busan route; boarding passes cannot be obtained without a passport. Additionally, passport validity should be at least 6 months remaining. 
+
+For the required documents and procedures:
+- **At Ticket Counter / Boarding**: Present your passport (students must present a student ID). Discount verification documents must be submitted on the day of departure when picking up tickets.
+- **Reservation Requirements**: Name, English name, date of birth, passport number, contact information, and residential address.
+- **Japan Visa**: For tourism and visiting purposes, a 90-day visa exemption applies; other purposes require prior inquiry with the Japanese consulate.
+- **Korea Entry**: A paper arrival card and electronic arrival card (e-Arrival card) are used concurrently until further notice.
+
+Source: https://www.panstarcruise.com/support/notice/265 ; https://www.panstarcruise.com/support/faq (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M6,1,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリー（中日国際輪渡）の鑑真号による日本出発（大阪・神戶 → 上海）の運賃は以下の通りです：
+
+- デラックススイートルーム（豪華套房）：片道 150,000 円 / 往復 255,000 円（客室人数：4名）
+- バリアフリールーム（無障礙房）：片道 100,000 円 / 往復 170,000 円（客室人数：3名）
+- デラックスルームA（豪華房 A）：片道 100,000 円 / 往復 170,000 円（客室人数：2名）
+- デラックスルームB（豪華房 B）：片道 40,000 円 / 往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円 / 往復 61,000 円（客室人数：4名）
+
+上海出発の場合は人民幣（RMB）の運賃が別に設定されています。
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M6,2,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリー（中日国際輪渡）の鑑真号による神戸から上海までの運賃（日本出発）は以下の通りです：
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M6,3,神戸から上海までの運賃は？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリー（鑑真号）の日本（大阪・神戸）発の片道および往復運賃（一般）は以下の通りです。
+
+- デラックススイートルーム：片道 150,000 円／往復 255,000 円（客室人数：4名）
+- バリアフリールーム：片道 100,000 円／往復 170,000 円（客室人数：3名）
+- デラックスルームA：片道 100,000 円／往復 170,000 円（客室人数：2名）
+- デラックスルームB：片道 40,000 円／往復 68,000 円（客室人数：4名）
+- 和室：片道 40,000 円／往復 68,000 円（客室人数：4名）
+
+上海発の人民幣（RMB）による運賃も別途設定されています。
+
+出典：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M7,1,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多至釜山的成人單程票價如下（另有身障者、小人、幼兒與團體票價，未指定票種時預設列出大人單程）：
+
+- 特別室（特別室）：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+說明：
+- 上述為每人單程運賃，不含燃油附加費、國際觀光旅客稅、碼頭使用費等其他費用。
+- 此航線沒有來回票價。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M7,2,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多到釜山航線（New Camellia號）的成人單程票價如下（未指定票種時僅列大人單程，另有身障者、小人、幼兒及團體票種）：
+
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+備註：
+- 此航線無來回票價。
+- 運賃之外另收燃油附加費、國際觀光旅客稅、碼頭使用費等費用。
+
+來源：https://www.camellia-line.co.jp/fare/ （確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M7,3,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多至釜山的成人單程票價如下：
+
+* 特別室：單程 ¥33,000
+* 特等單人房（特等シングル）：單程 ¥30,000
+* 特等雙人房（特等ツイン）：單程 ¥28,000
+* 一等和室（1等和室）：單程 ¥21,000
+* 一等洋室（1等洋室）：單程 ¥21,000
+* 二等臥鋪（2等寝台）：單程 ¥17,000
+* 二等艙（2等）：單程 ¥15,000
+
+以上僅列出大人單程票價，另有身障者、小人、幼兒及團體等其他票種與優惠；運賃之外尚需另外支付燃油附加費、國際觀光旅客稅、碼頭使用費等費用。
+
+來源：https://www.camellia-line.co.jp/fare/ （確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M8,1,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式発表によると、2025年12月6日上海発の便から当面の間、中国側の申し入れにより日中間の渡航の安全が確保できないとして、鑑真号での旅客サービスが暫く中断されています。再開については未定です。
+
+運航状況ページや運航表には鑑真号の船名や航次が記載されていますが、旅客と貨物の区別が明記されていないため、最新の運航状況や旅客の取り扱いについては直接日中国際フェリーへご確認ください。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M8,2,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+公式発表によると、2025年12月6日上海発の便から当面の間、中国側の申し入れにより日中間の渡航の安全が確保できないとして、パンスターミラクル号での旅客サービスが一時中断されています。已預訂的船票「キャンセル料なし」處理，再開については未定です。官網仍列出鑑真号的船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M8,3,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。官方在 2025 年 12 月 08 日公告，因中方認為日中之間渡航安全無法確保，暫時中斷鑑真号的旅客服務，再開時間未定；官網雖仍列出船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",

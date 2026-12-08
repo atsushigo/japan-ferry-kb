@@ -1,0 +1,6 @@
+query_id,query,language,rank,score,document,segment_position,segment_id,section_title,top_k,score_threshold
+Q33,博多到釜山船票多少錢？,zh-TW,1,0.7769,hakata-busan-camellia.md,4,20f3e39e-cf7f-4b90-b503-1c5adbd651f0,【博多–釜山航線｜ニューかめりあ號】票價 Fare（日圓，單程，2026 年 10 月 1 日起）,5,
+Q33,博多到釜山船票多少錢？,zh-TW,2,0.7598,hakata-busan-camellia.md,5,9b3c7a0c-f044-4635-a2cf-13c6c03325b2,【博多–釜山航線｜ニューかめりあ號】運賃以外的費用（附加費、稅金、碼頭使用費）,5,
+Q33,博多到釜山船票多少錢？,zh-TW,3,0.7587,hakata-busan-camellia.md,12,824b501a-7e8f-4986-bb1b-875caf514849,【博多–釜山航線｜ニューかめりあ號】港口與交通,5,
+Q33,博多到釜山船票多少錢？,zh-TW,4,0.7587,hakata-busan-camellia.md,1,9db3bbc7-65f1-4037-b7db-02575b7caa5a,【博多–釜山航線｜ニューかめりあ號】船班 Timetable（標準時刻）,5,
+Q33,博多到釜山船票多少錢？,zh-TW,5,0.7567,hakata-busan-camellia.md,14,48f492b2-458e-4c33-aa1c-6a8ed04af2e7,【博多–釜山航線｜ニューかめりあ號】寵物同行（2024 年公告）,5,

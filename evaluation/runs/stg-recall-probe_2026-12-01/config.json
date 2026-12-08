@@ -1,0 +1,28 @@
+{
+  "run": "stg-recall-probe",
+  "date": "2026-12-01",
+  "note": "",
+  "git": {
+    "commit": "a9f9202",
+    "dirty": true
+  },
+  "api": {
+    "base_url": "https://api.dify.ai/v1",
+    "search_method": "semantic_search",
+    "top_k": 5,
+    "score_threshold": null,
+    "reranking_enable": false,
+    "use_dataset_settings": false
+  },
+  "questions_file": "evaluation/questions.csv",
+  "questions_sha256": "24e9465031cfc0bf",
+  "questions_run": [
+    "Q33"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "0dcd6f3e8c22ec69",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "4875936ce1ba453c"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "run": "prod-emergency-3-1-lite",
+  "date": "2026-12-01",
+  "note": "PROD emergency downgrade check (user-requested, 4 questions)",
+  "model_label": "gemini-3.1-flash-lite",
+  "prompt_version": "v5.5.1",
+  "git": {
+    "commit": "a9f9202",
+    "dirty": true
+  },
+  "target": "prod",
+  "repeat": 1,
+  "delay_s": 6.0,
+  "questions_file": "chatbot/test-conversations.csv",
+  "questions_sha256": "82304af43f2e7043",
+  "questions_run": [
+    "A1",
+    "A2",
+    "A8",
+    "A16"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "32ec9c3fa8d2d247",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "f27176c6ea6b9c4d"
+  },
+  "completed_requests": 4,
+  "planned_requests": 4,
+  "stopped_early": null
+}

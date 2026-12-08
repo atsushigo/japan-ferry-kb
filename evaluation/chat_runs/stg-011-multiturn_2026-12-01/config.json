@@ -1,0 +1,42 @@
+{
+  "run": "stg-011-multiturn",
+  "date": "2026-12-01",
+  "note": "STG West Japan: multi-turn N+M set, 3 repeats",
+  "model_label": "gemini-3.5-flash-lite",
+  "prompt_version": "v5.6-dev",
+  "git": {
+    "commit": "a9f9202",
+    "dirty": true
+  },
+  "target": "stg",
+  "repeat": 3,
+  "delay_s": 8.0,
+  "questions_file": "chatbot/test-multiturn.csv",
+  "questions_sha256": "a2350ce424271a17",
+  "questions_run": [
+    "N1",
+    "N2",
+    "N3",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "0dcd6f3e8c22ec69",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "f27176c6ea6b9c4d"
+  },
+  "completed_requests": 2,
+  "planned_requests": 45,
+  "stopped_early": "stopped at N1 #2: quota or rate limit (HTTP 400: {\"code\":\"invalid_param\",\"message\":\"Run failed: [gemini] You exceeded your current quota, please check your pla)"
+}

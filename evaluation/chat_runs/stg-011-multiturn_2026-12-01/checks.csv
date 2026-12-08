@@ -1,0 +1,19 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+N1,1,神戶到上海多少錢,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+神戶至上海（日本出發）的成人單程與來回票價如下（上海出發另有人民幣票價，需要的話可以再問）：
+
+- 豪華套房（デラックススイートルーム）：單程 150,000 円／來回 255,000 円（客房人數：4 名）
+- 無障礙房（バリアフリールーム）：單程 100,000 円／來回 170,000 円（客房人數：3 名）
+- 豪華房 A（デラックスルームA）：單程 100,000 円／來回 170,000 円（客房人數：2 名）
+- 豪華房 B（デラックスルームB）：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+- 和室：單程 40,000 円／來回 68,000 円（客房人數：4 名）
+
+備註：
+- 前三種房型為每 1 室票價，豪華房 B 與和室為每 1 名票價。
+- 燃油附加費：每人單程 3,000 円（2 歲以上）。國際觀光旅客稅：官網運賃頁寫 3,000 円（2 歲以上）；PDF 寫 1,000 円。
+
+來源：https://www.shinganjin.com/fare/ ；https://www.shinganjin.com/wp/wp-content/uploads/2025/11/640593de212d47d22537fa937591fbd7.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+N1,2,神戶到上海多少錢,False,False,ok,,n/a,,,,,ok,ok,ok,ok,ok,ok,False,,,request_error,True,,"HTTP 400: {""code"":""invalid_param"",""message"":""Run failed: [gemini] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:\/\/aistudio.google.com\/docs\/rate-limits. To monitor your current usage, head to: https:\/\/ai.dev\/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com\/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exce"
