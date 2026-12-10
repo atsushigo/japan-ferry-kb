@@ -11,6 +11,7 @@ Adding a route is data, not a prompt rewrite. / v5.5.2 以降、プロンプト�
 
 ## 2. ルート定義 / `chatbot/prompt/routes.yaml`
 - [ ] `status` (operating or suspended), `scope_label`, `short_zh`, ship names in zh / ja / en, operator and cabin lines (cabin names that exist only in one language need a "translation (original)" rule, as for Shanghai), route-specific rules (`extra_rules`, e.g. fare direction), and for a suspended route: `route_name` and `suspended_examples`. / 状態・名称・客室名・個別ルールを記入。
+- [ ] The text that used to be hand-written in `template.txt` now lives in `meta` too (`assistant_name`, `bleed_example`, `list_all_note`, `zh_cabin_examples`, `jp_cabin_originals`, `currencies`); update them when the new route changes the region name, the examples or the currency list. `python3 tools/build_prompt.py --check` must stay green. / テンプレートの手書き部分も meta に移した。
 - [ ] Update `meta.scope_summary` / `meta.out_of_scope` (for example when domestic routes join, 「國內航線」 is no longer out of scope). / 範囲の文言を更新。
 - [ ] `python3 tools/build_prompt.py`, then `python3 tools/dsl.py build`, bump `chatbot/prompt/VERSION`, add a row to `chatbot/system-prompt.md`. / 生成 → DSL に反映 → 版を上げる。
 

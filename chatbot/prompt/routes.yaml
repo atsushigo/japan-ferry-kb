@@ -4,6 +4,12 @@
 meta:
   scope_summary: 三條國際航線
   out_of_scope: 其他航線、國內航線、航班、天氣、景點、餐廳等
+  assistant_name: 西日本出發國際渡輪
+  bleed_example: 前一則問「上海航線現在有開嗎？」，最新一則問「What documents do I need for the Osaka–Busan ferry?」，這時回答的第一句直接講大阪–釜山的證件，整個回答完全不提上海、也不輸出狀態句
+  list_all_note: 釜山或博多
+  zh_cabin_examples: 特等單人房、一等和室、二等臥鋪
+  jp_cabin_originals: 特等シングル、1等和室、2等寝台
+  currencies: KRW／JPY／RMB
 routes:
 - id: osaka-busan
   status: operating
