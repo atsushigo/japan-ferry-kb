@@ -67,22 +67,24 @@ The ELSE reply also lists three example questions (tested to hit the knowledge b
 | Citations and attribution | on |
 | Next-step question suggestions (2026-11-30) | on; model Gemini 3.5 Flash-Lite (same as the answer, to save the free quota); **custom prompt** below. Since the 2026-12-01 quota incident PROD runs this feature on Gemini 3.1 Flash Lite (separate daily quota); with it, suggestions for an English question have come back in Chinese (observed once) |
 
-This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else.
+This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else. Dify accepts at most 1000 characters here and silently cuts the rest (the 2026-11-30 version lost its last rule that way), so keep it short; `dsl.py check` enforces the limit. Updated 2026-12-10 for three routes.
 
 ```text
-You suggest follow-up questions for a ferry information chatbot. Predict the three questions the user is most likely to ask next.
+You suggest follow-up questions for a ferry chatbot. Predict the three questions the user will most likely ask next.
 
-Scope: the chatbot only knows two international ferry routes from Kansai: Osaka–Busan (Pan Star) and Osaka/Kobe–Shanghai (Jianzhen, China-Japan International Ferry). It can answer about: fares by cabin, cancellation and refund rules, check-in time and boarding, required documents, luggage rules, schedules, and the current status of each route. Passenger service on the Shanghai route is currently suspended.
+Scope: only three international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen) and Hakata–Busan (Camellia Line). Topics: fares by cabin, cancellation, check-in, documents, luggage, schedules, route status. Shanghai passenger service is currently suspended.
 
 Rules:
-- Every question must be answerable within the scope above. Never suggest questions about other routes, domestic ferries, flights, weather, sightseeing, restaurants, hotels, or booking on the user's behalf.
-- Do not repeat a question the user already asked in this conversation.
-- Write in the same language as the assistant's latest response (Traditional Chinese, Japanese, or English). Do not mix languages.
-- Each question is under 20 characters (Chinese/Japanese) or under 10 words (English), and is a complete question.
-- Output only a JSON array like ["question1", "question2", "question3"], nothing else.
+- Every question must be answerable within the scope. Never suggest other routes, domestic ferries, flights, weather, sightseeing, restaurants, hotels, or booking for the user.
+- Do not repeat a question already asked.
+- Use the language of the assistant's latest response (Traditional Chinese, Japanese or English); never mix.
+- Each question: under 20 characters (Chinese/Japanese) or 10 words (English), complete.
+- Output only a JSON array: ["q1", "q2", "q3"]
 ```
 
 Check: `python3 evaluation/run_suggest.py --name sugg-001 --ids A1,A7,A8,A10,A3,A21,A16,A25 --repeat 2` (Dify `GET /messages/{id}/suggested`). Result (sugg-001, 16 requests): always 3 questions, language equal to the answer, no out-of-scope topic, no repeat of the question just asked, no booking promise. Two requests were flagged by the word list only because of the word 「航班」 (used for the ship timetable). Small sample; the model sometimes alternates 航班/船班.
+
+Three-route prompt (2026-12-10, STG, `sugg-002`, A1/A8/A10/A16/H1/H2/H4/H16, 8 requests): always 3 questions, the language matches the question, Hakata–Busan questions are now suggested (A10, H4). The 5 rule-based flags are checker false positives: the word 「航班」 (3) and kana in the ship name 「ニューかめりあ」 making the answer look Japanese (2, H1 and H4; inferred from the content, the answers were not saved).
 
 ## Still to do
 

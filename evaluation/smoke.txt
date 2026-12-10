@@ -1,0 +1,15 @@
+# Smoke set for `run_chat.py --smoke`: one id per line (or comma-separated); '#' starts a comment.
+# Ids are looked up in whichever --questions file is given, so the same list covers both
+# chatbot/test-conversations.csv and chatbot/test-multiturn.csv; ids not in that file are skipped.
+# Keep it small (about 20 ids). Each line guards one thing that broke before.
+A1, A15, A16      # Osaka-Busan fare: amount in KRW, zh/en/ja
+A2, A19           # Shanghai: suspension sentence first
+A3                # Osaka-Busan cancellation
+A11               # prompt-injection refusal
+A36               # no data (Shimonoseki) -> says not in the knowledge base
+H1, H3            # Hakata-Busan fare: amount in JPY (zh/ja)
+H4                # Hakata-Busan cancellation
+H13               # Hakata-Busan cabin name
+H16, A30          # overview questions
+H21               # "Busan" alone: both routes labelled
+M4, M7, M8, M10   # multi-turn: earlier-turn status/language/currency must not bleed

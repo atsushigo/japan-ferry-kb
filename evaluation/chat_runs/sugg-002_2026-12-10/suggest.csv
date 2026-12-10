@@ -1,0 +1,9 @@
+id,repeat,query,suggestions,problems,error
+A1,1,大阪到釜山船票多少錢？,大阪到釜山航班時刻表是？ | 大阪到釜山船票如何取消？ | 搭船行李規定有哪些？,out_of_scope,
+A8,1,What documents do I need for the Osaka–Busan ferry?,What is the current ferry schedule? | How much do different cabins cost? | What are the luggage allowance rules?,ok,
+A10,1,上海航線的票價是多少人民幣？,上海航線何時復航？ | 大阪到釜山的票價是多少？ | 博多到釜山的航班時刻表？,out_of_scope,
+A16,1,大阪から釜山までのフェリー運賃はいくらですか？,燃油サーチャージはいくらですか？ | 手荷物の制限について教えてください | 出入国の必要書類は何ですか？,ok,
+H1,1,博多到釜山船票多少錢？,燃油附加費多少錢？ | 請問航班時刻表？ | 行李規定是什麼？,language;out_of_scope,
+H2,1,How much is a ferry ticket from Hakata to Busan?,What is the schedule for this ferry? | How much are the fuel surcharges and port fees? | What documents are required for boarding?,ok,
+H4,1,博多釜山的取消費怎麼算？,New Camellia號的時刻表是？ | 博多釜山航線有哪幾種艙等？ | New Camellia號如何辦理報到？,language,
+H16,1,西日本有哪些國際渡輪航線？,大阪到釜山的船票價格多少？ | 博多到釜山的航班時間表為何？ | 搭乘渡輪需要準備哪些文件？,out_of_scope,

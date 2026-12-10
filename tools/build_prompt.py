@@ -7,7 +7,8 @@
 Adding a route = add an entry to routes.yaml (names, status, cabin lines, route-specific rules) and rebuild;
 the template itself (language rules, answer rules, output format) does not change.
 Placeholders in template.txt: <<SCOPE>> <<GLOSSARY>> <<SUSPENDED_EXAMPLES>> <<OPERATING_EXAMPLES>>
-<<STATUS_SENTENCES>> <<ROUTE_RULES>> <<OUT_OF_SCOPE>> <<SCOPE_SUMMARY>>.
+<<STATUS_SENTENCES>> <<ROUTE_RULES>> <<OUT_OF_SCOPE>> <<SCOPE_SUMMARY>>, plus the plain-text meta
+placeholders listed in META_TEXT (assistant name, example sentence, currencies, ...).
 """
 import argparse, re, sys
 from pathlib import Path
@@ -16,6 +17,10 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 P = ROOT / "chatbot" / "prompt"
 CHIP = "{{#context#}}"
+# meta keys -> template placeholders; all are plain text, so a new region changes routes.yaml only
+META_TEXT = {"assistant_name": "ASSISTANT_NAME", "bleed_example": "BLEED_EXAMPLE", "list_all_note": "LIST_ALL_NOTE",
+             "zh_cabin_examples": "ZH_CABIN_EXAMPLES", "jp_cabin_originals": "JP_CABIN_ORIGINALS", "currencies": "CURRENCIES"}
+META_KEYS = ("scope_summary", "out_of_scope") + tuple(META_TEXT)
 
 SUSPENDED = {
     "zh": "{zh}目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。",
@@ -42,7 +47,7 @@ def validate(reg):
             if not r.get("suspended_examples"): errs.append(f"{i}: suspended_examples missing")
     if not any(r.get("status") == "suspended" for r in routes):
         errs.append("no suspended route: remove the status rule from template.txt before building without one")
-    for k in ("scope_summary", "out_of_scope"):
+    for k in META_KEYS:
         if not (reg.get("meta") or {}).get(k): errs.append(f"meta.{k} missing")
     return errs
 
@@ -77,6 +82,7 @@ def build() -> str:
         "<<OUT_OF_SCOPE>>": meta["out_of_scope"],
         "<<SCOPE_SUMMARY>>": meta["scope_summary"],
     }
+    rep.update({f"<<{ph}>>": meta[k] for k, ph in META_TEXT.items()})
     for k, v in rep.items(): t = t.replace(k, v)
     t = t.replace("<<ROUTE_RULES>>\n", "\n".join(rules) + ("\n" if rules else ""))
     left = re.findall(r"<<[A-Z_]+>>", t)

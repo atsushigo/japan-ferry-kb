@@ -23,6 +23,8 @@ Examples:
     python3 evaluation/run_chat.py --name chat-001 --model gemini-3.5-flash-lite --prompt-version v2 --dry-run
     python3 evaluation/run_chat.py --name chat-001 --model gemini-3.5-flash-lite --prompt-version v2 --repeat 3
     python3 evaluation/run_chat.py --name chat-002 --ids A1,A13 --repeat 10 --model gemini-3.5-flash-lite --prompt-version v2
+    python3 evaluation/run_chat.py --name smoke-001 --smoke      # the ids in evaluation/smoke.txt, 1 repeat (day-to-day check)
+    python3 evaluation/run_chat.py --name smoke-001m --smoke --questions chatbot/test-multiturn.csv
 """
 import argparse
 import csv
@@ -104,7 +106,9 @@ def main() -> None:
     ap.add_argument("--name", required=True)
     ap.add_argument("--questions", default=str(ROOT / "chatbot" / "test-conversations.csv"))
     ap.add_argument("--ids", default="", help="comma-separated ids, e.g. A1,A13 (default: all)")
-    ap.add_argument("--repeat", type=int, default=3)
+    ap.add_argument("--smoke", action="store_true",
+                    help="only the ids listed in evaluation/smoke.txt; repeat defaults to 1 (full run: 3)")
+    ap.add_argument("--repeat", type=int, default=None, help="repeats per question (default 3, or 1 with --smoke)")
     ap.add_argument("--delay", type=float, default=5.0,
                     help="seconds between requests (free tier: 15 requests/min on Flash-Lite, 5 on 3.8 Flash -> use 13)")
     ap.add_argument("--model", default="unspecified", help="label only; the Dify app decides the real model")
@@ -116,6 +120,8 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
+    if a.repeat is None:
+        a.repeat = 1 if a.smoke else 3
     load_dotenv(ROOT / ".env")
     base = os.environ.get("DIFY_BASE_URL", "https://api.dify.ai/v1").rstrip("/")
     key = "" if a.dry_run else app_key(a.target, a.allow_prod)
@@ -124,6 +130,10 @@ def main() -> None:
     if a.ids:
         want = [x.strip() for x in a.ids.split(",") if x.strip()]
         qs = [q for q in qs if q["id"] in want]
+    if a.smoke:
+        text = (ROOT / "evaluation" / "smoke.txt").read_text(encoding="utf-8")
+        smoke = {x.strip() for line in text.splitlines() for x in line.split("#")[0].split(",") if x.strip()}
+        qs = [q for q in qs if q["id"] in smoke]
     if not qs:
         raise SystemExit("no questions selected")
     total = len(qs) * a.repeat
