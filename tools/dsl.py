@@ -69,6 +69,12 @@ def cmd_check(dsl: Path) -> int:
         for n in retr:
             if n["data"].get("dataset_ids") != ["REDACTED_DATASET_ID"]:
                 bad.append("dataset_ids in the committed DSL are not REDACTED_DATASET_ID")
+    feats = doc["workflow"].get("features", {})
+    sug = (feats.get("suggested_questions_after_answer") or {}).get("prompt", "")
+    if len(sug) > 1000:
+        bad.append(f"suggestion prompt is {len(sug)} characters; Dify keeps only 1000 and cuts the rest")
+    if (feats.get("opening_statement") or "").rstrip().endswith("For example:"):
+        bad.append("opening statement ends with 'For example:' (Dify adds that itself; remove it)")
     if retr and retr[0]["data"].get("multiple_retrieval_config", {}).get("top_k") != 4:
         bad.append("knowledge retrieval top_k is not 4")
     for b in bad:
