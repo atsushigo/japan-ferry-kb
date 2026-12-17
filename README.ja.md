@@ -1,10 +1,10 @@
-# Japan Ferry KB — 関西発・国際フェリー RAG ナレッジベース
+# Japan Ferry KB — 西日本発・国際フェリー RAG ナレッジベース
 
-**Dify Cloud** で作った「大阪・神戸発の国際フェリー」案内チャットボットです。目的はチャットボットを作ることそのものではなく、次の点を示すことです：**情報をどう調べ、どう整理し、どうテストし、情報が矛盾していたり古くなっていたりするときに、どうすればボットに誤った回答をさせずに済むか**。
+**Dify Cloud** で作った「大阪・神戸・博多発の国際フェリー」案内チャットボットです。目的はチャットボットを作ることそのものではなく、次の点を示すことです：**情報をどう調べ、どう整理し、どうテストし、情報が矛盾していたり古くなっていたりするときに、どうすればボットに誤った回答をさせずに済むか**。
 
 > 中文版：[README.md](README.md)
 >
-> **状況（2026-11-30）**：Phase 1 進行中。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証までが完了。多言語での回答も大きく改善しました（下の「既知の制限」を参照）。
+> **状況（2026-12-17）**：Phase 1 は完了し、西日本展開の第 1 段階も終えました。**博多–釜山（Camellia Line）を 2026-12-08 に公開**し、現在は 3 つの国際航路を扱います（プロンプト v5.6.0）。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証は完了。開発と公開は STG／PROD の 2 環境に分けています（[`docs/environments.md`](docs/environments.md)）。残る制限は下の「既知の制限」を参照してください。
 > 問題と対応の経過は、Jira 形式で [`docs/issues/`](docs/issues/README.md) に 1 件ずつ記録しています（各ファイルは中国語、一覧には日本語の概要つき）。
 
 ## 目次
@@ -26,7 +26,7 @@
 
 ## 対象航路
 
-| 航路 | 運航会社 | 状況（2026-11-21 確認） | ナレッジ文書 |
+| 航路 | 運航会社 | 状況（2026-11-21〜11-30 確認） | ナレッジ文書 |
 |---|---|---|---|
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理店 サンスターライン） | 公式サイトに運休告知なし。最新の時刻表は確認できず | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戸 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客輸送を中断中**（公式告知）。公式サイトの運航表は矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
@@ -38,13 +38,13 @@
 
 [![Dify の回答フロー：開始、ナレッジ検索、条件分岐、LLM、コード実行（金額チェック）、条件分岐 2、返信](docs/assets/dify-flow.png)](docs/assets/dify-flow.png)
 
-*Dify の編集画面（公開済みバージョン、2026-11-22）。赤い番号 1〜8 は説明用に追記したものです。画面の表示は中国語（Dify の中国語 UI）なので、下の表に日本語 UI での名称を併記します。元画像は 4300×1545 で、**クリックすると拡大できます**。*
+*Dify の編集画面（公開済みバージョン、2026-11-22。ノード構成はその後変わらず、変更したのはプロンプトとナレッジベース）。赤い番号 1〜8 は説明用に追記したものです。画面の表示は中国語（Dify の中国語 UI）なので、下の表に日本語 UI での名称を併記します。元画像は 4300×1545 で、**クリックすると拡大できます**。*
 
 | # | ノード | 何をするか | なぜこうしたか |
 |---|---|---|---|
 | 1 | 開始 → **知識検索**（画面：知識檢索） | ユーザーの質問でナレッジベースをベクトル検索し、関連度の高い 4 チャンクを取得。スコアが **0.71** 未満のチャンクは捨てる | 閾値は 24 問の実測で調整した。安全に使える範囲はとても狭い（[発見 4](#このプロジェクトで分かったこと)） |
 | 2 | **条件分岐**（画面：條件分支） | 検索結果があるか？ あり → 3、なし → 4 | 範囲外の質問を、LLM の自由な回答に任せない |
-| 3 | **LLM** | Gemini 3.5 Flash-Lite + システムプロンプト（v5.1）。検索結果だけで回答。「失敗時の再試行」はオフ | ルールと根拠は [`chatbot/system-prompt.md`](chatbot/system-prompt.md)。再試行が、2 回分の出力が連結される原因だった（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
+| 3 | **LLM** | Gemini 3.5 Flash-Lite + システムプロンプト（v5.6.0）。検索結果だけで回答。「失敗時の再試行」はオフ | ルールと根拠は [`chatbot/system-prompt.md`](chatbot/system-prompt.md)。再試行が、2 回分の出力が連結される原因だった（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
 | 4 | **回答**（画面：直接回覆 2） | 「ナレッジベースに情報がありません」という固定メッセージ（3 言語）と、試せる質問例 3 つ | このルートは **LLM を呼ばない**ので、でたらめな回答が生成されることがない。質問例は、閾値が概括的な質問を弾いてしまう問題への対策（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)） |
 | 5 | **コード実行**（画面：程式碼執行） | 金額チェック：回答中の通貨記号付きの金額をすべて取り出し、検索結果と照合 | プロンプトで下げられるのは誤りの確率まで。モデルに頼らず、コードで検証する最後の関門（[FKB-007](docs/issues/FKB-007-nondeterministic-price-hallucination.md)、[FKB-013](docs/issues/FKB-013-output-amount-guardrail.md)） |
 | 6 | **条件分岐 2**（画面：條件分支 2） | 判定結果 `verdict` が `pass` か？ はい → 7、いいえ → 8 | |
@@ -80,6 +80,10 @@ flowchart LR
 7. **「テスト設定が本当に有効か」自体を検証する。** 回答に 2 回分の出力が連結されて表示されることがあり、Dify のログを追うと、Google 側の一時的な過負荷 → ノードの再試行 → 途中で切れた前半が残る、という流れでした（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)）。再試行を切ったつもりが、実際には下書きを変えただけで公開していませんでした。Dify の API が実行するのは公開済みのバージョンです。
 8. **閾値には副作用があり、パラメータをいじらずデータで補う。** 閾値 0.71 は「大阪からどこまで行けますか」のような概括的な質問も弾いてしまいます（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)）。対策として航路の概要チャンクを追加し、26 問の調整用セットを再実行して、安全な範囲（範囲外の最高 0.6975、関連チャンクの最低 0.7147）が変わっていないことを確認しました。
 
+9. **2 つ目の「釜山」航路を足すと、名称と通貨が衝突する。** 博多–釜山を加えると、どちらも「釜山」で、運賃の通貨も違います（博多は円、大阪はウォン）。対応は、既存のラベルを「大阪–釜山」「博多–釜山」に改め、「釜山」だけの質問には両方を示し、為替換算はせず、`score_chat.py` に通貨の検査を追加することでした（[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)）。教訓：ラベルと通貨のルールは、2 つ目の航路を足す「前」に決めておく。
+10. **プロンプトはデータファイルから生成し、航路追加の手順を固定する。** `chatbot/prompt/routes.yaml`（航路ごとのデータ項目）と `template.txt` から `system.txt` を生成し、CI で `build_prompt.py --check` により手書きの修正が混ざっていないことを確認します。航路の追加は [`docs/adding-a-route.md`](docs/adding-a-route.md) の手順に沿って行います。
+11. **本番とテストで無料枠を共有してはいけない。** 2026-12-01 の全件回帰テスト（約 220 リクエスト）で、Gemini 3.5 Flash-Lite の無料枠（1 日 500 回）を使い切り、本番が一時的により軽いモデルに切り替わりました（12/8 までに戻しました）。対策として、テストは STG で行い、普段は軽量なスモークテスト（`run_chat.py --smoke`、約 23 リクエスト）だけを実行します。Dify の API キーの選択はワークスペース全体の設定で、STG だけ別のキーにはできないため、枠は共有のままです（[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)）。
+
 ![閾値の調整図](docs/assets/threshold-calibration.png)
 
 *図のラベルは中国語です。第 1 回（手動・旧版文書）のスコア分布は [レポート 4.3](docs/phase1-rag-audit-report.md) を参照。*
@@ -101,13 +105,15 @@ LLM の段階では、システムプロンプトのルールが回答の仕方�
 - 日本語・英語の質問への回答言語：以前はほぼ中国語で返っていました（0/15）。言語ルールをプロンプトの先頭に置き、検索結果の後にもう一度置き、3 か所の中国語の例文を 3 言語併記に直した結果（プロンプト v5.4）、日英の単一言語の質問で本文の言語が正しかったのは 20/20（簡易チェック・サンプル小）、3 言語を 1 つにしたボタンでは 14/15 でした。残る不具合：3 言語ボタンで上海航路の状況を聞くと、日本語の状況文の後に中国語版が 1 文重複して出ることがあります（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)。設計の選択肢は [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
 - 船名・客室名・固定ラベル（出典・確認日）が回答言語にならず、前の会話が今回の回答に混ざる問題（例：釜山の質問なのに上海休止の説明が先頭に出る）がありました。名称対照表と「最新の 1 通だけで判断する」ルールを入れた結果（プロンプト v5.5.1）、名称の誤りは 19/27 → 0/27、言語の不一致は 16/27 → 0/27（中国語の回帰テストは 15/15）になりました。3 言語ボタンには少数の不具合が残ります（出典 URL の欠落 3/15、言語 1/15）。中国語の船名「PanStar Miracle號」「鑑真號」と上海航路の日本発運賃表の客室名の訳は、公式の表記が見つからなかったため本プロジェクトで仮に決めた表記です（[FKB-014](docs/issues/FKB-014-names-labels-and-cross-turn-language.md)）。
 - Dify の「次の質問の提案」を有効にし、カスタムプロンプトで知識ベースが扱う話題に限定し、言語を回答に合わせました。`evaluation/run_suggest.py` で 16 回抜き取り確認：言語は一致、範囲内、重複なし（サンプル小）。
-- Gemini の無料枠を使っているため、利用上限や一時的な過負荷がテストに影響します（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
+- 博多–釜山：運航カレンダーは 2026-11〜2027-01 分だけで、定期的な更新が必要です。公式サイトの記載どうしが矛盾する項目（釜山発の取消期限、受付締切、自転車など）は、不一致をそのまま示して「会社に確認」と案内し、こちらで推測しません。
+- 回答には小さな不具合が残ります：概要の質問で中断の一文が先頭に来ないことがある、複数ターンで直前の上海の中断の文が混ざることがある、日本語の回答に中国語が混ざることがある（個別の内容は [FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md) の Known issues）。
+- Gemini の無料枠を使っているため、利用上限や一時的な過負荷がテストに影響します。STG と本番は同じキーを共有しています（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
 
 ## 問題の対応状況
 
 | ステータス | 件数 | 項目 |
 |---|---|---|
-| Done | 4 | FKB-002、003、004、012 |
+| Done | 5 | FKB-002、003、004、012、015（西日本展開フェーズ 1：博多–釜山を公開） |
 | Mitigated（暫定対処済み・サンプル小） | 7 | FKB-001、007、008、009（多言語・v5.4）、010、013（金額の出力検証。Dify に組み込み済み）、014（船名・ラベルの言語、前の会話の混入・v5.5.1） |
 | Open | 2 | FKB-006（モデル比較）、011（テストツールの制限） |
 | In Progress | 1 | FKB-005（回答レベルのテスト） |
@@ -123,14 +129,19 @@ japan-ferry-kb/
 ├── knowledge/                      ナレッジベースの元文書（随時更新）
 │   ├── osaka-busan-panstar.md
 │   ├── kansai-shanghai-shinganjin.md
+│   ├── hakata-busan-camellia.md
 │   ├── overview-routes.md          航路の概要（概括的な質問用）
 │   └── history/                    過去にアップロード・テストした旧版（テスト記録に対応）
 ├── chatbot/                        Dify の設定、システムプロンプト（版管理）、開始時の質問例ボタン、回答テスト用の質問
+│   ├── prompt/                     routes.yaml（航路ごとのデータ項目）＋ template.txt → system.txt
+│   └── guardrail/                  金額の出力検証（コードノードの元）
+├── tools/                          build_prompt.py（プロンプト生成）、dsl.py（検査・貼り付け）、deploy_stg.py（STG へインポート）、check_repo.py
 ├── evaluation/
 │   ├── questions.csv          検索テスト用の質問、期待動作、期待チャンク
 │   ├── run_recall.py          Dify ナレッジ API で検索テストを実行
 │   ├── score_run.py           自動採点と閾値スイープ
-│   ├── run_chat.py            チャットアプリ API で回答テストを実行（繰り返し・レート制限対応）
+│   ├── run_chat.py            チャットアプリ API で回答テストを実行（繰り返し・レート制限対応。--smoke は軽量版）
+│   ├── smoke.txt              スモークテストの質問 ID
 │   ├── score_chat.py          回答のルール検査（金額の裏付け・禁止表現・出典など）
 │   ├── chat_runs/             回答テストの実行ごとのフォルダ
 │   └── runs/                  検索テストの実行ごとのフォルダ（run-001 は手動、run-002 以降は自動）
@@ -141,6 +152,9 @@ japan-ferry-kb/
     ├── coverage-matrix.md          航路 × トピックの情報カバレッジ
     ├── hallucination-mitigation-options.md  数値ハルシネーションへの対処レベル
     ├── multilingual-design-options.md       多言語設計の選択肢
+    ├── environments.md / ci-cd.md  STG／PROD とブランチ、CI とデプロイの運用
+    ├── adding-a-route.md           航路を追加する手順
+    ├── expansion/                  西日本展開の調査メモと公開手順書
     ├── issues/                     問題・改善の記録（Jira 形式、FKB-001〜）
     └── assets/                     図（dify-flow.png は番号つきの回答フロー画面）とグラフ生成スクリプト
 ```
@@ -148,16 +162,19 @@ japan-ferry-kb/
 ## 再現手順
 
 1. [`docs/dify-setup.md`](docs/dify-setup.md) に従い、モデルプロバイダとナレッジベースを設定します（Gemini API キーは各自で用意。**キーをコミットしないこと**）。
-2. `knowledge/` の文書をアップロードします。
+2. `knowledge/` の文書（3 航路＋概要の計 4 本）をアップロードします。
 3. [`evaluation/questions.csv`](evaluation/questions.csv) を使い、Dify の「検索テスト」で 1 問ずつ確認するか、`evaluation/run_recall.py` で自動実行します。
 4. [`chatbot/app-config.md`](chatbot/app-config.md) に従ってチャットフローを作成します（システムプロンプトは [`chatbot/system-prompt.md`](chatbot/system-prompt.md)）。変更後は**必ず**「更新を公開」してください。API が実行するのは公開済みのバージョンです。
-5. `.env` に `DIFY_APP_API_KEY` を設定し（`.env.example` を参照）、`python evaluation/run_chat.py` と `score_chat.py` で回答テストを実行します。
+5. `.env` に `DIFY_APP_API_KEY` を設定し（`.env.example` を参照）、`python evaluation/run_chat.py` と `score_chat.py` で回答テストを実行します（普段は `--smoke`）。
+6. 日常の開発と公開の流れ（STG でテスト → 本番を手動更新）は [`docs/environments.md`](docs/environments.md)、航路の追加は [`docs/adding-a-route.md`](docs/adding-a-route.md) を参照してください。
 
 ## ロードマップ
 
 | フェーズ | 内容 | 状況 |
 |---|---|---|
-| Phase 1 | ナレッジベース、検索の調整、チャットボットとシステムプロンプト、基本的な評価 | **進行中**（ナレッジベース、検索、チャットボット、回答テストは完了。ドキュメントの整理中） |
+| Phase 1 | ナレッジベース、検索の調整、チャットボットとシステムプロンプト、基本的な評価 | **完了** |
+| 西日本展開 フェーズ 1 | 博多–釜山（Camellia Line） | **完了**（2026-12-08 公開、[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)） |
+| 西日本展開 フェーズ 2 | 下関–釜山（関釜フェリー）など | 調査中。公開時期は未定（[調査メモ](docs/expansion/routes/international/kampu-ferry.md)） |
 | Phase 2 | FastAPI で Dify API と連携、PostgreSQL、国内航路のデータ | 未着手 |
 | Phase 3 以降 | ワークフロー自動化、人手による確認、品質評価、デプロイ | 詳細未定 |
 

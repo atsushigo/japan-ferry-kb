@@ -1,10 +1,10 @@
 # Japan Ferry KB — 西日本出發國際渡輪 RAG 知識庫
 
-以 **Dify Cloud** 建立的「從大阪／神戶出發的國際渡輪」知識庫聊天機器人。重點不只是做出聊天機器人，而是示範：**資料怎麼查證、怎麼整理、怎麼測試、怎麼在資料矛盾或過期時不讓機器人亂答**。
+以 **Dify Cloud** 建立的「從大阪／神戶／博多出發的國際渡輪」知識庫聊天機器人。重點不只是做出聊天機器人，而是示範：**資料怎麼查證、怎麼整理、怎麼測試、怎麼在資料矛盾或過期時不讓機器人亂答**。
 
 > 日本語版：[README.ja.md](README.ja.md)
 >
-> **狀態（2026-11-30）**：Phase 1 進行中。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證已完成；多語言回答已大幅改善，並已開啟「下一步問題建議」（見下方「已知限制」）。
+> **狀態（2026-12-17）**：Phase 1 已完成，並已擴充到西日本第 1 階段——**博多–釜山（Camellia Line）已於 2026-12-08 上線**，目前涵蓋三條國際航線（提示詞 v5.6.0）。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證都已完成；開發與上線分成 STG／PROD 兩個環境（見 [`docs/environments.md`](docs/environments.md)）。仍有的限制見下方「已知限制」。
 
 ## 目錄
 
@@ -25,7 +25,7 @@
 
 ## 涵蓋的航線
 
-| 航線 | 營運公司 | 狀態（2026-11-21 確認） | 知識文件 |
+| 航線 | 營運公司 | 狀態（2026-11-21～11-30 確認） | 知識文件 |
 |---|---|---|---|
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理 Sunstar Line） | 官網未見停航公告，無法確認最新班表 | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戶 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客運送暫停中**（官方公告），官網班表矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
@@ -37,13 +37,13 @@
 
 [![Dify 回答流程：開始、知識檢索、條件分支、LLM、程式碼執行（金額檢查）、條件分支 2、回覆](docs/assets/dify-flow.png)](docs/assets/dify-flow.png)
 
-*Dify 編排畫面（已發布版本，2026-11-22），紅色編號 1～8 是本文加註；畫面上的節點名稱是 Dify 的預設名稱。原圖 4300×1545，**點圖可放大**。*
+*Dify 編排畫面（已發布版本，2026-11-22；節點結構至今沒有變動，改的是提示詞與知識庫），紅色編號 1～8 是本文加註；畫面上的節點名稱是 Dify 的預設名稱。原圖 4300×1545，**點圖可放大**。*
 
 | # | 節點 | 做什麼 | 為什麼這樣設計 |
 |---|---|---|---|
 | 1 | 開始 → **知識檢索** | 把使用者的問題拿去知識庫做向量檢索，取最相關的 4 段；分數低於 **0.71** 的段落直接丟掉 | 閾值是用 24 題實測校準的，安全區間很窄（[發現 4](#這個專案發現了什麼)） |
 | 2 | **條件分支** | 有沒有檢索到段落？有 → 3；沒有 → 4 | 庫外問題不要交給 LLM 自由發揮 |
-| 3 | **LLM** | Gemini 3.5 Flash-Lite + 系統提示詞（v5.1），只准依檢索結果回答；「失敗時重試」關閉 | 規則與每條的依據見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；重試會造成兩段輸出拼接（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
+| 3 | **LLM** | Gemini 3.5 Flash-Lite + 系統提示詞（v5.6.0），只准依檢索結果回答；「失敗時重試」關閉 | 規則與每條的依據見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；重試會造成兩段輸出拼接（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
 | 4 | **直接回覆 2** | 固定的三語「知識庫沒有這項資料」訊息，附 3 個可以問的範例 | 這條路**完全不呼叫 LLM**，所以不可能編造；範例問題是為了補救閾值擋掉概括性問題（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)） |
 | 5 | **程式碼執行** | 金額檢查：找出回答中每個帶貨幣符號的金額，逐一比對檢索結果 | 提示詞只能降低錯價機率，這是不靠模型的把關（[FKB-007](docs/issues/FKB-007-nondeterministic-price-hallucination.md)、[FKB-013](docs/issues/FKB-013-output-amount-guardrail.md)） |
 | 6 | **條件分支 2** | 檢查結果 `verdict` 是不是 `pass`？是 → 7；否 → 8 | |
@@ -79,6 +79,10 @@ flowchart LR
 7. **「測試設定有沒有真的生效」本身要驗證。** 回答偶爾出現兩段拼接的文字，追蹤 Dify 日誌後發現是 Google 暫時過載 → 節點重試 → 殘缺的前半段被保留（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)）。我們以為已關閉重試，其實只改了草稿、沒有發布；Dify 的 API 跑的是已發布版本。
 8. **閾值有代價，用資料補救而不是亂調。** 0.71 的閾值也會擋掉「大阪可以去哪裡」這類概括性問題（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)）。解法是新增一個航線總覽段落，並重跑 26 題校準集確認安全區間（庫外題最高 0.6975、相關段落最低 0.7147）沒有改變。
 
+9. **加第二條「釜山」航線時，名稱與幣別會衝突。** 博多–釜山加入後，兩條航線都叫「釜山」，票價幣別也不同（博多 ¥、大阪 ₩）。處理方式：先把既有標籤改成「大阪–釜山」「博多–釜山」；只寫「釜山」的問題兩條都列出；不做匯率換算，並在 `score_chat.py` 加幣別檢查（[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)）。教訓：標籤與幣別規則要在加第二條航線「之前」決定。
+10. **提示詞由資料檔產生，新增航線有固定步驟。** `chatbot/prompt/routes.yaml`（每條航線的資料項）加 `template.txt` 產生 `system.txt`，CI 用 `build_prompt.py --check` 確認產物沒被手改；新增航線照 [`docs/adding-a-route.md`](docs/adding-a-route.md) 的步驟做。
+11. **正式站與測試站不能共用免費額度。** 2026-12-01 的完整回歸測試（約 220 次請求）用完 Gemini 3.5 Flash-Lite 免費層一天 500 次的額度，正式站被迫暫時降到較輕的模型（12/8 前已換回）。處置：測試改在 STG 做，日常只跑精簡的冒煙測試（`run_chat.py --smoke`，約 23 次請求）。Dify 的 API key 選擇是整個工作區全域設定，STG 無法單獨用另一把 key，所以額度仍然共用（[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)）。
+
 ![閾值校準圖](docs/assets/threshold-calibration.png)
 
 *第一輪（手動、舊版文件）的分數分佈見 [報告 4.3](docs/phase1-rag-audit-report.md)。*
@@ -100,13 +104,15 @@ LLM 這一步由系統提示詞的規則決定怎麼回答（完整規則與每�
 - 日文、英文提問的回答語言：原本幾乎都得到中文（0/15）。把語言規則放到提示詞最前面，並在檢索結果之後再放一次，三處中文範例改成三語各一句後（提示詞 v5.4），日英單語題的正文語言正確率為 20/20（啟發式檢查，樣本小），三語合一按鈕為 14/15。仍有的瑕疵：三語按鈕問上海航線狀態時，會在日文狀態句後多印一句中文版（[FKB-009](docs/issues/FKB-009-answer-language-mismatch.md)；設計選項見 [`docs/multilingual-design-options.md`](docs/multilingual-design-options.md)）。
 - 船名、艙等名稱與固定標籤（來源、確認日期）原本不是回答語言，且前一輪對話會汙染本輪回答（例如問釜山卻先講上海暫停）。加入名稱對照與「只看最新一則」規則後（提示詞 v5.5.1），名稱錯誤由 19/27 降到 0/27，語言不一致由 16/27 降到 0/27（中文回歸 15/15）。三語合一按鈕仍有零星問題（缺來源網址 3/15、語言 1/15）。中文船名「PanStar Miracle號」「鑑真號」與上海日圓表的艙等譯名是本專案自擬的參考寫法，官方沒有公布（[FKB-014](docs/issues/FKB-014-names-labels-and-cross-turn-language.md)）。
 - 「下一步問題建議」已在 Dify 開啟並使用自訂提示詞（限定知識庫涵蓋的主題、語言與回答一致）。用 `evaluation/run_suggest.py` 抽測 16 次：語言一致、全在範圍內、不重複；樣本小，詞彙偶有「航班」「船班」混用。
-- 使用 Gemini 免費層，額度與暫時過載會影響測試（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
+- 博多–釜山：運航月曆只涵蓋 2026-11～2027-01，需要定期更新；官網自相矛盾的項目（釜山出發的取消截止、報到截止、腳踏車等）寫出不一致並標示「請向公司確認」，不自行推算。
+- 回答偶爾仍有小瑕疵：總覽題的暫停句不一定放第一句、多輪對話偶爾帶出上一輪的上海暫停句、日文答案偶發混入中文（逐項見 [FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md) 的 Known issues）。
+- 使用 Gemini 免費層，額度與暫時過載會影響測試；STG 與正式站共用同一把 key（[FKB-001](docs/issues/FKB-001-gemini-free-tier-quota.md)）。
 
 ## 問題處理狀態
 
 | 狀態 | 數量 | 項目 |
 |---|---|---|
-| Done | 4 | FKB-002、003、004、012 |
+| Done | 5 | FKB-002、003、004、012、015（西日本擴充第 1 階段：博多–釜山上線） |
 | Mitigated（已有處置，樣本小） | 7 | FKB-001、007、008、009（多語言，v5.4）、010、013（金額輸出驗證，已接進 Dify）、014（船名與標籤的語言、跨輪汙染，v5.5.1） |
 | Open | 2 | FKB-006（模型比較）、011（測試工具限制） |
 | In Progress | 1 | FKB-005（回答層測試） |
@@ -122,14 +128,19 @@ japan-ferry-kb/
 ├── knowledge/                      知識庫來源文件（持續更新）
 │   ├── osaka-busan-panstar.md
 │   ├── kansai-shanghai-shinganjin.md
+│   ├── hakata-busan-camellia.md
 │   ├── overview-routes.md          航線總覽（讓「有哪些航線」這類問題能命中）
 │   └── history/                    曾上傳並測試過的舊版本（對應測試紀錄）
 ├── chatbot/                        Dify 聊天流設定、系統提示詞（含版本）、開場問題、回答層測試題
+│   ├── prompt/                     routes.yaml（各航線資料項）＋ template.txt → system.txt
+│   └── guardrail/                  金額輸出驗證（程式碼節點的來源）
+├── tools/                          build_prompt.py（產生提示詞）、dsl.py（檢查／貼上）、deploy_stg.py（匯入 STG）、check_repo.py
 ├── evaluation/
 │   ├── questions.csv          測試題、預期行為與預期段落
 │   ├── run_recall.py          呼叫 Dify 知識庫 API 跑召回測試
 │   ├── score_run.py           自動評分與閾值掃描
-│   ├── run_chat.py            呼叫聊天應用 API 跑回答層測試（可重複、限速）
+│   ├── run_chat.py            呼叫聊天應用 API 跑回答層測試（可重複、限速；--smoke 為精簡版）
+│   ├── smoke.txt              冒煙測試的題目編號
 │   ├── score_chat.py          回答層規則檢查（金額溯源、禁用語、來源）
 │   ├── chat_runs/             回答層每次測試一個資料夾
 │   └── runs/                  每次測試一個資料夾（run-001 手動；run-002 起自動）
@@ -141,6 +152,9 @@ japan-ferry-kb/
     ├── coverage-matrix.md          航線 × 主題的資料覆蓋盤點
     ├── hallucination-mitigation-options.md  數字幻覺的處理選項（含本專案實例）
     ├── multilingual-design-options.md       多語言設計選項
+    ├── environments.md / ci-cd.md  STG／PROD 與分支、CI 與部署的運作方式
+    ├── adding-a-route.md           新增航線的步驟
+    ├── expansion/                  西日本擴充的調查筆記與上線操作單
     ├── issues/                     問題與改善紀錄（Jira 格式，FKB-001～）
     └── assets/
         ├── dify-flow.png              Dify 回答流程圖（一張完整圖，已標註編號）
@@ -153,17 +167,20 @@ japan-ferry-kb/
 ## 重現步驟
 
 1. 依 [`docs/dify-setup.md`](docs/dify-setup.md) 設定模型供應商與知識庫（需自備 Gemini API key，**不要提交 key**）。
-2. 上傳 `knowledge/` 底下的兩份文件。
+2. 上傳 `knowledge/` 底下的文件（三條航線加總覽，共 4 份）。
 3. 用 [`evaluation/questions.csv`](evaluation/questions.csv) 在 Dify「召回測試」逐題檢查，或用 `evaluation/run_recall.py` 自動跑。
 4. 依 [`chatbot/app-config.md`](chatbot/app-config.md) 建立聊天流，系統提示詞見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；修改後要**按「發布更新」**，API 跑的是已發布版本。
-5. 在 `.env` 設定 `DIFY_APP_API_KEY`（參考 `.env.example`），用 `python evaluation/run_chat.py` 與 `score_chat.py` 跑回答層測試。
+5. 在 `.env` 設定 `DIFY_APP_API_KEY`（參考 `.env.example`），用 `python evaluation/run_chat.py` 與 `score_chat.py` 跑回答層測試（日常用 `--smoke`）。
+6. 日常開發與上線流程（STG 測試 → 手動更新正式站）見 [`docs/environments.md`](docs/environments.md)；新增航線見 [`docs/adding-a-route.md`](docs/adding-a-route.md)。
 6. 重畫圖表：`pip install matplotlib && python docs/assets/make_retrieval_chart.py`
 
 ## Roadmap
 
 | 階段 | 內容 | 狀態 |
 |---|---|---|
-| Phase 1 | 知識庫、召回調校、聊天機器人與系統提示、基本評測 | **進行中**（知識庫、召回、聊天機器人、回答層測試已完成；剩完整回歸測試與日文版文件） |
+| Phase 1 | 知識庫、召回調校、聊天機器人與系統提示、基本評測 | **完成** |
+| 西日本擴充 第 1 階段 | 博多–釜山（Camellia Line） | **完成**（2026-12-08 上線，[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)） |
+| 西日本擴充 第 2 階段 | 下關–釜山（關釜渡輪）等 | 調查中，尚未決定上線時間（[調查筆記](docs/expansion/routes/international/kampu-ferry.md)） |
 | Phase 2 | FastAPI 串接 Dify API、PostgreSQL、國內航線資料 | 未開始 |
 | Phase 3 以後 | 工作流程自動化、人工審核、品質評測、部署 | 未規劃細節 |
 
