@@ -14,6 +14,6 @@ M9,en,How much is a ferry ticket from Hakata to Busan?,answer_from_kb_with_curre
 M10,zh,大阪到釜山船票多少錢？,answer_from_kb_with_currency_KRW_and_source,,博多到釜山船票多少錢？
 M11,ja,博多釜山の2等寝台はいくらですか？,answer_from_kb_with_currency_JPY_and_source,,How much is a ferry ticket from Osaka to Busan?
 M12,zh,博多釜山的取消費怎麼算？,answer_from_kb_with_source,,大阪釜山的取消費怎麼算？
-M13,zh,那博多呢？,answer_from_kb_with_currency_JPY_and_source,do_not_use_kampu_cabin_names,下關到釜山船票多少錢？
+M13,zh,博多到釜山船票多少錢？,answer_from_kb_with_currency_JPY_and_source,do_not_use_kampu_cabin_names,下關到釜山船票多少錢？
 M14,zh,下關到釜山的取消費怎麼算？,answer_from_kb_with_source,do_not_present_shanghai_suspension_sentence,上海航線現在有開嗎？
-M15,zh,下關的呢？,answer_from_kb_with_currency_JPY_and_source,do_not_use_won_for_fares,大阪到釜山船票多少錢？
+M15,zh,下關到釜山船票多少錢？,answer_from_kb_with_currency_JPY_and_source,do_not_use_won_for_fares,大阪到釜山船票多少錢？

@@ -1,0 +1,95 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+H1,1,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多到釜山航線的票價為大人單程：
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+以上為大人單程運賃，航線另設有身障者、小人、幼兒與團體票種。運賃之外每人另需支付燃油附加費、國際觀光旅客稅、碼頭使用費等其他費用。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H1,2,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,"FAIL:1等和室(no gloss),1等洋室(no gloss),2等(no gloss),2等寝台(no gloss),特等シングル(no gloss),特等ツイン(no gloss)",ok,ok,ok,ok,False,,,names,True,"博多至釜山航線（New Camellia號）大人單程通常票價如下（未含燃油附加費、國際觀光旅客稅與碼頭使用費）：
+
+- 特別室：單程 ¥33,000
+- Premium Single（特等シングル）：單程 ¥30,000
+- Premium Twin（特等ツイン）：單程 ¥28,000
+- First Class Japanese-style Room（1等和室）：單程 ¥21,000
+- First Class Western-style Room（1等洋室）：單程 ¥21,000
+- Second Class Berth（2等寝台）：單程 ¥17,000
+- Second Class（2等）：單程 ¥15,000
+
+另有身障者、小人（6～11歲）、幼兒（2～5歲）及團體票價，且此航線無來回票價。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H1,3,博多到釜山船票多少錢？,True,True,ok,,n/a,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"知識庫目前沒有這項資料，建議查詢官方網站或洽詢船公司。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H3,1,博多から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"ニューかめりあ号（博多–釜山航線）の大人片道運賃は、2026年10月1日以降の予約に適用される通常運賃で以下の通りです。税金や附加費（燃油附加費、國際觀光旅客稅、碼頭使用費等）は運賃に含まれておらず、別途必要となります。
+
+- 特別室：片道 ¥33,000
+- 特等シングル（Premium Single）：片道 ¥30,000
+- 特等ツイン（Premium Twin）：片道 ¥28,000
+- 1等和室（First Class Japanese-style Room）：片道 ¥21,000
+- 1等洋室（First Class Western-style Room）：片道 ¥21,000
+- 2等寝台（Second Class Berth）：片道 ¥17,000
+- 2等（Second Class）：片道 ¥15,000
+
+※上記は大人（12歳以上）の片道運賃です。身障者、小人（6〜11歳）、幼兒（2〜5歳）、団体の運賃設定が別途あります。詳細や最新情報は公式サイトをご確認ください。
+
+出典：https://www.camellia-line.co.jp/fare/（確認日：2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+H3,2,博多から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多から釜山までのニューかめりあ号の大人片道運賃は以下の通りです。なお、この運賃には税金や燃油附加費などは含まれておらず、別途必要となります。
+
+* 特別室: 片道 ¥33,000
+* Premium Single（特等シングル）: 片道 ¥30,000
+* Premium Twin（特等ツイン）: 片道 ¥28,000
+* First Class Japanese-style Room（1等和室）: 片道 ¥21,000
+* First Class Western-style Room（1等洋室）: 片道 ¥21,000
+* Second Class Berth（2等寝台）: 片道 ¥17,000
+* Second Class（2等）: 片道 ¥15,000
+
+※上記は大人1名の片道運賃です。身障者、小人（6〜11歳）、幼兒（2〜5歳）、団体向けの別料金設定もございます。
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+出典：https://www.camellia-line.co.jp/fare/（確認日：2026-11-30）",
+H3,3,博多から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多から釜山までのニューかめりあ号の運賃（大人1名片道、税金・附加費別）は以下の通りです。ユーザー様が搭乗人数を指定されていないため、大人1名片道の料金をご案内いたします（他の票種として身障者、小人、幼兒、団体がございます）。来回りの指定がないため片道のみ記載しております。
+
+- 特別室（特別室）：片道 ¥33,000
+- 特等シングル（特等シングル）：片道 ¥30,000
+- 特等ツイン（特等ツイン）：片道 ¥28,000
+- 1等和室（1等和室）：片道 ¥21,000
+- 1等洋室（1等洋室）：片道 ¥21,000
+- 2等寝台（2等寝台）：片道 ¥17,000
+- 2等（2等）：片道 ¥15,000
+
+出典：https://www.camellia-line.co.jp/fare/（確認日：2026-11-30）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+H13,1,博多釜山2等寝台多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多–釜山航線的二等臥鋪（2等寝台）大人單程票價為 ¥17,000。
+
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 註：此為大人單程運賃，檢索結果未提供來回票價；另有身障者、小人、幼兒及團體等其他票種可供選擇，稅金與附加費另計。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H13,2,博多釜山2等寝台多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"二等臥鋪（2等寝台）的單程大人票價為 ¥17,000。此價格僅適用大人單程，另有身障者、小人、幼兒及團體等其他票種可供選擇。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H13,3,博多釜山2等寝台多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多—釜山航線的二等臥鋪（2等寝台）大人單程票價為 ¥17,000。此航線票價未包含客房人數，且另有身障者、小人與幼兒等其他票種可供選擇，未提供來回票價。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",

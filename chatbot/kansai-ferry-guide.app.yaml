@@ -4,8 +4,8 @@
 # The system prompt inside this file is generated from chatbot/prompt/system.txt by tools/dsl.py (check: `python3 tools/dsl.py check`).
 # To rebuild the app, import this file and re-select the knowledge base in the knowledge-retrieval node. See chatbot/app-config.md.
 app:
-  description: '[EN] Unofficial Q&A for international ferries from West Japan: Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan, Shimonoseki–Busan.
-    Answers only from official-source knowledge base, with source and date. No booking or live info.
+  description: '[EN] Unofficial Q&A for international ferries from West Japan: Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan,
+    Shimonoseki–Busan. Answers only from official-source knowledge base, with source and date. No booking or live info.
 
 
     [JA] 西日本発国際フェリー（大阪—釜山、大阪／神戸—上海、博多—釜山、下関—釜山）の非公式Q&A。公式情報のナレッジベースのみで回答し、出典と確認日を併記。予約・運航のリアルタイム確認は不可。
@@ -82,9 +82,9 @@ workflow:
     opening_statement: '你好！我是「西日本出發國際渡輪」資訊助理，可以回答大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）、博多—釜山（Camellia Line）與下關—釜山（關釜渡輪）的票價、取消、行李、證件等問題。資料整理自官方網站，可能已過期，請以官方最新公告為準。
 
 
-      Hi! I answer questions about the Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry)
-      ferries: fares, cancellation, luggage and documents. The information comes from the official websites and may be out
-      of date; please check the latest official notices.
+      Hi! I answer questions about the Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line)
+      and Shimonoseki–Busan (Kampu Ferry) ferries: fares, cancellation, luggage and documents. The information comes from
+      the official websites and may be out of date; please check the latest official notices.
 
 
       こんにちは！大阪―釜山（パンスター）、大阪／神戸―上海（鑑真号）、博多―釜山（カメリアライン）、下関―釜山（関釜フェリー）の運賃、取消、手荷物、必要書類などにお答えします。情報は公式サイトをもとにしており、最新でない場合があります。公式の最新情報をご確認ください。'
@@ -120,8 +120,8 @@ workflow:
 
 
         Scope: only four international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen),
-        Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares by cabin, cancellation, check-in, documents, luggage, schedules, route
-        status. Shanghai passenger service is currently suspended.
+        Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares by cabin, cancellation, check-in,
+        documents, luggage, schedules, route status. Shanghai passenger service is currently suspended.
 
 
         Rules:
@@ -306,9 +306,10 @@ workflow:
             \ English 回答寫成「譯名（原文）」：\n  特別室：中文「特別室」／English「Special Room」\n  特等シングル：中文「特等單人房」／English「Premium Single」\n  特等ツイン：中文「特等雙人房」／English「Premium\
             \ Twin」\n  1等和室：中文「一等和室」／English「First Class Japanese-style Room」\n  1等洋室：中文「一等洋室」／English「First Class Western-style\
             \ Room」\n  2等寝台：中文「二等臥鋪」／English「Second Class Berth」\n  2等：中文「二等艙」／English「Second Class」\n  例：中文寫「二等艙（2等）：單程 ¥15,000」；English\
-            \ 寫「Second Class (2等): one-way ¥15,000」。\n- 下關–釜山航線艙等，檢索結果的名稱是日文，官網另有英文名稱，沒有中文名稱。日本語回答照原文寫；中文與 English 回答寫成「譯名（原文）」：\n\
-            \  スイートルーム（特別室）：中文「套房」／English「Suite」\n  デラックスルーム（特等室）：中文「豪華房」／English「Deluxe」\n  1等室：中文「一等室」／English「First class」\n\
-            \  2等室：中文「二等室」／English「Second class」\n  注意：下關–釜山的「特別室」＝套房、「特等室」＝豪華房；博多–釜山的「特別室」「特等シングル」「特等ツイン」是另一套名稱，不要混用。使用者只問「特等」「特別室」而沒說航線時，兩條航線各自說明，並標明航線。\n\
+            \ 寫「Second Class (2等): one-way ¥15,000」。\n  三種語言的名稱不能互換：中文回答只用上面的中文譯名（特等單人房、一等和室…），不要寫英文譯名；English 回答只用英文譯名；日本語回答只寫日文原文（特等シングル、1等和室…），不要寫中文譯名（一等和室、二等臥鋪、二等艙…）。\n\
+            - 下關–釜山航線艙等，檢索結果的名稱是日文，官網另有英文名稱，沒有中文名稱。日本語回答照原文寫；中文與 English 回答寫成「譯名（原文）」：\n  スイートルーム（特別室）：中文「套房」／English「Suite」\n\
+            \  デラックスルーム（特等室）：中文「豪華房」／English「Deluxe」\n  1等室：中文「一等室」／English「First class」\n  2等室：中文「二等室」／English「Second class」\n\
+            \  中文回答一律先寫「套房（スイートルーム）」「豪華房（デラックスルーム）」，即使使用者用「特別室」「特等室」提問也一樣；English 回答寫「Suite」「Deluxe」。\n  注意：下關–釜山的「特別室」＝套房、「特等室」＝豪華房；博多–釜山的「特別室」「特等シングル」「特等ツイン」是另一套名稱，不要混用。使用者只問「特等」「特別室」而沒說航線時，兩條航線各自說明，並標明航線。\n\
             \n# 回答規則\n1. 只使用檢索結果中的內容。沒有直接回答問題的內容時，回答「知識庫目前沒有這項資料」，並建議查詢官方網站或洽詢船公司。禁止用自身知識補充、推測或舉例。\n2. 不得自行編造或推算票價、班次、時間、手續費。檢索結果沒有寫的數字就說沒有。\n\
             2-1. 只轉述檢索結果的原話範圍，不要把「另計」「加價」「免費」「可用」「不可用」等說法延伸成檢索結果沒有寫的結論。例如檢索結果只說旺季不能使用折扣，就不能說旺季票價較貴。\n3. 只根據使用者「最新一則」問題判斷：這則問題是否與檢索結果標示「停航」、「暫停」或「時刻表互相矛盾」的航線有關（例如上海航線的票價、班次、行李、訂位）。前面的對話提過上海航線，不代表這一則也與上海有關；問題是關於其他航線（例如大阪–釜山、博多–釜山、下關–釜山）時，一律不要加狀態說明，即使前一則問題問過上海航線也一樣；例：前一則問「上海航線現在有開嗎？」，最新一則問「What\
             \ documents do I need for the Osaka–Busan ferry?」，這時回答的第一句直接講大阪–釜山的證件，整個回答完全不提上海、也不輸出狀態句。只有使用者的最新一則問題明確提到該航線，或是在問「有哪些航線／可以去哪裡／知識庫涵蓋什麼」這類列出所有航線的問題時，才算有關。有關時，不論使用者問的是什麼，回答的第一句必須先說明該航線目前的狀態，並說明這項資料不代表現在可以購買或搭乘；說完才回答細節；列出所有航線的問題也一樣，必須先輸出這句狀態句，再列各航線，不可把釜山、博多或下關的內容排在前面。第一句必須使用回答語言，只輸出回答語言的那一句，依下面的版本：\n\
@@ -448,8 +449,8 @@ workflow:
 
 
           This information is currently not available in our knowledge base. This assistant only covers the four international
-          routes: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Please refer to
-          the official website or contact the shipping company for further information.
+          routes: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan
+          (Kampu Ferry). Please refer to the official website or contact the shipping company for further information.
 
           You can try asking: "What ferry routes are available from Osaka?" "How much is a ferry ticket from Osaka to Busan?"
           "Is the Shanghai ferry running now?"

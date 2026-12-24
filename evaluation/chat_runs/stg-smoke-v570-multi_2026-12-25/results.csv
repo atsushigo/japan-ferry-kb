@@ -1,0 +1,223 @@
+query_id,repeat,language,query,answer,n_retrieved,retrieved_scores,retrieved_docs,retrieved_text,total_tokens,total_price_usd,latency_s,error
+M4,1,en,What documents do I need for the Osaka–Busan ferry?,"To take the PanStar Miracle on the Osaka–Busan route, you need a valid passport. Additionally, you should note the following regarding documents, visas, and entry requirements:
+
+- **Passport:** A passport is required for both ticket collection and immigration; you cannot collect your ticket without one. The official website states that your passport must have at least 6 months of validity remaining, and actual entry may depend on the remaining validity on the day of boarding and government regulations.
+- **Visa:** For sightseeing and visiting purposes, tourists may be eligible for a 90-day visa-free stay, but other purposes require prior inquiry at a Japanese consulate. Note that the official FAQ does not specify eligible nationalities, so travelers of other nationalities must check with their respective governments or the Immigration Services Agency of Japan.
+- **Korea Entry:** According to a notice on January 6, 2026, the concurrent use period for paper arrival cards and electronic arrival cards (e-Arrival cards) when entering South Korea via this ship has been extended until further notice.
+- **Ticket Collection:** You must present your passport at the Osaka International Ferry Terminal on the day of departure (students must also show a student ID). Any discount proof documents must be submitted at the time of ticket collection on the departure day, or additional fees may apply.
+
+Source: https://www.panstarcruise.com/support/faq (Q9, Q10, Q51); https://www.panstar.jp/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",4,0.7852;0.7848;0.7584;0.7458,osaka-busan-panstar.md#1;osaka-busan-panstar.md#2;shimonoseki-busan-kampu.md#3;osaka-busan-panstar.md#4,"【大阪–釜山航線｜パンスターミラクル号】護照、簽證與入境
+- 領票與出境都需要護照；沒有護照不能領票。
+- 護照效期（FAQ Q10）：官網寫「海外旅行護照效期至少要剩 6 個月以上」，依登船當天剩餘效期，可能無法出境。實際規定以各國政府為準。
+- 日本簽證（FAQ Q9）：官網寫「觀光與訪問目的可免簽證停留 90 天；其他目的須事先向日本領事館洽詢」。**FAQ 沒有註明適用的國籍**（網站為韓文，推測面向韓國旅客），其他國籍不可直接套用，請向各國外交部或日本入國管理局確認。
+- 韓國入境：2026-01-06 公告，搭乘本船入境韓國時，紙本入境卡與電子入境（e-Arrival card）併用期限延長，另行通知。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/faq（Q9、Q10、Q51）；https://www.panstar.jp/
+<<<chunk>>>
+【大阪–釜山航線｜パンスターミラクル号】報到與登船手續（最晚何時要到：官方寫法不一致）
+- 登船券只能在**出發當天、在出發港**領取，無法預先取票；沒有護照不能領票。
+- 最晚辦理時間，官方各處寫法不同：約款與 FAQ 寫「出航前 90 分鐘」（大阪 17:00 班為 15:30）；韓文公告（2026-03-30，4/1 起）寫發票截止為出航前 1 小時 10 分（大阪出發 15:50、釜山出發 14:50），截止後不可登船也不能退票；韓文班次頁的登船表寫大阪出發售票 15:00–16:10、報到 15:40–16:20。建議至少提前 90 分鐘抵達。
+- 週日釜山出發（15:00）公告建議 13:30 前到售票處。
+- 大阪出發：車輛截止 13:00；託運行李 15:00–16:00。
+- 預訂需要：姓名、英文姓名、生日、護照號碼、聯絡方式、居住地址。
+- 領票地點：大阪港國際渡輪碼頭，出示護照（學生需出示學生證）。折扣證明文件要在出航當天領票時交出，沒帶可能追加費用。
+- 代領票：同行者全員已在碼頭內時，代表人拿全員護照可代辦；進入出入境區時仍須本人持護照。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/support/notice/265 ；https://www.panstarcruise.com/support/faq（Q7、Q8、Q18、Q47、Q51、Q53）；https://www.panstarcruise.com/product/osaka/info ；https://www.panstar.jp/article/
+<<<chunk>>>
+【下關–釜山航線｜関釜フェリー】入境證件、未成年與孕婦
+- 護照必須有效。簽證、再入國許可、K-ETA 等要事先自行辦妥，沒辦好可能無法出入境。
+- 韓國 K-ETA 暫時免除期間延長到 2027-12-31（韓國標準時）；免除對象要提交電子入國申告書（e-Arrival Card）。官網寫目前 e-Arrival 系統維護中，請填下關報到時給的紙本入國卡（2026-12-17 確認）。
+- 高中生以下的未成年人單獨乘船：需要親權者同意書（親筆簽名蓋章，報到時繳交，或乘船日前郵寄）；沒有或填寫不完整不能乘船。
+- 孕婦：報到時一定要告知；不論懷孕週數都要簽同意書；懷孕 8 個月（28 週）以後不能乘船；未滿 28 週也可能因天候被拒絕。
+- 重症者與高齡者：沒有看護或同行者、獨自在船內移動困難，或身體狀況不穩定時，可能被拒絕乘船；船上沒有醫師、護理師。
+來源（確認日期 2026-12-17）：https://www.kampuferry.co.jp/reserve/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/e-arrivalcard.html
+<<<chunk>>>
+【大阪–釜山航線｜パンスターミラクル号】車輛暫時進出口（摘要）
+- 可搭載：本人名下的自用車、9 人座以下小型客車、二輪車、未嵌入電池或電氣設施的露營車。
+- 不可搭載：法人名下、家人或共同名下的車，電動車、卡車、客車、插電式油電混合車，125cc 以下二輪車，嵌入電池或電氣設施的露營車。
+- 只限觀光，不可營業或居住。出航前至少 1 個月預約（文件齊全最少 3 週前）；文件出航日前 2 週截止。出航當天要帶所有文件正本。
+- 車輛須先洗淨（檢疫）。車輛留在日本後出境到其他國家，會立即課稅且嚴格禁止。
+- 費用依房型與車種而異（韓元，另有日本境內代理通關、保險、X 光檢查拖吊費用）。**費用表欄位對應尚未核實，本文不收錄數字。**
+- 車輛退款規定與乘客票不同（15 天前不扣款，14～8 天扣 10%，7 天前扣 20%，6～2 天扣 50%，前一天起不退）。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/vehicle ；https://www.panstarcruise.com/support/faq（Q34–Q41）",5754,0.0024742,6.19,
+M7,1,zh,博多到釜山船票多少錢？,"博多到釜山航線由 Camellia Line 營運，搭乘 New Camellia號。大人單程運賃如下（另需支付燃油附加費、國際觀光旅客稅與碼頭使用費，身障者、小人、幼兒、團體另有不同票價）：
+
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+運賃以外另外收取（每人）：
+- 燃油附加費：1,400 円（未滿 2 歲免收）
+- 國際觀光旅客稅：3,000 円（未滿 2 歲免收）
+- 碼頭使用費：大人（12 歲以上）500 円、小人（6～11 歲）250 円（未滿 6 歲免收）
+
+來源：https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/qa/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",4,0.7801;0.7592;0.7591;0.7576,hakata-busan-camellia.md#1;hakata-busan-camellia.md#2;hakata-busan-camellia.md#3;hakata-busan-camellia.md#4,"【博多–釜山航線｜ニューかめりあ號】票價 Fare（日圓，單程，2026 年 10 月 1 日起）
+艙等名稱官方只有日文。每人單程運賃（稅金與附加費另外計算，見下一段）：
+| 艙等 | 大人 | 身障者 | 小人（6～11 歲） | 幼兒（2～5 歲） |
+|---|---|---|---|---|
+| 特別室 | ¥33,000 | ¥30,000 | ¥25,500 | ¥21,000 |
+| 特等シングル | ¥30,000 | ¥27,000 | ー | ー |
+| 特等ツイン | ¥28,000 | ¥25,000 | ¥20,500 | ¥16,000 |
+| 1等和室 | ¥21,000 | ¥18,000 | ¥13,500 | ¥9,000 |
+| 1等洋室 | ¥21,000 | ¥18,000 | ¥13,500 | ¥9,000 |
+| 2等寝台 | ¥17,000 | ¥14,000 | ¥9,500 | ¥5,000 |
+| 2等 | ¥15,000 | ¥12,000 | ¥7,500 | ¥3,000 |
+- 「ー」表示該艙等沒有這個票種。
+- 來回折扣與學生折扣已在 2026-09-30 結束，新票價從 2026-10-01 的預約起適用（官方公告 2026-09-01）。
+- 未滿 2 歲的嬰兒，每位同行大人可免費帶 1 名。
+- 身障者折扣：持身心障礙手冊（身体障害者手帳、療育手帳、精神障害者保健福祉手帳）本人與同行 1 名適用；預約或購票時出示手冊或「ミライロID」App。
+- 預約釜山出發的票時，以預約月份的匯率（公司規定）換算成日圓付款。
+- 團體（15 人以上）單程大人票價：特別室 ¥31,500、特等シングル ¥28,500、特等ツイン ¥26,500、1等和室 ¥19,500、1等洋室 ¥19,500、2等寝台 ¥15,500、2等 ¥13,500。學生團體折扣已廢止。
+來源（確認日期 2026-11-30）：https://www.camellia-line.co.jp/fare/ （新票價依官方公告 2026-09-01，從 2026-10-01 起適用）
+<<<chunk>>>
+【博多–釜山航線｜ニューかめりあ號】港口與交通
+- 博多港：博多港國際碼頭（福岡市博多區沖濱町 14-1，中央碼頭）。從博多站搭西鐵巴士 88 號（中央埠頭行）、從天神搭 80 號。所需時間：Camellia 官網寫博多站約 12 分、天神約 10 分；福岡市官方頁面寫兩條都約 20 分（也可搭 BRT），計程車從博多站或天神約 10 分、從福岡機場約 20 分。時間依路況而異，請預留餘裕。
+- 釜山港：釜山港國際旅客碼頭（釜山廣域市東區忠壯大路 206），從釜山站、草梁站步行約 10 分鐘。航廈 3 樓是報到櫃檯與出境審查。
+- 博多港下船：早上 7:30 起下船→入境審查→海關檢查；可能花時間，之後的交通請預留時間。西鐵巴士每 10～15 分鐘一班往天神與 JR 博多站。
+- 博多港航廈 1 樓有兌換所（円⇄ウォン）；釜山出發前也可事先準備好。
+- 停運標準：依公司運航管理規定，航行中有波高 6 公尺以上的可能時欠航。
+來源（確認日期 2026-11-30）：https://www.camellia-line.co.jp/guide/ ；https://www.camellia-line.co.jp/qa/ ；https://www.city.fukuoka.lg.jp/kowan/koei/hakata-port/terminal.html
+<<<chunk>>>
+【博多–釜山航線｜ニューかめりあ號】運賃以外的費用（附加費、稅金、碼頭使用費）
+運賃之外另外收取（每人）：
+| 項目 | 博多出發 | 釜山出發 | 免收對象 |
+|---|---|---|---|
+| 燃油附加費 | 1,400 円 | ₩14,000 | 未滿 2 歲 |
+| 國際觀光旅客稅 | 3,000 円 | （沒有列） | 未滿 2 歲 |
+| 碼頭使用費 | 大人（12 歲以上）500 円、小人（6～11 歲）250 円 | （沒有列） | 未滿 6 歲 |
+| 港灣稅 | （沒有列） | ₩6,000 | 未滿 6 歲 |
+| 觀光基金 | （沒有列） | ₩1,000 | 未滿 12 歲 |
+- 燃油附加費依油價變動改定（例：2026 年 7～9 月購買分曾是博多出發 1,700 円、釜山出發 ₩17,000，上表是官網目前的金額）。國際觀光旅客稅從 2026 年 7 月起由 1,000 円調漲為 3,000 円；2026-06-30 前完成預訂與購買者，舊費用適用（官方公告 2026-06-01）。
+- 事先沒有付的碼頭使用費，登船當天在報到櫃檯支付。
+來源（確認日期 2026-11-30）：https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/qa/
+<<<chunk>>>
+【博多–釜山航線｜ニューかめりあ號】船班 Timetable（標準時刻）
+營運公司：カメリアライン株式会社（Camellia Line）。船名：ニューかめりあ（New Camellia）。航線：福岡・博多港國際碼頭（国際ターミナル） ⇄ 釜山港國際旅客碼頭（国際旅客ターミナル），每天各一個方向，夜間出發的班次約 9 小時。
+營運狀態：官網首頁（2026-11-30）沒有運航異常公告；實際開航日以官網月曆為準（見下一段）。
+| 方向 | 報到時間 | 登船完成 | 出港 | 抵達（下船） |
+|---|---|---|---|---|
+| 博多 → 釜山 | 10:30～11:30 | 12:10 | 12:30 | 18:30 |
+| 釜山 → 博多 | 16:30～18:30 | 20:00 | 22:30 | 翌朝 7:30 |
+- 時刻表是月曆圖片，已由人工轉錄標準時刻；個別日期有臨時便、不開航日（見下一段）。
+- 預約電話：092-262-2323（平日 9:00～17:00、週六日與假日 9:00～13:00；運休日休息）。
+來源（確認日期 2026-11-30）：https://www.camellia-line.co.jp/dia/ ；https://www.camellia-line.co.jp/boarding/",6642,0.0028176,10.87,
+M8,1,ja,上海航路は今、運航していますか？,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリー（中日国際輪渡）の鑑真号による上海航路は、2025年12月8日の公式発表により旅客輸送が一時中断されており、再開については未定となっております。公式サイトの運航状況や運航表には船名が記載されておりますが、旅客運送が再開されたかどうかは明記されていないため、直接運航会社へご確認いただく必要がございます。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",4,0.7827;0.7363;0.7318;0.7215,kansai-shanghai-shinganjin.md#1;kansai-shanghai-shinganjin.md#2;kansai-shanghai-shinganjin.md#3;overview-routes.md#4,"【上海航線｜鑑真号】目前狀態（最重要）
+營運公司：日中国際フェリー株式会社（中日国際輪渡有限公司）。**旅客運送目前暫停**，請勿告訴使用者可以訂票或搭乘，除非官方發布再開公告。
+- 2025-06-19 官方公告（英文 PDF）：2020-01 起中斷的旅客運送，於 2025-06-28 上海出發恢復。唯一的客船是「鑑真号」，另一艘「新鑑真」只做貨運。船每週一早晨抵達（神戶與大阪交替）、週二早晨辦理出境並出發。前 4 航次為確認航次，一般旅客自 2025-07-12 上海出發的 V.0113 起可搭乘。
+- **2025-12-08 公告「旅客輸送中断のお知らせ」**：「12月6日上海発便から当面の間、中国側の申し入れで皆様の日中間の渡航の安全が確保できないということから、鑑真号での旅客サービスを暫く中断致します」「再開については未定ですが、情勢が変わり次第、速やかにご案内申し上げます」。已預訂的船票「キャンセル料なし」處理。
+- 2025-12-08 之後，官網**沒有**宣布旅客運送恢復的公告。
+- 「鑑真号」運航狀況頁（2026-11-21 13:30 現在）仍列出班次，例如上海→神戶 V.0249（11/21 出港）、神戶→上海 V.0250（11/24 出港）。該頁**不區分旅客或貨物**，也沒有說明是否載客。
+- 官網運航表（含 2026-11-18 公告的「2027年上半期」）是「鑑真号」與「新鑑真」兩船合併的表，同樣不區分旅客與貨物。
+- 回答原則：使用者問上海航線時，說明「官方 2025-12-08 公告旅客運送暫停、再開未定；官網仍有船班表，但未說明是否恢復載客，請直接向日中国際フェリー確認」。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf
+<<<chunk>>>
+【上海航線｜鑑真号】航線與時刻（僅供參考，旅客是否可搭乘見上方）
+- 每週二出港，神戶港與大阪港交替；上海出發為週六。
+- 航行時間：官網未直接載明，依時刻表推算約 2 天（例：大阪 11:30 出港 → 上海 2 天後 13:00 抵達）。這是推算值，非官方文字。
+- 港灣管理頁（無日期）寫上海航線約每週 2.5 班、約 48 小時、停靠大阪港 KF-1 岸壁，神戶與大阪隔週營運；神戶市港灣頁（2025-09-08）也列有上海航線。兩頁都不是 2026-11 的確認資料。
+- 2027 年上半期運航表中，2027-02-09～02-15 大阪休航；2026-12-25～12-30 神戶休航。
+來源（確認日期 2026-11-21）：https://www.shinganjin.com/schedule/ ；https://hanshinport.co.jp/en/facilities/ferry/ ；https://www.city.kobe.lg.jp/a45623/kurashi/access/harbor/ferry/index.html
+<<<chunk>>>
+【上海航線｜鑑真号】已知缺口（不要補編）
+- **目前是否恢復載客**：官方未說明。官網運航狀況頁與運航表仍列「鑑真号」的航次，但不區分旅客與貨物。
+- 國際觀光旅客稅：官網運賃頁（3,000 円）與 PDF／簡報（1,000 円）寫法不同，以日本現行規定為準。
+- 票價的適用期間：官網運賃頁沒有標示；上海出發的人民幣價也沒有生效期間。
+- 2026 年 7 月以後的票價是否調整：未取得。
+- 簽證與護照規定：官網沒有此項，**不要自行回答**，請使用者查證各國外交部規定。
+- 天候與停航的處理規定：官網沒有說明。
+- 官網未提供大阪／神戶–上海以外的航線。
+<<<chunk>>>
+【總覽｜西日本出發的國際渡輪】有哪些航線？從大阪可以去哪裡？
+這個知識庫涵蓋從大阪（及神戶）、博多、下關出發的四條國際渡輪航線。這一段只是總覽，細節（票價、班次、取消、行李、證件等）以各航線段落為準。
+| 航線 | 營運公司與船名 | 目前狀態（大阪、上海 2026-11-21 確認；博多 2026-11-30 確認；下關 2026-12-17 確認） |
+|---|---|---|
+| 大阪 ⇄ 釜山（韓國） | PANSTAR Cruise Ferry（日本代理 株式会社サンスターライン）／パンスターミラクル号 | 官網未見 2026 年大阪航線停航公告；仍須向營運公司確認最新班表 |
+| 大阪／神戶 ⇄ 上海（中國） | 日中国際フェリー株式会社／鑑真号 | **旅客運送暫停**（2025-12-08 公告，再開未定）；請勿告訴使用者可以訂票或搭乘 |
+| 博多 ⇄ 釜山（韓國） | カメリアライン株式会社（Camellia Line）／ニューかめりあ號 | 運航中；官網首頁沒有運航異常公告，實際開航日以官網月曆為準 |
+| 下關 ⇄ 釜山（韓國） | 関釜フェリー株式会社（Kampu Ferry）／はまゆう號、星希號（兩艘輪流） | 運航中；2026-12-30～2027-01-03 全部停航，2027-01-04 恢復 |
+- 其他航線與國內渡輪不在這個知識庫的範圍內。
+- 可以詢問的主題：船班、票價、取消與退票、行李、證件、附加費與稅金、天候與停航。
+來源（確認日期 2026-11-21，博多航線 2026-11-30，下關航線 2026-12-17）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/",6041,0.0022501,5.5,
+M10,1,zh,大阪到釜山船票多少錢？,"大阪到釜山航線（PanStar Miracle）的票價依艙等與單雙程而異，成人票價如下：
+
+- 總統套房 PRESIDENTIAL SUITE：單程 ₩1,200,000（客房人數：2 人）／來回 ₩2,400,000
+- 皇家套房 ROYAL SUITE：單程 ₩700,000（客房人數：3 人）／來回 ₩1,400,000
+- 陽台套房 BALCONY SUITE：單程 ₩500,000（客房人數：2 人）／來回 ₩1,000,000
+- 海景房 OCEAN VIEW：單程 ₩250,000（客房人數：4 人）／來回 ₩500,000
+- 內側房 INSIDE CABIN：單程 ₩200,000（客房人數：4 人）／來回 ₩400,000
+- 團體房 GROUP：單程 ₩180,000（客房人數：8 人）／來回 ₩360,000
+
+註：單程票價含 2 餐（晚餐、早餐）；稅金與燃油附加費另計。官方未公布日圓票價。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",4,0.7786;0.7698;0.7688;0.7581,osaka-busan-panstar.md#1;overview-routes.md#2;osaka-busan-panstar.md#3;shimonoseki-busan-kampu.md#4,"【大阪–釜山航線｜パンスターミラクル号】票價 Fare（只有韓元 KRW 公布；每人，單程／來回）
+| 艙等 | 單程 | 來回 | 人數 |
+|---|---|---|---|
+| 總統套房 PRESIDENTIAL SUITE | ₩1,200,000 | ₩2,400,000 | 2 人 |
+| 皇家套房 ROYAL SUITE | ₩700,000 | ₩1,400,000 | 3 人 |
+| 陽台套房 BALCONY SUITE | ₩500,000 | ₩1,000,000 | 2 人 |
+| 海景房 OCEAN VIEW | ₩250,000 | ₩500,000 | 4 人 |
+| 內側房 INSIDE CABIN | ₩200,000 | ₩400,000 | 4 人 |
+| 團體房 GROUP | ₩180,000 | ₩360,000 | 8 人 |
+- 單程票價含 2 餐（晚餐、早餐）。稅金與燃油附加費另計，見「附加費、稅金與旺季」。
+- 4 人房（內側、海景）1 人訂房時，會與同性別的其他旅客共用客房，不能 1 人獨用；2 人以上想獨用，每張空床單程加收 ₩100,000。
+- 男女同行：2 人套房可同住；4 人房預設依性別分房。
+- 最大房型為 4 人房（團體房 8 人）。
+- 日圓票價：官方沒有公布。價格頁沒有標示更新日期。
+來源（確認日期 2026-11-21）：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）
+<<<chunk>>>
+【總覽｜西日本出發的國際渡輪】從大阪、博多、下關出發可以搭船去哪裡？出發與抵達時間
+- 從大阪出發可以搭船去：**釜山**（週一・三・五 17:00 出港，約 17 小時，翌日 10:00 抵達）；**上海**（目前旅客運送暫停，官網船班表不區分旅客與貨物，不代表現在可以搭乘）。
+- 從博多出發可以搭船去：**釜山**（博多 12:30 出港，當天 18:30 抵達；釜山 22:30 出港，翌朝 7:30 抵達博多；個別日期有臨時便或不開航日，以官網月曆為準）。
+- 從下關出發可以搭船去：**釜山**（下關 19:45 出港，翌日 08:00 抵達；釜山 21:00 出港，翌日 07:45 抵達下關；每天各一班，夜航）。
+- 「釜山」有三條航線：大阪–釜山（Pan Star）、博多–釜山（Camellia Line）、下關–釜山（関釜フェリー）；只問「去釜山」「釜山的船」時，三條都要列出，各自標明出發地。
+來源（確認日期 2026-11-21，博多航線 2026-11-30，下關航線 2026-12-17）：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/
+<<<chunk>>>
+【大阪–釜山航線｜パンスターミラクル号】船班 Timetable（官方網站記載）
+營運公司：PANSTAR Cruise Ferry／日本代理店 株式会社サンスターライン。船名：パンスターミラクル号（팬스타 미라클호）。
+營運狀態：官網未見 2026 年大阪航線停航公告（2026 年僅有 Miracle 號定期檢修 2/19–3/18，已結束）；仍須向營運公司確認最新班表。
+電話：大阪（日文）06-6614-2516／韓國客服 1577-9996；日本營業處可用韓語應對。
+| 方向 | 星期 | 出港 | 抵達 |
+|---|---|---|---|
+| 大阪 → 釜山 | 一・三・五 | 17:00 | 翌日 10:00 |
+| 釜山 → 大阪 | 二・四 | 16:00 | 翌日 09:00 |
+| 釜山 → 大阪 | 日 | 15:00 | 翌日 08:30 |
+- 約 17 小時。週日釜山出發 15:00 是自 2026-05-17 起的新時刻（原 16:00，韓文公告 2026-05-06）。
+- 路線：釜山 → 對馬 → 關門橋 → 瀨戶大橋 → 明石海峽大橋 → 大阪。
+- 大阪市內免費接駁巴士（コスモスクエア駅 → 大阪国際旅客ターミナル），2026-04-01 起：14:10 / 14:30 / 14:50 / 15:10。
+- 港灣管理頁（無日期）寫 3 班／週、約 18 小時、停靠 KF-2 岸壁，與官網約 17 小時略有出入。
+來源（確認日期 2026-11-21）：https://www.panstar.jp/ ；https://www.panstarcruise.com/product/osaka/info ；https://www.panstarcruise.com/support/notice/273
+<<<chunk>>>
+【下關–釜山航線｜関釜フェリー】網路預約票價（依出發日分等級）
+網路預約的旅客票價（大人單程，日圓）依出發日分為「特別價」與 A～E 等級，下關出發、釜山出發的出發日共用同一張日曆；通常票價見上一段。小人（1～11 歲）是固定的小人票價，不適用 A～E。
+| 艙等 | 通常票價 | 特別價 | A | B | C | D | E | 小人 |
+|---|---|---|---|---|---|---|---|---|
+| 2等 | ¥12,000 | ¥6,000 | ¥7,200 | ¥8,400 | ¥9,600 | ¥10,800 | ¥11,400 | ¥6,000 |
+| 1等 | ¥16,000 | ¥8,000 | ¥11,200 | ¥12,400 | ¥13,600 | ¥14,800 | ¥15,400 | ¥8,000 |
+| Deluxe | ¥23,000 | ¥11,500 | ¥18,200 | ¥19,400 | ¥20,600 | ¥21,800 | ¥22,400 | ¥11,500 |
+| Suite | ¥34,000 | ¥17,000 | ¥29,200 | ¥30,400 | ¥31,600 | ¥32,800 | ¥33,400 | ¥17,000 |
+- 乘船日的年齡與購票時選的年齡不同時，要補差額。
+- 要知道某一天是哪個等級，請看下一段的日曆；使用者沒說日期時，不能直接報一個價格。
+來源（確認日期 2026-12-17）：https://www.kampuferry.co.jp/yoyaku/jp/pricelist2025.html",6406,0.0027754,5.54,
+M13,1,zh,那博多呢？,"知識庫目前沒有這項資料。本助手只涵蓋大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）、博多—釜山（Camellia Line）與下關—釜山（關釜渡輪）四條國際航線，請查詢官方網站或洽詢船公司。
+可以試著問：「從大阪搭船可以去哪些地方？」「大阪到釜山船票多少錢？」「上海航線現在有開嗎？」
+
+This information is currently not available in our knowledge base. This assistant only covers the four international routes: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Please refer to the official website or contact the shipping company for further information.
+You can try asking: ""What ferry routes are available from Osaka?"" ""How much is a ferry ticket from Osaka to Busan?"" ""Is the Shanghai ferry running now?""
+
+現在、ナレッジベースには該当する情報がありません。本アシスタントは、大阪―釜山（Pan Star）、大阪／神戸―上海（鑑真号）、博多―釜山（Camellia Line）、下関―釜山（関釜フェリー）の4つの国際航路のみを対象としています。公式ウェブサイトをご確認いただくか、船会社までお問い合わせください。
+例えば「関西発の国際フェリーはどこへ行きますか」「大阪から釜山までのフェリー運賃はいくらですか？」のように聞いてみてください。",0,,,,0,0.0,1.35,
