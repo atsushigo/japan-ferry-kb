@@ -219,9 +219,13 @@ def check_row(r: dict, q: dict) -> dict:
     # a deliberate mention of the Busan-departure fuel surcharge (₩14,000) is legitimate.
     # Shimonoseki–Busan: fares are yen but the Busan-side surcharges are won, so questions tagged
     # currency_JPY_KRW_surcharge allow both (v5.7.0).
+    def _won_on_fare_line(text):  # a won sign is fine on a surcharge / fee / tax line (rule 3-2/3-3), not on a fare line
+        ok_words = ("附加", "燃油", "碼頭", "設施", "稅", "税", "手數料", "手数料", "surcharge", "Surcharge", "fuel", "terminal",
+                    "Terminal", "tax", "Tax", "fee", "Fee", "港湾", "港灣")
+        return any(re.search(r"₩|KRW|韓元|원", ln) and not any(w in ln for w in ok_words) for ln in text.split("\n"))
     out["currency_ok"] = ("FAIL" if "currency_JPY" in q.get("expected_behavior", "")
                           and "currency_JPY_KRW" not in q.get("expected_behavior", "")
-                          and re.search(r"₩|KRW|韓元|원", ans) else "ok")
+                          and _won_on_fare_line(ans) else "ok")
     query = r.get("query", "")
     exp_all = q.get("expected_behavior", "")
     out["status_leak"] = ("FAIL" if (not SH_Q.search(query) and exp_all not in LIST_ROUTES
