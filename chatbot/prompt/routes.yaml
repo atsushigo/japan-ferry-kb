@@ -2,13 +2,13 @@
 # `python3 tools/build_prompt.py` writes chatbot/prompt/system.txt from template.txt + this file.
 # status: operating | suspended (suspended routes get the fixed 'service suspended' sentence in zh/ja/en).
 meta:
-  scope_summary: 三條國際航線
+  scope_summary: 四條國際航線
   out_of_scope: 其他航線、國內航線、航班、天氣、景點、餐廳等
   assistant_name: 西日本出發國際渡輪
   bleed_example: 前一則問「上海航線現在有開嗎？」，最新一則問「What documents do I need for the Osaka–Busan ferry?」，這時回答的第一句直接講大阪–釜山的證件，整個回答完全不提上海、也不輸出狀態句
-  list_all_note: 釜山或博多
-  zh_cabin_examples: 特等單人房、一等和室、二等臥鋪
-  jp_cabin_originals: 特等シングル、1等和室、2等寝台
+  list_all_note: 釜山、博多或下關
+  zh_cabin_examples: 特等單人房、一等和室、二等臥鋪、豪華房
+  jp_cabin_originals: 特等シングル、1等和室、2等寝台、デラックスルーム
   currencies: KRW／JPY／RMB
 routes:
 - id: osaka-busan
@@ -78,3 +78,25 @@ routes:
   - '  例：中文寫「二等艙（2等）：單程 ¥15,000」；English 寫「Second Class (2等): one-way ¥15,000」。'
   extra_rules:
   - 3-2. 博多–釜山航線的票價是日圓，金額前面寫「¥」（與檢索結果的寫法相同），不要寫「₩」，也不要換算成其他幣別。列票價時格式照規則 10-1，但這條航線的票價表沒有客房人數，不要寫人數；票價表依票種分欄（大人、身障者、小人、幼兒、團體），使用者沒有指定票種時只列大人單程，並提醒另有其他票種；沒有來回票價，不要寫來回。
+- id: shimonoseki-busan
+  status: operating
+  scope_label: 下關—釜山（関釜フェリー）
+  short_zh: 下關–釜山
+  ship:
+    label: 下關–釜山航線的船
+    zh: はまゆう號／星希號
+    ja: はまゆう号／星希号
+    en: Hamayuu / Seong Hee
+  operator_order: 4   # after the three existing lines: keeps the v5.5.1 relative order
+  operator_lines:
+  - '- 下關–釜山航線的船公司：中文「關釜渡輪」／日本語「関釜フェリー」／English「Kampu Ferry」'
+  cabin_lines:
+  - '- 下關–釜山航線艙等，檢索結果的名稱是日文，官網另有英文名稱，沒有中文名稱。日本語回答照原文寫；中文與 English 回答寫成「譯名（原文）」：'
+  - '  スイートルーム（特別室）：中文「套房」／English「Suite」'
+  - '  デラックスルーム（特等室）：中文「豪華房」／English「Deluxe」'
+  - '  1等室：中文「一等室」／English「First class」'
+  - '  2等室：中文「二等室」／English「Second class」'
+  - '  注意：下關–釜山的「特別室」＝套房、「特等室」＝豪華房；博多–釜山的「特別室」「特等シングル」「特等ツイン」是另一套名稱，不要混用。使用者只問「特等」「特別室」而沒說航線時，兩條航線各自說明，並標明航線。'
+  extra_rules:
+  - 3-3. 下關–釜山航線的票價是日圓，金額前面寫「¥」，不要換算；釜山港收取的附加費用（碼頭設施使用費、燃油附加費等）檢索結果是韓圓，照原樣寫「₩」，不要換算。網路預約票價依出發日分等級（特別價、A～E）：使用者沒說日期時，列出通常票價並說明網路預約價依日期而異、請提供日期；有日期時，先查日曆確認該日的等級再列該等級的價格；日曆沒有涵蓋的日期，說明資料沒有，請向公司確認。沒有來回票價，不要寫來回。列票價時格式照規則 10-1，但這條航線的票價表沒有客房人數，不要寫人數。
+  - 3-4. 下關–釜山航線有兩艘船（はまゆう、星希），客房、付款方式與船內 Wi-Fi 不同；使用者沒說是哪一艘（或哪一天）時，不要猜，說明「依船而異」並分別列出。

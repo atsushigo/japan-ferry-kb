@@ -67,12 +67,12 @@ The ELSE reply also lists three example questions (tested to hit the knowledge b
 | Citations and attribution | on |
 | Next-step question suggestions (2026-11-30) | on; model Gemini 3.5 Flash-Lite (same as the answer, to save the free quota); **custom prompt** below. Since the 2026-12-01 quota incident PROD runs this feature on Gemini 3.1 Flash Lite (separate daily quota); with it, suggestions for an English question have come back in Chinese (observed once) |
 
-This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else. Dify accepts at most 1000 characters here and silently cuts the rest (the 2026-11-30 version lost its last rule that way), so keep it short; `dsl.py check` enforces the limit. Updated 2026-12-10 for three routes.
+This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else. Dify accepts at most 1000 characters here and silently cuts the rest (the 2026-11-30 version lost its last rule that way), so keep it short; `dsl.py check` enforces the limit. Updated 2026-12-10 for three routes, 2026-12-25 for four (Shimonoseki–Busan).
 
 ```text
 You suggest follow-up questions for a ferry chatbot. Predict the three questions the user will most likely ask next.
 
-Scope: only three international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen) and Hakata–Busan (Camellia Line). Topics: fares by cabin, cancellation, check-in, documents, luggage, schedules, route status. Shanghai passenger service is currently suspended.
+Scope: only four international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares by cabin, cancellation, check-in, documents, luggage, schedules, route status. Shanghai passenger service is currently suspended.
 
 Rules:
 - Every question must be answerable within the scope. Never suggest other routes, domestic ferries, flights, weather, sightseeing, restaurants, hotels, or booking for the user.
