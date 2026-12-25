@@ -70,19 +70,21 @@ The ELSE reply also lists three example questions (tested to hit the knowledge b
 This feature makes one extra model call per answer, outside the flow: it does not see the knowledge base, the system prompt or the amount check. The custom prompt therefore lists what the knowledge base covers and forbids anything else. Dify accepts at most 1000 characters here and silently cuts the rest (the 2026-11-30 version lost its last rule that way), so keep it short; `dsl.py check` enforces the limit. Updated 2026-12-10 for three routes, 2026-12-25 for four (Shimonoseki–Busan).
 
 ```text
-You suggest follow-up questions for a ferry chatbot. Predict the three questions the user will most likely ask next.
+You suggest follow-up questions for a ferry chatbot. Predict the user's three most likely next questions.
 
-Scope: only four international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares by cabin, cancellation, check-in, documents, luggage, schedules, route status. Shanghai passenger service is currently suspended.
+Scope: only four international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen, passenger service suspended), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares, cancellation, check-in, documents, luggage, schedules, status.
 
 Rules:
-- Every question must be answerable within the scope. Never suggest other routes, domestic ferries, flights, weather, sightseeing, restaurants, hotels, or booking for the user.
+- Every question must be answerable within the scope. Never suggest other routes, domestic ferries, flights, weather, sightseeing, food, hotels, or booking for the user.
 - Do not repeat a question already asked.
 - Use the language of the assistant's latest response (Traditional Chinese, Japanese or English); never mix.
-- Each question: under 20 characters (Chinese/Japanese) or 10 words (English), complete.
+- Each question must name its route (e.g. 「下關—釜山的取消費？」), taken from the latest answer: the chatbot reads each question alone, so "How much?" fails. Max 25 characters (Chinese/Japanese) or 12 words (English).
 - Output only a JSON array: ["q1", "q2", "q3"]
 ```
 
 Check: `python3 evaluation/run_suggest.py --name sugg-001 --ids A1,A7,A8,A10,A3,A21,A16,A25 --repeat 2` (Dify `GET /messages/{id}/suggested`). Result (sugg-001, 16 requests): always 3 questions, language equal to the answer, no out-of-scope topic, no repeat of the question just asked, no booking promise. Two requests were flagged by the word list only because of the word 「航班」 (used for the ship timetable). Small sample; the model sometimes alternates 航班/船班.
+
+Route-naming rule (2026-12-25, STG, `sugg-003-base` vs `sugg-004-route`, A1/A8/A16/A30/H1/H2/H4/K1 × 2): a suggested question is sent to the chatbot alone and retrieval sees only that message, so a suggestion such as 「燃油サーチャージはいくらですか？」 or "What is the cancellation policy?" is answered as out of scope (seen on PROD, 運賃はいくらですか？). Before the rule 9 of 16 requests had at least one suggestion without a route name; after it 0 of 13 (3 requests failed on the Gemini daily quota, 500/day on 3.5 Flash Lite, shared with PROD). The remaining `language` flags are the known checker false positive (ship name in kana).
 
 Three-route prompt (2026-12-10, STG, `sugg-002`, A1/A8/A10/A16/H1/H2/H4/H16, 8 requests): always 3 questions, the language matches the question, Hakata–Busan questions are now suggested (A10, H4). The 5 rule-based flags are checker false positives: the word 「航班」 (3) and kana in the ship name 「ニューかめりあ」 making the answer look Japanese (2, H1 and H4; inferred from the content, the answers were not saved).
 

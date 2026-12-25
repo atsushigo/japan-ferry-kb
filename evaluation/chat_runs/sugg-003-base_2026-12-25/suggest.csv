@@ -1,0 +1,18 @@
+id,repeat,query,suggestions,problems,error
+A1,1,大阪到釜山船票多少錢？,大阪到釜山的航班時刻表是什麼？ | 燃油附加費和港口稅要多少錢？ | 大阪到釜山船票怎麼取消？,out_of_scope;route_not_named,
+A1,2,大阪到釜山船票多少錢？,大阪到釜山的航班時刻表是？ | 大阪到釜山船票怎麼退票？ | 大阪到釜山行李規定是什麼？,out_of_scope,
+A8,1,What documents do I need for the Osaka–Busan ferry?,What is the schedule for the Osaka–Busan ferry? | How much are the fares by cabin for Osaka–Busan? | What is the check-in time for the Osaka–Busan ferry?,ok,
+A8,2,What documents do I need for the Osaka–Busan ferry?,What is the schedule for the Osaka-Busan ferry? | How much are the fares for the cabins? | What is the check-in time for departure?,route_not_named,
+A16,1,大阪から釜山までのフェリー運賃はいくらですか？,燃油サーチャージはいくらですか？ | 乗船手続きの時間と場所は？ | 運航スケジュールを教えてください,route_not_named,
+A16,2,大阪から釜山までのフェリー運賃はいくらですか？,燃油サーチャージはいくらですか？ | 大阪-釜山の運航スケジュールは？ | キャンセル料はかかりますか？,route_not_named,
+A30,1,從大阪搭船可以去哪些地方？,,error,"HTTP 400: {""code"":""invalid_param"",""message"":""Run failed: [gemini] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",""status"":400}
+"
+A30,2,從大阪搭船可以去哪些地方？,大阪到釜山的船票價格是多少？ | 上海航線何時恢復載客？ | 大阪到釜山需要準備哪些證件？,language,
+H1,1,博多到釜山船票多少錢？,博多到釜山的航班時間表是什麼？ | 博多到釜山的行李規定有哪些？ | 博多到釜山的乘船手續如何辦理？,language;out_of_scope,
+H1,2,博多到釜山船票多少錢？,博多至釜山的航班時間表是什麼？ | 搭乘這條航線需要準備什麼文件？ | 博多至釜山的燃油費與稅金多少？,language;out_of_scope;route_not_named,
+H2,1,How much is a ferry ticket from Hakata to Busan?,What is the cancellation policy? | What are the baggage rules? | What documents are required?,route_not_named,
+H2,2,How much is a ferry ticket from Hakata to Busan?,What are the fuel surcharge and port fees? | What is the schedule for the Hakata to Busan ferry? | What are the cancellation fees?,route_not_named,
+H4,1,博多釜山的取消費怎麼算？,博多釜山航線的時刻表是什麼？ | 博多釜山船票有哪些房型與票價？ | 博多釜山航線行李規定是什麼？,language,
+H4,2,博多釜山的取消費怎麼算？,博多到釜山的船班時間是什麼？ | 博多釜山航線有哪幾種客房等級？ | 搭博多釜山渡輪行李怎麼規定？,language,
+K1,1,下關到釜山船票多少錢？,這條航線的航班時間表是？ | 港口會收取哪些額外費用？ | 搭乘這艘船需要準備什麼證件？,language;out_of_scope;route_not_named,
+K1,2,下關到釜山船票多少錢？,請問有哪些艙等可以選擇？ | 下關到釜山的船班時間是？ | 乘船需要準備哪些文件？,language;route_not_named,

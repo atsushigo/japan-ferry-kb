@@ -101,3 +101,36 @@ Rules:
 - 省略式追問（「那博多呢？」）會被當成庫外。
 - Gemini「high demand」暫時拒絕：等一下重問。
 - v5.7.2 在 STG 只做過 targeted 測試（沒再跑第二次完整回歸，v5.7.1 的完整回歸結果見 FKB-016）。
+
+---
+
+## 追加（2026-12-25）：只換「下一步問題建議」的提示詞
+
+**已於 2026-12-25 14:46 JST 完成並發佈（版本 #30；由 Claude 依使用者要求在 Dify 介面操作，唯讀匯出 DSL 確認提示詞與 repo 逐字相同）。待做：17:00 JST 額度重置後的步驟 3 抽問。**
+
+原因：建議問題有時不寫航線名（例如「運賃はいくらですか？」），使用者點下去後，檢索只看這一句，被當成庫外題。新提示詞要求每題寫出航線名。STG 測試：沒寫航線名的情況 9/16 → 0/13（見 `chatbot/app-config.md`）。**只動這一個欄位，知識庫、主提示詞、固定文字都不動。**
+注意：Gemini 免費日額度在 12/25 約 14:30 JST 用完，日本時間 17:00 後才重置；**額度重置前不要做發佈後抽問**（PROD 也會回錯誤）。設定本身可以先貼。
+
+- [ ] 1. PROD → 編排 → 功能 → 下一步問題建議 → 設定 → 自訂提示詞：**整段刪除後貼上**下面的內容（980 字，上限 1000；貼上後在欄位下方確認字數沒有紅字）：
+
+```text
+You suggest follow-up questions for a ferry chatbot. Predict the user's three most likely next questions.
+
+Scope: only four international ferry routes from West Japan: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen, passenger service suspended), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Topics: fares, cancellation, check-in, documents, luggage, schedules, status.
+
+Rules:
+- Every question must be answerable within the scope. Never suggest other routes, domestic ferries, flights, weather, sightseeing, food, hotels, or booking for the user.
+- Do not repeat a question already asked.
+- Use the language of the assistant's latest response (Traditional Chinese, Japanese or English); never mix.
+- Each question must name its route (e.g. 「下關—釜山的取消費？」), taken from the latest answer: the chatbot reads each question alone, so "How much?" fails. Max 25 characters (Chinese/Japanese) or 12 words (English).
+- Output only a JSON array: ["q1", "q2", "q3"]
+```
+
+- [ ] 2. 儲存 → 右上角「發佈」→ 發佈更新。
+- [ ] 3. 額度重置後（17:00 JST 之後），用 PROD 公開網址開新對話，各問 1 次，看回答下方「試著問問」的 3 個建議問題**是否每題都有航線名**：
+  - 大阪到釜山船票多少錢？（應為「大阪到釜山…」之類）
+  - 博多到釜山船票多少錢？
+  - How much is the Shimonoseki–Busan ferry?
+  - 再點其中一個建議問題，確認能得到正常回答（不是「知識庫沒有這項資料」）。
+- [ ] 4. 回滾：把舊提示詞貼回去。舊文字：`git show 8642525:chatbot/kansai-ferry-guide.app.yaml`（`suggested_questions_after_answer` → `prompt`）。
+- [ ] 5. 完成後告訴我；我會用唯讀匯出 PROD DSL 確認一致，再開 PR `stg` → `main`（你同意後）。

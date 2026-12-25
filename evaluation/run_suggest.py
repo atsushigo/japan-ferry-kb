@@ -3,7 +3,7 @@
 
 For each question: ask it, then fetch the suggested follow-up questions for that answer, and check
 (rule-based): exactly 3, language equals the answer's language, no out-of-scope topics, no
-duplicate of the question just asked, no booking promise. Output: evaluation/chat_runs/<name>/suggest.csv
+duplicate of the question just asked, no booking promise, every question names its route. Output: evaluation/chat_runs/<name>/suggest.csv
 Usage: python3 evaluation/run_suggest.py --name sugg-001 [--ids A1,A7] [--repeat 2]
 """
 import argparse, csv, json, os, re, sys, time, urllib.request, urllib.error
@@ -12,6 +12,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from run_chat import ask, load_dotenv, app_key, ROOT  # noqa
 
 OUT_OF_SCOPE = re.compile(r"天氣|天气|景點|景点|餐廳|レストラン|観光|観光地|ホテル|hotel|restaurant|weather|sightseeing|flight|航班|飛行機|東京|Tokyo|沖縄|北海道")
+# A suggested question is sent to the chatbot alone (retrieval sees only the latest message), so it must name its route.
+ROUTE_NAMED = re.compile(r"大阪|大坂|神戶|神戸|上海|博多|下關|下関|釜山|Osaka|Kobe|Shanghai|Hakata|Shimonoseki|Busan|Pan ?Star|Camellia|Kampu|Jianzhen|鑑真|鑑真号|關釜|関釜|カメリア|パンスター")
 BOOKING = re.compile(r"幫我訂|代訂|予約して|book (it|a ticket) for me|可以訂票")
 
 def lang_of(s):
@@ -58,6 +60,7 @@ def main():
                 if any(OUT_OF_SCOPE.search(s) for s in sug): probs.append("out_of_scope")
                 if any(BOOKING.search(s) for s in sug): probs.append("booking")
                 if any(s.strip() == q["query"].strip() for s in sug): probs.append("repeat")
+                if any(not ROUTE_NAMED.search(s) for s in sug): probs.append("route_not_named")
             rows.append({"id": q["id"], "repeat": rep, "query": q["query"], "suggestions": " | ".join(sug), "problems": ";".join(probs) or "ok", "error": err2})
             print(q["id"], rep, rows[-1]["problems"], sug, flush=True)
     with open(out / "suggest.csv", "w", newline="", encoding="utf-8") as f:
