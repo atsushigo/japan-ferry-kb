@@ -4,14 +4,12 @@
 # The system prompt inside this file is generated from chatbot/prompt/system.txt by tools/dsl.py (check: `python3 tools/dsl.py check`).
 # To rebuild the app, import this file and re-select the knowledge base in the knowledge-retrieval node. See chatbot/app-config.md.
 app:
-  description: '[EN] Unofficial Q&A for international ferries from West Japan: Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan,
-    Shimonoseki–Busan. Answers only from official-source knowledge base, with source and date. No booking or live info.
+  description: |-
+    [EN] Unofficial Q&A on international ferries from West Japan (Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan, Shimonoseki–Busan). Answers only from official sources, with source and date. No booking or live info.
 
+    [JA] 西日本発国際フェリー（大阪—釜山、大阪／神戸—上海、博多—釜山、下関—釜山）の非公式Q&A。公式情報のみで回答し、出典と確認日を併記。予約・リアルタイム情報は不可。
 
-    [JA] 西日本発国際フェリー（大阪—釜山、大阪／神戸—上海、博多—釜山、下関—釜山）の非公式Q&A。公式情報のナレッジベースのみで回答し、出典と確認日を併記。予約・運航のリアルタイム確認は不可。
-
-
-    [中文] 西日本出發國際渡輪（大阪—釜山、大阪／神戶—上海、博多—釜山、下關—釜山）非官方問答。僅依官方資料知識庫回答，附來源與日期。不能訂票、不查即時資訊。'
+    [中文] 西日本出發國際渡輪（大阪—釜山、大阪／神戶—上海、博多—釜山、下關—釜山）非官方問答。僅依官方資料回答，附來源與日期。不能訂票、不查即時資訊。
   icon: i_000001
   icon_background: null
   icon_type: image

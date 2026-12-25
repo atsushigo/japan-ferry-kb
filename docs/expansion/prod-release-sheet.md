@@ -48,14 +48,14 @@ You can try asking: "What ferry routes are available from Osaka?" "How much is a
 例えば「関西発の国際フェリーはどこへ行きますか」「大阪から釜山までのフェリー運賃はいくらですか？」のように聞いてみてください。
 ```
 
-- [ ] C4. App 說明（描述）：
+- [ ] C4. App 說明（描述）：（上限 400 字，以下為 379 字）
 
 ```text
-[EN] Unofficial Q&A for international ferries from West Japan: Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan, Shimonoseki–Busan. Answers only from official-source knowledge base, with source and date. No booking or live info.
+[EN] Unofficial Q&A on international ferries from West Japan (Osaka–Busan, Osaka/Kobe–Shanghai, Hakata–Busan, Shimonoseki–Busan). Answers only from official sources, with source and date. No booking or live info.
 
-[JA] 西日本発国際フェリー（大阪—釜山、大阪／神戸—上海、博多—釜山、下関—釜山）の非公式Q&A。公式情報のナレッジベースのみで回答し、出典と確認日を併記。予約・運航のリアルタイム確認は不可。
+[JA] 西日本発国際フェリー（大阪—釜山、大阪／神戸—上海、博多—釜山、下関—釜山）の非公式Q&A。公式情報のみで回答し、出典と確認日を併記。予約・リアルタイム情報は不可。
 
-[中文] 西日本出發國際渡輪（大阪—釜山、大阪／神戶—上海、博多—釜山、下關—釜山）非官方問答。僅依官方資料知識庫回答，附來源與日期。不能訂票、不查即時資訊。
+[中文] 西日本出發國際渡輪（大阪—釜山、大阪／神戶—上海、博多—釜山、下關—釜山）非官方問答。僅依官方資料回答，附來源與日期。不能訂票、不查即時資訊。
 ```
 
 - [ ] C5. 功能 → 下一步問題建議 → 自訂提示詞（上限 1000 字，Dify 會悄悄截掉超過的部分；以下為 916 字）：
