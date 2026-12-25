@@ -6,11 +6,11 @@
 ## 開場白（貼進「對話開場白」欄；三語並列）
 
 ```text
-你好！我是「西日本出發國際渡輪」資訊助理，可以回答大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）與博多—釜山（Camellia Line）的票價、取消、行李、證件等問題。資料整理自官方網站，可能已過期，請以官方最新公告為準。
+你好！我是「西日本出發國際渡輪」資訊助理，可以回答大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）、博多—釜山（Camellia Line）與下關—釜山（關釜渡輪）的票價、取消、行李、證件等問題。資料整理自官方網站，可能已過期，請以官方最新公告為準。
 
-Hi! I answer questions about the Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen) and Hakata–Busan (Camellia Line) ferries: fares, cancellation, luggage and documents. The information comes from the official websites and may be out of date; please check the latest official notices.
+Hi! I answer questions about the Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry) ferries: fares, cancellation, luggage and documents. The information comes from the official websites and may be out of date; please check the latest official notices.
 
-こんにちは！大阪―釜山（パンスター）、大阪／神戸―上海（鑑真号）、博多―釜山（カメリアライン）の運賃、取消、手荷物、必要書類などにお答えします。情報は公式サイトをもとにしており、最新でない場合があります。公式の最新情報をご確認ください。
+こんにちは！大阪―釜山（パンスター）、大阪／神戸―上海（鑑真号）、博多―釜山（カメリアライン）、下関―釜山（関釜フェリー）の運賃、取消、手荷物、必要書類などにお答えします。情報は公式サイトをもとにしており、最新でない場合があります。公式の最新情報をご確認ください。
 ```
 
 ## 開場問題（每行一個按鈕，逐字貼上）

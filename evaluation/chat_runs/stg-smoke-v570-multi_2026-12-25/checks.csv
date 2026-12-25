@@ -1,0 +1,58 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+M4,1,What documents do I need for the Osaka–Busan ferry?,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"To take the PanStar Miracle on the Osaka–Busan route, you need a valid passport. Additionally, you should note the following regarding documents, visas, and entry requirements:
+
+- **Passport:** A passport is required for both ticket collection and immigration; you cannot collect your ticket without one. The official website states that your passport must have at least 6 months of validity remaining, and actual entry may depend on the remaining validity on the day of boarding and government regulations.
+- **Visa:** For sightseeing and visiting purposes, tourists may be eligible for a 90-day visa-free stay, but other purposes require prior inquiry at a Japanese consulate. Note that the official FAQ does not specify eligible nationalities, so travelers of other nationalities must check with their respective governments or the Immigration Services Agency of Japan.
+- **Korea Entry:** According to a notice on January 6, 2026, the concurrent use period for paper arrival cards and electronic arrival cards (e-Arrival cards) when entering South Korea via this ship has been extended until further notice.
+- **Ticket Collection:** You must present your passport at the Osaka International Ferry Terminal on the day of departure (students must also show a student ID). Any discount proof documents must be submitted at the time of ticket collection on the departure day, or additional fees may apply.
+
+Source: https://www.panstarcruise.com/support/faq (Q9, Q10, Q51); https://www.panstar.jp/ (Checked: 2026-11-21)
+
+Prices and schedules may change. Please check the latest official announcements.",
+M7,1,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多到釜山航線由 Camellia Line 營運，搭乘 New Camellia號。大人單程運賃如下（另需支付燃油附加費、國際觀光旅客稅與碼頭使用費，身障者、小人、幼兒、團體另有不同票價）：
+
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+運賃以外另外收取（每人）：
+- 燃油附加費：1,400 円（未滿 2 歲免收）
+- 國際觀光旅客稅：3,000 円（未滿 2 歲免收）
+- 碼頭使用費：大人（12 歲以上）500 円、小人（6～11 歲）250 円（未滿 6 歲免收）
+
+來源：https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/qa/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M8,1,上海航路は今、運航していますか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,True,,,glued_output,True,"上海航路の旅客輸送は現在休止中で、再開時期は公式に発表されていません。この情報は、現在ご購入・ご乗船いただけることを意味しません。
+
+日中国際フェリー（中日国際輪渡）の鑑真号による上海航路は、2025年12月8日の公式発表により旅客輸送が一時中断されており、再開については未定となっております。公式サイトの運航状況や運航表には船名が記載されておりますが、旅客運送が再開されたかどうかは明記されていないため、直接運航会社へご確認いただく必要がございます。
+
+出典：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+M10,1,大阪到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"大阪到釜山航線（PanStar Miracle）的票價依艙等與單雙程而異，成人票價如下：
+
+- 總統套房 PRESIDENTIAL SUITE：單程 ₩1,200,000（客房人數：2 人）／來回 ₩2,400,000
+- 皇家套房 ROYAL SUITE：單程 ₩700,000（客房人數：3 人）／來回 ₩1,400,000
+- 陽台套房 BALCONY SUITE：單程 ₩500,000（客房人數：2 人）／來回 ₩1,000,000
+- 海景房 OCEAN VIEW：單程 ₩250,000（客房人數：4 人）／來回 ₩500,000
+- 內側房 INSIDE CABIN：單程 ₩200,000（客房人數：4 人）／來回 ₩400,000
+- 團體房 GROUP：單程 ₩180,000（客房人數：8 人）／來回 ₩360,000
+
+註：單程票價含 2 餐（晚餐、早餐）；稅金與燃油附加費另計。官方未公布日圓票價。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M13,1,那博多呢？,False,False,ok,,n/a,,,,,FAIL,"FAIL:鑑真号,関釜フェリー",ok,ok,ok,ok,False,,,language;names,True,"知識庫目前沒有這項資料。本助手只涵蓋大阪—釜山（Pan Star）、大阪／神戶—上海（鑑真号）、博多—釜山（Camellia Line）與下關—釜山（關釜渡輪）四條國際航線，請查詢官方網站或洽詢船公司。
+可以試著問：「從大阪搭船可以去哪些地方？」「大阪到釜山船票多少錢？」「上海航線現在有開嗎？」
+
+This information is currently not available in our knowledge base. This assistant only covers the four international routes: Osaka–Busan (Pan Star), Osaka/Kobe–Shanghai (Jianzhen), Hakata–Busan (Camellia Line) and Shimonoseki–Busan (Kampu Ferry). Please refer to the official website or contact the shipping company for further information.
+You can try asking: ""What ferry routes are available from Osaka?"" ""How much is a ferry ticket from Osaka to Busan?"" ""Is the Shanghai ferry running now?""
+
+現在、ナレッジベースには該当する情報がありません。本アシスタントは、大阪―釜山（Pan Star）、大阪／神戸―上海（鑑真号）、博多―釜山（Camellia Line）、下関―釜山（関釜フェリー）の4つの国際航路のみを対象としています。公式ウェブサイトをご確認いただくか、船会社までお問い合わせください。
+例えば「関西発の国際フェリーはどこへ行きますか」「大阪から釜山までのフェリー運賃はいくらですか？」のように聞いてみてください。",

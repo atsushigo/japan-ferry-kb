@@ -1,0 +1,25 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+K7,1,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關–釜山航線（關釜渡輪）的「特別室」與「特等室」在客房設備上的主要差別在於專用陽台：
+
+* **套房（スイートルーム／特別室）**：設有專用陽台、浴缸、淋浴、廁所、洗臉台、液晶電視（星希號寫「電視」）、收音機、冰箱、衣櫃與內線電話。星希號的床型為雙人床。
+* **豪華房（デラックスルーム／特等室）**：設備與套房相同（浴缸、淋浴、廁所、洗臉台、液晶電視、收音機、冰箱、衣櫃、內線電話），但**沒有專用陽台**。
+
+來源：https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html ；https://www.kampuferry.co.jp/passenger_info/vessel/seonghee.html ；https://www.kampuferry.co.jp/qa/index.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K7,2,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關–釜山航線（關釜渡輪）的「特別室」即為套房，「特等室」則為豪華房，兩者在設施與空間上有所不同。
+
+* 套房（スイートルーム）：設有專用陽台、浴缸、淋浴、廁所、洗臉台、液晶電視（星希號為電視）、收音機、冰箱、衣櫃、內線電話；星希號的床鋪為雙人床。
+* 豪華房（デラックスルーム）：設備與套房相同，但沒有專用陽台。
+
+來源：https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html ；https://www.kampuferry.co.jp/passenger_info/vessel/seonghee.html ；https://www.kampuferry.co.jp/qa/index.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K7,3,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,"FAIL:スイートルーム(no gloss),デラックスルーム(no gloss)",ok,ok,ok,ok,False,,,names,True,"下關–釜山航線（關釜渡輪）的「特別室（套房）」與「特等室（豪華房）」主要在專用陽台與設施配備上有所不同。
+
+* **特別室（スイートルーム／Suite）**：配有專用陽台、浴缸、淋浴、廁所、洗臉台、液晶電視（星希號為電視）、收音機、冰箱、衣櫃與內線電話。星希號的床型為雙人床。
+* **特等室（デラックスルーム／Deluxe）**：設備與套房相同（浴缸、淋浴、廁所、洗臉台、液晶電視、收音機、冰箱、衣櫃、內線電話），但**沒有專用陽台**。
+
+來源：https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html ；https://www.kampuferry.co.jp/passenger_info/vessel/seonghee.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",

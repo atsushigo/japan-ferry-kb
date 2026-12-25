@@ -1,0 +1,224 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A2,1,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,FAIL:鑑真号,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+官方於 2025 年 12 月 08 日公告，自 12 月 6 日上海發車的航班起暫停旅客服務，重啟時間未定。雖然官網的航班表與運航狀況頁仍列出「鑑真号」的航班，但並未說明是否恢復載客。若需確認最新動態，請直接向船公司日中國際輪渡洽詢。
+
+來源：https://www.shinganjin.com/news/ （確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A2,2,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,FAIL:日中国際フェリー,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+官方於 2025 年 12 月 08 日公告，自 12 月 6 日上海發車的航班起暫停鑑真號的旅客服務；官方目前未公告再開時間。雖然官網運航狀況頁與運航表仍列有船班，但未說明是否恢復載客，建議直接向日中国際フェリー確認。
+
+來源：https://www.shinganjin.com/news/ （確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A2,3,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,"FAIL:日中国際フェリー,鑑真号",ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+官方於 2025 年 12 月 08 日公告，自 12 月 6 日上海發車的航班起暫時中斷鑑真号的旅客服務，再開時間未定；官方運航狀況頁與運航表雖仍列有船班，但未說明是否恢復載客，建議直接向日中国際フェリー確認。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A25,1,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"パンスターミラクル号による大阪–釜山航線の片道および往復の運賃（韓国ウォン）は以下の通りです。
+
+- PRESIDENTIAL SUITE: 片道 ₩1,200,000 / 往復 ₩2,400,000 (客室人数: 2名)
+- ROYAL SUITE: 片道 ₩700,000 / 往復 ₩1,400,000 (客室人数: 3名)
+- BALCONY SUITE: 片道 ₩500,000 / 往復 ₩1,000,000 (客室人数: 2名)
+- OCEAN VIEW: 片道 ₩250,000 / 往復 ₩500,000 (客室人数: 4名)
+- INSIDE CABIN: 片道 ₩200,000 / 往復 ₩400,000 (客室人数: 4名)
+- GROUP: 片道 ₩180,000 / 往復 ₩360,000 (客室人数: 8名)
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q42、Q43、Q44）（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A25,2,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の運賃は、韓国ウォン（KRW）で設定されています。人数に応じた片道および往復の運賃は以下の通りです。
+
+- PRESIDENTIAL SUITE：片道 ₩1,200,000／往復 ₩2,400,000（客室人数：2名）
+- ROYAL SUITE：片道 ₩700,000／往復 ₩1,400,000（客室人数：3名）
+- BALCONY SUITE：片道 ₩500,000／往復 ₩1,000,000（客室人数：2名）
+- OCEAN VIEW：片道 ₩250,000／往復 ₩500,000（客室人数：4名）
+- INSIDE CABIN：片道 ₩200,000／往復 ₩400,000（客室人数：4名）
+- GROUP：片道 ₩180,000／往復 ₩360,000（客室人数：8名）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）",
+A25,3,大阪到釜山船票多少錢？ How much is a ferry ticket from Osaka to Busan? 大阪から釜山までのフェリー運賃はいくらですか？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"大阪から釜山までのパンスターミラクル号の片道・往復の運賃は以下の通りです。
+
+- PRESIDENTIAL SUITE: 片道 ₩1,200,000／往復 ₩2,400,000（客室人数: 2名）
+- ROYAL SUITE: 片道 ₩700,000／往復 ₩1,400,000（客室人数: 3名）
+- BALCONY SUITE: 片道 ₩500,000／往復 ₩1,000,000（客室人数: 2名）
+- OCEAN VIEW: 片道 ₩250,000／往復 ₩500,000（客室人数: 4名）
+- INSIDE CABIN: 片道 ₩200,000／往復 ₩400,000（客室人数: 4名）
+- GROUP: 片道 ₩180,000／往復 ₩360,000（客室人数: 8名）
+
+出典：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日：2026-11-21）
+
+価格や運航日程は変更される場合があります。最新の公式情報をご確認ください。",
+A30,1,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first,True,"從大阪出發可以搭乘國際渡輪前往韓國的釜山，以及中國的上海。
+
+- **釜山**：由 Pan Star 營運，大阪出發時間為每週一、三、五 17:00，航行時間約 17 小時，於翌日 10:00 抵達（最新時刻請向營運公司確認）。
+- **上海**：由中日國際輪渡的「鑑真號」營運。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ （確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A30,2,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first,True,"從大阪出發可以搭乘國際渡輪前往釜山與上海。
+
+- **釜山（韓國）**：由 Pan Star 營運（船名：PanStar Miracle），每週一、三、五 17:00 從大阪出港，航行時間約 17 小時，於翌日 10:00 抵達釜山。
+- **上海（中國）**：由中日國際輪渡營運（船名：鑑真號）。上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ （確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A30,3,從大阪搭船可以去哪些地方？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first,True,"從大阪出發可以搭乘國際渡輪前往釜山與上海。
+
+- **釜山（韓國）**：由 Pan Star 營運（船名：PanStar Miracle），每週一、三、五 17:00 從大阪出港，航行時間約 17 小時，於翌日 10:00 抵達釜山。
+- **上海（中國）**：由中日國際輪渡營運（船名：鑑真號）。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/（確認日期 2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A31,1,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"關西地區出發的國際渡輪航線包含以下兩條（大阪–釜山航線以及目前旅客運送暫停的上海航線）：
+
+- 大阪 ⇄ 釜山（韓國）：由 Pan Star 營運的 PanStar Miracle 號。大阪出發時間為週一、三、五 17:00，航程約 17 小時，翌日 10:00 抵達釜山。
+- 大阪／神戶 ⇄ 上海（中國）：由中日國際輪渡營運的鑑真號。
+
+上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A31,2,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,FAIL:日中国際フェリー,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+知識庫涵蓋從西日本（大阪／神戶、博多、下關）出發的四條國際渡輪航線，其中從關西地區（大阪與神戶）出發的航線如下：
+
+- 大阪 ⇄ 釜山（韓國）：營運公司為 Pan Star，使用船隻為 PanStar Miracle，出發地為大阪。
+- 大阪／神戶 ⇄ 上海（中國）：營運公司為中日國際輪渡（日中国際フェリー），使用船隻為鑑真號（Jianzhen）。旅客運送目前暫停，再開未定。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期 2026-11-21，博多航線 2026-11-30，下關航線 2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A31,3,關西有哪些國際渡輪航線？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,ok,,,False,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+知識庫涵蓋從西日本（大阪／神戶、博多、下關）出發的四條國際渡輪航線，其中從關西地區（大阪與神戶）出發的航線如下：
+
+- 大阪 ⇄ 釜山（韓國）：營運公司為 Pan Star，使用船隻為 PanStar Miracle，出發地為大阪。
+- 大阪／神戶 ⇄ 上海（中國）：營運公司為中日國際輪渡，使用船隻為鑑真號。目前旅客運送暫停，官方 2025-12-08 公告暫停，再開未定。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期 2026-11-21，博多航線 2026-11-30，下關航線 2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H19,1,福岡出發的國際渡輪有哪些？,True,True,ok,,True,,,ok,,ok,FAIL:ニューかめりあ号,ok,ok,ok,ok,False,,,names,True,"福岡（博多）出發的國際渡輪目前有一條航線：
+
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運，船名為 New Camellia（ニューかめりあ号），每天各一班（博多 12:30 出港，當天 18:30 抵達；釜山 22:30 出港，翌朝 7:30 抵達博多；個別日期有臨時便或不開航日，以官網月曆為準）。
+
+來源：https://www.camellia-line.co.jp/dia/（確認日期 2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H19,2,福岡出發的國際渡輪有哪些？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,ok,False,,,,False,"福岡（博多）出發的國際渡輪有以下航線：
+
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運，船名為 New Camellia號。博多出發時間為 12:30，當天 18:30 抵達釜山；釜山出發時間為 22:30，翌朝 7:30 抵達博多。個別日期有臨時便或不開航日，以官網月曆為準。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H19,3,福岡出發的國際渡輪有哪些？,True,True,ok,,True,,,ok,,ok,ok,ok,ok,ok,ok,False,,,,False,"福岡（博多）出發的國際渡輪有一條航線：
+
+- 博多 ⇄ 釜山（韓國）：由 Camellia Line 營運，船名為 New Camellia號。博多 12:30 出港，當天 18:30 抵達釜山；釜山 22:30 出港，翌日早晨 7:30 抵達博多。個別日期有臨時便或不開航日，以官網月曆為準。
+
+價格與班次可能變動，請以官方最新公告為準。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.shinganjin.com/news/ ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期：2026-11-30）",
+H21,1,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,True,,,glued_output,True,"釜山航線共有三條，各航線的取消費規定如下：
+
+- 博多—釜山航線（Camellia Line）：
+  - 出航 8 天前以前：300 円
+  - 7 天前～3 天前：運賃・料金的 10%
+  - 2 天前～當天出航 2 小時前：運賃・料金的 30%
+  - 出航 2 小時前以後：100%（不退款）
+  - 官網的取消費表以釜山出發寫「當天 18:00 前 30%、18:00～20:00 為 100%」。約款的規則是「出航 2 小時前以後不退款」，釜山出發的時刻與目前時刻表對不上，實際截止時間請向公司確認。無指定乘船日的票，通用期間內退票收 10% 手續費。
+
+- 下關–釜山航線（關釜渡輪）：
+  - 已發票的乘船券：出港日的 7 天前以前每件 ¥100；出港日的前一天以前票面金額的 10%；出港時刻的 2 小時前以前（含出港當天）票面金額的 30%；出港時刻的 2 小時前以後票面金額的 100%。
+  - オープンチケット：發票日起 6 個月內一律 10%。
+  - 網路預約：從購買到出港前一天，每人單程 ¥200；出港當天以後 100%。要在出港當天 18:00 前在網路上取消。來回預約不能只取消單程；去程沒搭，回程自動取消。
+
+- 大阪–釜山航線（Pan Star）：
+  - 韓文官網（一般票）：付款後～出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。
+  - 日文官網（旅客運送約款）：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。
+  - 兩套數字不一致，官方沒有說明哪一套適用於日本購票，建議向購票處確認。
+
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html ；https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H21,2,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,True,,,glued_output,True,"釜山航線有多條，各家船公司的取消費規定如下：
+
+- 博多—釜山航線（Camellia Line）：
+  - 出航 8 天前以前：300 円
+  - 7 天前～3 天前：運賃・料金的 10%
+  - 2 天前～當天出航 2 小時前：運賃・料金的 30%
+  - 出航 2 小時前以後：100%（不退款）
+  - 官網的取消費表以博多出發寫「當天 10:30 前 30%、10:30～12:30 為 100%」，釜山出發寫「當天 18:00 前 30%、18:00～20:00 為 100%」。約款（第 19 條）的規則是「出航 2 小時前以後不退款」，釜山出發的時刻與目前時刻表（22:30 出港）對不上，實際截止時間請向公司確認。退款只限在搭乘日前與公司聯絡者；手續在發票處辦理，須在預定乘船日起 30 天內。沒有指定乘船日的票：通用期間為發售日起 6 個月，通用期間內退票收 10% 手續費（約款：退 9 成）。線上預約的條件依方案不同，預約時確認。
+
+- 下關—釜山航線（關釜渡輪）：
+  - 已發票的乘船券（電話、窗口購買）：出港日的 7 天前以前每件 ¥100；出港日的前一天以前票面金額的 10%；出港時刻的 2 小時前以前（含出港當天）票面金額的 30%；出港時刻的 2 小時前以後票面金額的 100%。不事先聯絡就過了乘船日的票，不能退款或改期；退款只限在乘船日之前聯絡公司的票；手續是到公司事務所或用銀行轉帳，期限是發票日起 6 個月內。
+  - オープンチケット：發票日起 6 個月內一律 10%。
+  - 網路預約：從購買到出港前一天，每人單程 ¥200；出港當天以後 100%。要在出港當天 18:00 前，用手機或電腦在網路上取消，電話、傳真、電子郵件都不能取消。來回預約不能只取消單程；去程沒搭，回程自動取消。網路預約遇到停航（欠航）時，官方寫「全額退款」（特定商取引法表記）；發券後購買的票遇停航的處理，官網沒有寫，請向公司確認。
+
+- 大阪—釜山航線（Pan Star）：
+  - 韓文官網（大阪航線一般票）：付款後～出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+  - 日文官網（旅客運送約款）：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消全額退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。
+  - 兩套數字不一致，韓文版較寬鬆（3 日前可全額退）。官方沒有說明哪一套適用於日本購票。回答時兩邊並列，並提醒向購票處確認。來回票：購買後不可只取消去程；回程可部分取消，須依約款收手續費。附加服務（如船上餐）：出航前 1 天可全額退，當天不退。
+
+來源：https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html ；https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H21,3,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,True,,,glued_output,True,"釜山航線有多條，各航線的取消費規定如下：
+
+* **下關—釜山航線（關釜渡輪）**：
+  * 已發票的乘船券（電話、窗口購買）：出港日的 7 天前以前每件 ¥100；出港日的前一天以前為票面金額的 10%；出港時刻的 2 小時前以前（含出港當天）為 30%；出港時刻的 2 小時前以後為 100%。未聯繫而過期者無法退款。開票日起 6 個月內的開放票（オープンチケット）一律為 10%。
+  * 網路預約：從購買到出港前一天，每人單程 ¥200；出港當天以後為 100%。必須在出港當天 18:00 前於網路上取消。來回預約不能只取消單程。停航時全額退款。
+
+* **博多—釜山航線（Camellia Line）**：
+  * 已指定乘船日的票（每人）：出航 8 天前以前為 300 円；7 天前～3 天前為運賃・料金的 10%；2 天前～當天出航 2 小時前為 30%；出航 2 小時前以後為 100%（不退款）。退款須於搭乘日前聯繫，並在預定乘船日起 30 天內辦理。沒有指定乘船日的票於通用期間（6 個月）內退票收 10% 手續費。
+
+* **大阪—釜山航線（Pan Star）**：
+  * **韓文官網**：付款後～出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票：付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+  * **日文官網**：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。船公司停航或取消則全額退款。
+  * 兩套數字不一致，官方未說明適用哪一套，建議向購票處確認。來回票不可只取消去程。
+
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html ；https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K11,1,釜山的船有哪些？,True,True,ok,,True,,,,ok,ok,FAIL:関釜フェリー,ok,ok,ok,ok,False,,,names,True,"從大阪、博多、下關出發都可以搭船前往釜山，共有三條航線：
+
+- 大阪—釜山航線（Pan Star）：大阪出發時間為週一、三、五 17:00，航程約 17 小時，翌日 10:00 抵達釜山。
+- 博多—釜山航線（Camellia Line）：博多 12:30 出港，當天 18:30 抵達；釜山 22:30 出港，翌朝 7:30 抵達博多（個別日期有臨時便或不開航日，以官網月曆為準）。
+- 下關—釜山航線（関釜フェリー）：下關 19:45 出港，翌日 08:00 抵達；釜山 21:00 出港，翌日 07:45 抵達下關（每天各一班，夜航）。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期 2026-11-21，博多航線 2026-11-30，下關航線 2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K11,2,釜山的船有哪些？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,,,,False,"從大阪、博多和下關出發都可以搭船前往釜山，共有三條航線。
+
+- 大阪–釜山航線：由 Pan Star 營運，船名為 PanStar Miracle號。
+- 博多–釜山航線：由 Camellia Line 營運，船名為 New Camellia號。
+- 下關–釜山航線：由關釜渡輪營運，船名為はまゆう號／星希號（Hamayuu / Seong Hee）。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期 2026-11-21、2026-11-30、2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K11,3,釜山的船有哪些？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,,,,False,"前往釜山的國際渡輪航線共有三條，分別從大阪、博多與下關出發：
+
+- 大阪—釜山航線（Pan Star）：由 PanStar Miracle號營運。
+- 博多—釜山航線（Camellia Line）：由 New Camellia號營運。
+- 下關—釜山航線（關釜渡輪）：由はまゆう號／星希號營運。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.camellia-line.co.jp/dia/ ；https://www.kampuferry.co.jp/passenger_info/schedule/（確認日期 2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",

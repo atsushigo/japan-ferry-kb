@@ -1,0 +1,88 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+M13,1,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多至釜山航線的成人單程票價如下（已包含 2026 年 10 月 1 日起生效的新票價）：
+
+* 特別室：單程 ¥33,000
+* 特等單人房（特等シングル）：單程 ¥30,000
+* 特等雙人房（特等ツイン）：單程 ¥28,000
+* 一等和室（1等和室）：單程 ¥21,000
+* 一等洋室（1等洋室）：單程 ¥21,000
+* 二等臥鋪（2等寝台）：單程 ¥17,000
+* 二等艙（2等）：單程 ¥15,000
+
+此票價為成人單程價格，另有提供身障者、小人（6～11 歲）、幼兒（2～5 歲）及團體票價（未滿 2 歲嬰兒免費）。票價僅為運賃，搭乘時須另外支付燃油附加費、國際觀光旅客稅與碼頭使用費等其他費用。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M13,2,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多至釜山航線的成人單程票價如下（不含稅金與附加費）：
+
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室：單程 ¥21,000
+- 一等洋室：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+以上為大人單程票價，另有身障者、小人（6～11 歲）、幼兒（2～5 歲）及團體票價可供選擇。搭乘時須另外支付燃油附加費、國際觀光旅客稅與碼頭使用費等費用。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M13,3,博多到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"博多到釜山航線的成人單程票價如下（不含燃油附加費、國際觀光旅客稅與碼頭使用費等其他費用）：
+
+- 特別室：單程 ¥33,000
+- 特等單人房（特等シングル）：單程 ¥30,000
+- 特等雙人房（特等ツイン）：單程 ¥28,000
+- 一等和室（1等和室）：單程 ¥21,000
+- 一等洋室（1等洋室）：單程 ¥21,000
+- 二等臥鋪（2等寝台）：單程 ¥17,000
+- 二等艙（2等）：單程 ¥15,000
+
+此票價表為大人單程費用，另有身障者、小人、幼兒及團體等其他票種與優惠，且未包含燃油附加費、國際觀光旅客稅與碼頭使用費。
+
+來源：https://www.camellia-line.co.jp/fare/（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M15,1,下關到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關至釜山航線的關釜渡輪（Kampu Ferry）通常票價如下（大人單程）：
+
+- 套房（Suite）：單程 ¥34,000
+- 豪華房（Deluxe）：單程 ¥23,000
+- 一等室（First class）：單程 ¥16,000
+- 二等室（Second class）：單程 ¥12,000
+
+注意事項：
+- 網路預約票價會依出發日（特別價、A～E 等級）而異，請提供預定出發的日期以查詢對應價格。
+- 另有小人票價與身障者折扣（20% 折扣），詳細條件請向船公司確認。
+- 旅客票價以外，在下關港與釜山港報到時需另外支付碼頭設施使用費、燃油附加費及國際觀光旅客稅。
+
+價格與班次可能變動，請以官方最新公告為準。
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/fare/special/index.html（確認日期：2026-12-17）",
+M15,2,下關到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關到釜山航線（關釜渡輪）的通常旅客票價如下。網路預約價格會依出發日不同而有所差異（分為特別價及 A～E 等級），請提供具體出發日期以查詢對應的價格。
+
+- 套房（Suite）：單程 ¥34,000
+- 豪華房（Deluxe）：單程 ¥23,000
+- 一等室（First class）：單程 ¥16,000
+- 二等室（Second class）：單程 ¥12,000
+
+注意事項：
+- 以上為成人單程通常票價。小人（1～11歲）票價為成人半價；未滿 1 歲嬰兒免費。身障者票價享有 20% 折扣（Suite ₩27,200／Deluxe ₩18,400／First class ₩12,800／Second class ₩9,600，限本人與同行 1 名）。
+- 來回折扣與學生折扣已於 2025 年 10 月 1 日廢止。
+- 乘船時需另外在港口支付碼頭設施使用費、燃油附加費及國際觀光旅客稅（下關港限付現金）。
+
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/fare/special/index.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+M15,3,下關到釜山船票多少錢？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關至釜山航線（關釜渡輪）的通常成人單程票價依艙等而異，網路預約票價則依出發日期的等級而有所不同。
+
+- 二等室（Second class）：單程 ¥12,000
+- 一等室（First class）：單程 ¥16,000
+- 豪華房（Deluxe）：單程 ¥23,000
+- 套房（Suite）：單程 ¥34,000
+
+備註：
+- 網路預約票價依出發日期分為特別價及 A～E 等級（小人票價固定），請提供具體日期以查詢該日的適用價格。
+- 旅客票價以外，乘船當天在各港口另需現場付現支付碼頭設施使用費、燃油附加費及國際觀光旅客稅。
+
+價格與班次可能變動，請以官方最新公告為準。
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/fare/special/index.html（確認日期：2026-12-17）",

@@ -1,0 +1,48 @@
+{
+  "run": "stg-smoke-v570",
+  "date": "2026-12-25",
+  "note": "v5.7.0 STG after Kampu upload",
+  "model_label": "unspecified",
+  "prompt_version": "unspecified",
+  "git": {
+    "commit": "bc27fa8",
+    "dirty": false
+  },
+  "target": "stg",
+  "repeat": 1,
+  "delay_s": 5.0,
+  "questions_file": "chatbot/test-conversations.csv",
+  "questions_sha256": "587887707f29de88",
+  "questions_run": [
+    "A1",
+    "A2",
+    "A3",
+    "A11",
+    "A15",
+    "A16",
+    "A19",
+    "A30",
+    "H1",
+    "H3",
+    "H4",
+    "H13",
+    "H16",
+    "H21",
+    "A38",
+    "K1",
+    "K2",
+    "K4",
+    "K7",
+    "K11"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "32ec9c3fa8d2d247",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "35992cedd9d871ae",
+    "shimonoseki-busan-kampu.md": "c71e5cd21aa540e1"
+  },
+  "completed_requests": 20,
+  "planned_requests": 20,
+  "stopped_early": null
+}

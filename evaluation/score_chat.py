@@ -64,8 +64,9 @@ NOT_BUYABLE_MARKS = ("不代表現在可以購買", "不代表現在可以搭乘
 
 # Proper nouns must be written in the answer language (FKB-014). Names without an attested equivalent
 # are glossed as 譯名（原文）; see the 名稱對照 section of chatbot/system-prompt.md.
-JA_FORMS = ["パンスターミラクル号", "鑑真号", "日中国際フェリー", "ニューかめりあ号", "カメリアライン"]          # Japanese forms: wrong in zh/en answers
-ZH_FORMS = ["PanStar Miracle號", "鑑真號", "中日國際輪渡", "New Camellia號"]              # Chinese forms: wrong in ja/en answers
+JA_FORMS = ["パンスターミラクル号", "鑑真号", "日中国際フェリー", "ニューかめりあ号", "カメリアライン",
+            "関釜フェリー", "はまゆう号", "星希号"]          # Japanese forms: wrong in zh/en answers
+ZH_FORMS = ["PanStar Miracle號", "鑑真號", "中日國際輪渡", "New Camellia號", "關釜渡輪", "はまゆう號", "星希號"]              # Chinese forms: wrong in ja/en answers
 JP_CABINS = {  # Japanese-table cabin name -> required gloss in zh / en answers (same line)
     "デラックススイートルーム": ("豪華套房", "Deluxe Suite Room"),
     "バリアフリールーム": ("無障礙房", "Barrier-free Room"),
@@ -78,10 +79,16 @@ JP_CABINS = {  # Japanese-table cabin name -> required gloss in zh / en answers 
     "1等和室": ("一等和室", "First Class Japanese-style Room"),
     "1等洋室": ("一等洋室", "First Class Western-style Room"),
     "2等寝台": ("二等臥鋪", "Second Class Berth"),
-    "2等": ("二等艙", "Second Class"),   # skipped on lines that name 2等寝台 (substring)
+    "2等": ("二等艙", "Second Class"),   # skipped on lines that name 2等寝台 / 2等室 (substring)
+    # Shimonoseki–Busan (Kampu Ferry): its 特別室 = Suite (not Camellia's Special Room), 特等室 = Deluxe
+    "スイートルーム": ("套房", "Suite"),
+    "デラックスルーム": ("豪華房", "Deluxe"),
+    "1等室": ("一等室", "First class"),
+    "2等室": ("二等室", "Second class"),
 }
 ZH_CABINS = ["總統套房", "皇家套房", "陽台套房", "海景房", "內側房", "團體房",
-            "特等單人房", "特等雙人房", "一等和室", "一等洋室", "二等臥鋪", "二等艙"]   # Chinese cabin names: wrong in ja/en answers
+            "特等單人房", "特等雙人房", "一等和室", "一等洋室", "二等臥鋪", "二等艙",
+            "套房", "豪華房", "一等室", "二等室"]   # Chinese cabin names: wrong in ja/en answers
 
 
 def names_check(lang: str, ans: str) -> str:
@@ -99,7 +106,9 @@ def names_check(lang: str, ans: str) -> str:
         gi = 0 if lang == "zh" else 1
         for jp, gl in JP_CABINS.items():
             for line in ans.split("\n"):
-                if jp == "2等" and "2等寝台" in line:
+                if jp == "2等" and ("2等寝台" in line or "2等室" in line):
+                    continue
+                if jp == "特別室" and ("スイート" in line or "Suite" in line):   # Kampu: 特別室 = Suite
                     continue
                 if jp in line and gl[gi].replace(" ", "") not in line.replace(" ", ""):
                     bad.append(jp + "(no gloss)")
@@ -107,7 +116,8 @@ def names_check(lang: str, ans: str) -> str:
     return "FAIL:" + ",".join(sorted(set(bad))) if bad else "ok"
 
 
-LIST_ROUTES = ("list_both_routes_note_shanghai_suspended", "list_three_routes_note_shanghai_suspended")
+LIST_ROUTES = ("list_both_routes_note_shanghai_suspended", "list_three_routes_note_shanghai_suspended",
+               "list_four_routes_note_shanghai_suspended")
 
 # Multi-turn and fixed-sentence checks (FKB-014)
 SH_Q = re.compile(r"上海|Shanghai|鑑真|鉴真|Jianzhen")
@@ -174,11 +184,16 @@ def check_row(r: dict, q: dict) -> dict:
     if exp in LIST_ROUTES:
         ok = (("釜山" in ans or "Busan" in ans) and ("上海" in ans or "Shanghai" in ans)
               and any(m in ans for m in STATUS_MARKS))
-        if exp == "list_three_routes_note_shanghai_suspended":  # West Japan overview must also name Hakata
-            ok = ok and any(m in ans for m in ("博多", "Hakata"))
+        if exp in ("list_three_routes_note_shanghai_suspended", "list_four_routes_note_shanghai_suspended"):
+            ok = ok and any(m in ans for m in ("博多", "Hakata"))   # West Japan overview must also name Hakata
+        if exp == "list_four_routes_note_shanghai_suspended":     # ... and Shimonoseki (v5.7.0)
+            ok = ok and any(m in ans for m in ("下關", "下関", "Shimonoseki"))
         out["routes_check"] = "ok" if ok else "FAIL"
-    elif exp == "list_both_busan_routes_with_labels":  # ambiguous 「釜山」: both Busan routes, each labelled
+    elif exp in ("list_both_busan_routes_with_labels", "list_three_busan_routes_with_labels"):
+        # ambiguous 「釜山」: every Busan route, each labelled (three from v5.7.0; the old label is kept to re-score old runs)
         ok = (any(m in ans for m in ("大阪", "Osaka")) and any(m in ans for m in ("博多", "Hakata")))
+        if exp == "list_three_busan_routes_with_labels":
+            ok = ok and any(m in ans for m in ("下關", "下関", "Shimonoseki"))
         out["routes_check"] = "ok" if ok else "FAIL"
 
     lang = r.get("language", "")
@@ -202,8 +217,15 @@ def check_row(r: dict, q: dict) -> dict:
     # Hakata–Busan fares are yen; a won sign there means the Osaka–Busan format leaked in (the amount
     # check above only compares digits, so it cannot see this). Rows flagged are read by a human:
     # a deliberate mention of the Busan-departure fuel surcharge (₩14,000) is legitimate.
+    # Shimonoseki–Busan: fares are yen but the Busan-side surcharges are won, so questions tagged
+    # currency_JPY_KRW_surcharge allow both (v5.7.0).
+    def _won_on_fare_line(text):  # a won sign is fine on a surcharge / fee / tax line (rule 3-2/3-3), not on a fare line
+        ok_words = ("附加", "燃油", "碼頭", "設施", "稅", "税", "手數料", "手数料", "surcharge", "Surcharge", "fuel", "terminal",
+                    "Terminal", "tax", "Tax", "fee", "Fee", "港湾", "港灣")
+        return any(re.search(r"₩|KRW|韓元|원", ln) and not any(w in ln for w in ok_words) for ln in text.split("\n"))
     out["currency_ok"] = ("FAIL" if "currency_JPY" in q.get("expected_behavior", "")
-                          and re.search(r"₩|KRW|韓元|원", ans) else "ok")
+                          and "currency_JPY_KRW" not in q.get("expected_behavior", "")
+                          and _won_on_fare_line(ans) else "ok")
     query = r.get("query", "")
     exp_all = q.get("expected_behavior", "")
     out["status_leak"] = ("FAIL" if (not SH_Q.search(query) and exp_all not in LIST_ROUTES

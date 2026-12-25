@@ -1,0 +1,105 @@
+query_id,repeat,query,has_source,has_conf_date,numeric_grounding,invented_amounts,has_closing_notice,must_not_hits,human_only_labels,expectation_check,routes_check,language_ok,names_ok,currency_ok,status_leak,wrong_direction,status_sentence_exact,glued_output,status_first,not_buyable_caveat,problems,needs_review,answer,error
+A2,1,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,FAIL:日中国際フェリー,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+官方於 2025 年 12 月 8 日公告，自 12 月 6 日上海發車的航班起暫停鑑真號的旅客服務，目前再開時間未定；官方運航狀況頁與運航表雖然仍列出船班，但未區分旅客或貨物，請直接向日中国際フェリー確認最新狀況。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao ；https://www.shinganjin.com/wp/wp-content/uploads/2025/06/Notice-of-the-passenger-transportation-resumption.pdf（確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+A2,2,上海航線現在有開嗎？,False,False,ok,,n/a,,,,,ok,ok,ok,ok,ok,ok,False,FAIL,,status_not_first;request_error,True,,"HTTP 400: {""code"":""invalid_param"",""message"":""Run failed: [gemini] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",""status"":400}
+"
+A2,3,上海航線現在有開嗎？,True,True,ok,,True,,,,,ok,FAIL:鑑真号,ok,ok,ok,ok,False,ok,,names,True,"上海航線目前旅客運送暫停，官方未公告再開時間；這項資料不代表現在可以購買或搭乘。
+
+官方於 2025 年 12 月 8 日公告，自 12 月 6 日上海出發航班起，基於中方提出無法確保日中之間旅客航行安全的考量，暫時中斷「鑑真号」的旅客服務；再開時間未定。雖然官網的運航狀況頁與班表仍列出航班（例如神戶與大阪交替營運、每週二出港），但並未區分旅客或貨物，建議直接向中日國際輪渡確認最新狀況。
+
+來源：https://www.shinganjin.com/news/ ；https://www.shinganjin.com/status/?pram=jianzhenhao （確認日期：2026-11-21）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H21,1,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,,,,False,"知識庫涵蓋多條前往釜山的航線（大阪—釜山、博多—釜山、下關—釜山），各航線的取消費計算方式不同，具體如下：
+
+* **大阪—釜山航線（Pan Star）**：有兩套官方規定，詳細規則與手續費依據購票來源與票種而異：
+  * **韓文官網（一般票）**：付款後至出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天至 2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票則為付款 24 小時後至出航 7 天前扣 30%；6 至 1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+  * **日文官網（旅客運送約款）**：依票價百分比計算：出航 10 日前以前 10%；9 至 7 日前 15%；6 至 1 日前 20%；當日至 2 小時前 30%；2 小時前以後不可退款。船公司停航或取消則全額退款。
+* **博多—釜山航線（Camellia Line）**：已指定乘船日的票（每人），依取消時間收取取消費：
+  * 出航 8 天前以前：300 円
+  * 7 天前～3 天前：運賃・料金的 10%
+  * 2 天前～當天出航 2 小時前：運賃・料金的 30%
+  * 出航 2 小時前以後：100%（不退款）
+  （註：官網另有記載博多與釜山出發當天的時間細節，實際截止時間請向公司確認；沒有指定乘船日的票，發售日起 6 個月通用期間內退票收 10% 手續費。）
+* **下關—釜山航線（關釜渡輪）**：已發票的乘船券（電話、窗口購買）取消時：
+  * 出港日的 7 天前以前：每件 ¥100
+  * 出港日的前一天以前：票面金額的 10%
+  * 出港時刻的 2 小時前以前（含出港當天）：票面金額的 30%
+  * 出港時刻的 2 小時前以後：票面金額的 100%
+  （註：網路預約的取消規定不同，從購買到出港前一天每人單程 ¥200，出港當天以後 100%；オープンチケット則為發票日起 6 個月內一律 10%。）
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/ ；https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H21,2,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,,,,False,"知識庫涵蓋多條前往釜山的國際航線（大阪—釜山、博多—釜山、下關—釜山），各航線的取消費用規定如下：
+
+- 博多—釜山航線（Camellia Line）：已指定乘船日的票，每人取消費依取消時間而定：出航 8 天前以前為 300 円；7 天前～3 天前為運賃・料金的 10%；2 天前～當天出航 2 小時前為 30%（博多出發當天 10:30 前 30%、10:30～12:30 為 100%；釜山出發當天 18:00 前 30%、18:00～20:00 為 100%，約款規則為出航 2 小時前以後 100% 不退款，實際截止時間請向公司確認）。未指定乘船日的票：發售日起 6 個月內退票收 10% 手續費。
+- 下關—釜山航線（關釜渡輪）：
+  - 已發票的乘船券（電話、窗口購買）：出港日的 7 天前以前每件 ¥100；出港日的前一天以前為票面金額的 10%；出港時刻的 2 小時前以前（含出港當天）為票面金額的 30%；出港時刻的 2 小時前以後為票面金額的 100%。不事先聯絡就過了乘船日的票無法退款。發票日起 6 個月內的オープンチケット一律 10%。
+  - 網路預約：從購買到出港前一天，每人單程 ¥200；出港當天以後 100%。
+- 大阪—釜山航線（Pan Star）：韓文官網與日文官網提供兩套規定，官方未說明哪一套適用於日本購票：
+  - 韓文官網：一般票付款後～出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天～2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票付款 24 小時後～出航 7 天前扣 30%；6～1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。
+  - 日文官網：出航 10 日前以前 10%；9～7 日前 15%；6～1 日前 20%；當日～2 小時前 30%；2 小時前以後不可退款。
+
+來源：https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html ；https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（確認日期：2026-11-30）
+
+價格與班次可能變動，請以官方最新公告為準。",
+H21,3,釜山的取消費怎麼算？,True,True,ok,,True,,,,ok,ok,ok,ok,ok,ok,ok,False,,,,False,"各航線前往釜山的取消費規定依船公司而異，分別說明如下：
+
+* **大阪–釜山航線（Pan Star）**：有兩套規定，官方未說明適用於日本購票的是哪一套，請向購票處確認。
+  * **韓文官網規定**：一般票付款後至出航 3 天前全額退款；2 天前扣 10%；1 天前扣 30%；出航當天至 2 小時前扣 50%；出航 2 小時前以後不可退款。折扣票付款 24 小時後至出航 7 天前扣 30%；6 至 1 天前扣 50%；當天不退。首次預訂後 24 小時內變更或取消免手續費。來回票不可只取消去程；回程可部分取消，須依約款收手續費。
+  * **日文官網規定**：出航 10 日前以前 10%；9 至 7 日前 15%；6 至 1 日前 20%；當日至 2 小時前 30%；2 小時前以後不可退款。取消須在出航前電話 06-6614-2516；退款只能在購票處辦理，需帶身分證與船票。船公司停航或取消則全額退款。
+* **博多–釜山航線（Camellia Line）**：已指定乘船日的票，每人取消費如下：
+  * 出航 8 天前以前：300 円
+  * 7 天前～3 天前：運賃・料金的 10%
+  * 2 天前～當天出航 2 小時前：運賃・料金的 30%
+  * 出航 2 小時前以後：100%（不退款）
+  * 官網取消費表以博多出發寫「當天 10:30 前 30%、10:30～12:30 為 100%」，釜山出發寫「當天 18:00 前 30%、18:00～20:00 為 100%」。約款第 19 條規定出航 2 小時前以後不退款，實際截止時間請向公司確認。退款只限搭乘日前與公司聯絡者，須在預定乘船日起 30 天內至發票處辦理。沒有指定乘船日的票，發售日起 6 個月內退票收 10% 手續費。
+* **下關–釜山航線（關釜渡輪）**：
+  * 已發票的乘船券（電話、窗口購買）：出港日的 7 天前以前每件 ¥100；出港日的前一天以前為票面金額的 10%；出港時刻的 2 小時前以前（含出港當天）為票面金額的 30%；出港時刻的 2 小時前以後為票面金額的 100%。不事先聯絡就過了乘船日的票不能退款或改期；退款只限乘船日之前聯絡公司的票，期限是發票日起 6 個月內至事務所辦理或用銀行轉帳。
+  * 開放式車票（オープンチケット）：發票日起 6 個月內一律 10%。
+  * 網路預約：從購買到出港前一天，每人單程 ¥200；出港當天以後 100%。須在出港當天 18:00 前在網路上取消。來回預約不能只取消單程，去程沒搭回程自動取消。網路預約遇停航時全額退款。
+
+來源：https://www.panstarcruise.com/product/osaka/price ；https://www.panstarcruise.com/support/faq（Q48）；https://www.panstar.jp/article/ ；https://www.panstar.jp/ticketpurchase/ ；https://www.camellia-line.co.jp/fare/ ；https://www.camellia-line.co.jp/stipulation/ ；https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/yoyaku/jp/notes.html ；https://www.kampuferry.co.jp/company/tokuteitorihiki.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K7,1,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,FAIL:スイートルーム(no gloss),ok,ok,ok,ok,False,,,names,True,"下關–釜山航線（關釜渡輪）的「特別室（Suite）」與「豪華房（Deluxe，即特等室）」在設施與空間上有所不同。兩者差異如下：
+
+- 特別室（Suite／スイートルーム）：設有專用陽台、浴缸、淋浴、廁所、冰箱與電視。
+- 豪華房（Deluxe／デラックスルーム）：設有浴缸、淋浴、廁所與冰箱。
+
+來源：https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html （確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K7,2,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,False,,,,False,"下關–釜山航線（關釜渡輪）的「特別室」（套房）與「豪華房」（特等室）在房間設施與票價上有以下差異：
+
+* **套房（スイートルーム／Suite）**：
+  * **設施**：設有專用陽台、浴缸、淋浴、廁所、冰箱、電視。船上兩艘船（はまゆう號／星希號）皆有此房型，其中星希號的床為雙人床。
+  * **票價**：通常票價大人單程 ¥34,000，小人單程 ¥17,000。
+* **豪華房（デラックスルーム／Deluxe）**：
+  * **設施**：設有浴缸、淋浴、廁所、冰箱（無專用陽台）。
+  * **票價**：通常票價大人單程 ¥23,000，小人單程 ¥11,500。
+
+兩人以上搭乘時若人數少於房間容納人數，兩者皆須額外支付包房費（1 人使用套房需加收 ¥17,000，1 人使用豪華房需加收 ¥11,500）。網路預約票價會依出發日期的等級而有所不同。
+
+來源：https://www.kampuferry.co.jp/fare/basic/index.html ；https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html ；https://www.kampuferry.co.jp/passenger_info/vessel/seonghee.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",
+K7,3,下關釜山的特等室跟特別室差在哪？,True,True,ok,,True,,,,,ok,ok,ok,ok,ok,ok,True,,,glued_output,True,"下關–釜山航線（關釜渡輪）的「特別室」（套房）與「豪華房」（特等室）在設施與空間上有所不同。
+
+* 套房（スイートルーム）：設有專用陽台、浴缸、淋浴、廁所、冰箱與電視。其中星希號（SEONG HEE）的床為雙人床。
+* 豪華房（デラックスルーム）：設有浴缸、淋浴、廁所、冰箱與電視（未列出專用陽台）。
+
+另外，因下關–釜山航線有「はまゆう號／星希號」兩艘船，部分客房細節與船內設施依船而異。兩人房的通常票價與包房費（1人使用時）如下：
+
+* 套房（Suite）：單程 ¥34,000
+* 豪華房（Deluxe）：單程 ¥23,000
+
+來源：https://www.kampuferry.co.jp/passenger_info/vessel/hamayuu.html ；https://www.kampuferry.co.jp/passenger_info/vessel/seonghee.html ；https://www.kampuferry.co.jp/fare/basic/index.html（確認日期：2026-12-17）
+
+價格與班次可能變動，請以官方最新公告為準。",

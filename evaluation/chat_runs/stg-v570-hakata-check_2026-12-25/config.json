@@ -1,0 +1,31 @@
+{
+  "run": "stg-v570-hakata-check",
+  "date": "2026-12-25",
+  "note": "is H1/H3 name-check failure random or a v5.7.0 regression",
+  "model_label": "unspecified",
+  "prompt_version": "unspecified",
+  "git": {
+    "commit": "bc27fa8",
+    "dirty": false
+  },
+  "target": "stg",
+  "repeat": 3,
+  "delay_s": 5.0,
+  "questions_file": "chatbot/test-conversations.csv",
+  "questions_sha256": "587887707f29de88",
+  "questions_run": [
+    "H1",
+    "H3",
+    "H13"
+  ],
+  "knowledge_files": {
+    "hakata-busan-camellia.md": "32ec9c3fa8d2d247",
+    "kansai-shanghai-shinganjin.md": "466da1784a151659",
+    "osaka-busan-panstar.md": "67d872284fc05106",
+    "overview-routes.md": "35992cedd9d871ae",
+    "shimonoseki-busan-kampu.md": "c71e5cd21aa540e1"
+  },
+  "completed_requests": 9,
+  "planned_requests": 9,
+  "stopped_early": null
+}
