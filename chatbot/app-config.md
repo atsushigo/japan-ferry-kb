@@ -2,17 +2,17 @@
 
 | Item | Value |
 |---|---|
-| App name | `Kansai Ferry Guide｜関西発フェリー案内`（description is trilingual EN/JA/ZH, ≤ 400 chars） |
+| App name | `Kansai Ferry Guide｜関西発フェリー案内`（description is trilingual EN/JA/ZH, 379 chars; the Dify edit dialog rejects more than 400, but a DSL import does not check it, so the 407-char version of 2026-12-25 only failed when saved by hand on PROD） |
 | App type | Chatflow |
 | Model provider | Google Gemini (API key is stored in Dify's model-provider settings, never in this repo) |
 | LLM | `gemini-3.5-flash-lite` (free tier). Comparison candidate `gemini-3.8-flash` is not usable for repeated tests on the free tier (20 requests/day), see [FKB-006](../docs/issues/FKB-006-llm-model-comparison-and-billing.md) |
-| System prompt | v5.6.0 deployed on PROD 2026-12-08 (STG #14), see [`system-prompt.md`](system-prompt.md) |
+| System prompt | v5.7.2 deployed on PROD 2026-12-25 (v5.6.0 on PROD 2026-12-08 before that), see [`system-prompt.md`](system-prompt.md) |
 | Embedding | `gemini-embedding-2` (**do not change**: scores and the 0.71 threshold depend on it) |
-| Retrieval | vector search, rerank off, **Top K 4 in the flow's retrieval node** (the DSL says `top_k: 4`; the recall tests used Top K 5), score threshold 0.71 (see the note under "Flow"; the DSL has no threshold field in the node). Knowledge base = `osaka-busan-panstar.md`, `kansai-shanghai-shinganjin.md`, `overview-routes.md` |
+| Retrieval | vector search, rerank off, **Top K 4 in the flow's retrieval node** (the DSL says `top_k: 4`; the recall tests used Top K 5), score threshold 0.71 (see the note under "Flow"; the DSL has no threshold field in the node). Knowledge base = `osaka-busan-panstar.md`, `kansai-shanghai-shinganjin.md`, `hakata-busan-camellia.md`, `shimonoseki-busan-kampu.md`, `overview-routes.md` |
 | Memory window | off |
 | LLM options | Grounding / URL context / Code execution = False (must stay off: answers come only from the knowledge base). Gemini 3 models expose no temperature setting |
 | Failed-call retry | **off, and published** (see "Publishing" below and [FKB-008](../docs/issues/FKB-008-glued-two-generations.md)) |
-| Opening statement / questions | trilingual greeting plus six buttons (the sixth is the Hakata–Busan fare), each button holds the zh / en / ja version of one question joined by spaces, see [`opening-questions.md`](opening-questions.md) |
+| Opening statement / questions | trilingual greeting (four routes since 2026-12-25) plus six buttons (the sixth is the Hakata–Busan fare), each button holds the zh / en / ja version of one question joined by spaces, see [`opening-questions.md`](opening-questions.md) |
 
 ## Flow
 

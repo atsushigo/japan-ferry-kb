@@ -4,7 +4,7 @@
 
 > 日本語版：[README.ja.md](README.ja.md)
 >
-> **狀態（2026-12-17）**：Phase 1 已完成，並已擴充到西日本第 1 階段——**博多–釜山（Camellia Line）已於 2026-12-08 上線**，目前涵蓋三條國際航線（提示詞 v5.6.0）。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證都已完成；開發與上線分成 STG／PROD 兩個環境（見 [`docs/environments.md`](docs/environments.md)）。仍有的限制見下方「已知限制」。
+> **狀態（2026-12-25）**：Phase 1 已完成，並已擴充到西日本第 2 階段——**博多–釜山（Camellia Line）已於 2026-12-08 上線，下關–釜山（關釜渡輪）已於 2026-12-25 上線**，目前涵蓋四條國際航線（提示詞 v5.7.2）。知識庫、召回調校、Dify 聊天機器人（Chatflow）、回答層自動測試與金額輸出驗證都已完成；開發與上線分成 STG／PROD 兩個環境（見 [`docs/environments.md`](docs/environments.md)）。仍有的限制見下方「已知限制」。
 
 ## 目錄
 
@@ -30,8 +30,9 @@
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理 Sunstar Line） | 官網未見停航公告，無法確認最新班表 | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戶 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客運送暫停中**（官方公告），官網班表矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
 | 博多 ⇄ 釜山 | カメリアライン「ニューかめりあ」（Camellia Line）；2026-12-08 上線 | 運航中，官網首頁無異常公告（2026-11-30 確認）；實際開航日以官網月曆為準 | [`knowledge/hakata-busan-camellia.md`](knowledge/hakata-busan-camellia.md) |
+| 下關 ⇄ 釜山 | 関釜フェリー（Kampu Ferry）「はまゆう」「星希」；2026-12-25 上線 | 運航中（2026-12-17 確認）；2026-12-30～2027-01-03 全部停航 | [`knowledge/shimonoseki-busan-kampu.md`](knowledge/shimonoseki-busan-kampu.md) |
 
-另有一份 [`knowledge/overview-routes.md`](knowledge/overview-routes.md) 航線總覽，讓「有哪些航線」這類概括問題能命中。目前涵蓋三條國際航線（大阪–釜山、大阪／神戶–上海、博多–釜山），國內航線（神戶–高松等）與下關–釜山等其他國際航線留到之後的階段。兩條「釜山」航線的標籤分別寫「大阪–釜山」與「博多–釜山」，問題只寫「釜山」時，回答會兩條都列出。博多航線的票價是日圓（¥），大阪–釜山是韓元（₩），回答不做匯率換算。
+另有一份 [`knowledge/overview-routes.md`](knowledge/overview-routes.md) 航線總覽，讓「有哪些航線」這類概括問題能命中。目前涵蓋四條國際航線（大阪–釜山、大阪／神戶–上海、博多–釜山、下關–釜山），國內航線（神戶–高松等）留到之後的階段。三條「釜山」航線的標籤分別寫「大阪–釜山」「博多–釜山」「下關–釜山」，問題只寫「釜山」時，回答會三條都列出。博多與下關航線的票價是日圓（¥），大阪–釜山是韓元（₩），回答不做匯率換算。
 
 ## 一張圖看懂回答流程
 
@@ -43,7 +44,7 @@
 |---|---|---|---|
 | 1 | 開始 → **知識檢索** | 把使用者的問題拿去知識庫做向量檢索，取最相關的 4 段；分數低於 **0.71** 的段落直接丟掉 | 閾值是用 24 題實測校準的，安全區間很窄（[發現 4](#這個專案發現了什麼)） |
 | 2 | **條件分支** | 有沒有檢索到段落？有 → 3；沒有 → 4 | 庫外問題不要交給 LLM 自由發揮 |
-| 3 | **LLM** | Gemini 3.5 Flash-Lite + 系統提示詞（v5.6.0），只准依檢索結果回答；「失敗時重試」關閉 | 規則與每條的依據見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；重試會造成兩段輸出拼接（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
+| 3 | **LLM** | Gemini 3.5 Flash-Lite + 系統提示詞（v5.7.2），只准依檢索結果回答；「失敗時重試」關閉 | 規則與每條的依據見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；重試會造成兩段輸出拼接（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
 | 4 | **直接回覆 2** | 固定的三語「知識庫沒有這項資料」訊息，附 3 個可以問的範例 | 這條路**完全不呼叫 LLM**，所以不可能編造；範例問題是為了補救閾值擋掉概括性問題（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)） |
 | 5 | **程式碼執行** | 金額檢查：找出回答中每個帶貨幣符號的金額，逐一比對檢索結果 | 提示詞只能降低錯價機率，這是不靠模型的把關（[FKB-007](docs/issues/FKB-007-nondeterministic-price-hallucination.md)、[FKB-013](docs/issues/FKB-013-output-amount-guardrail.md)） |
 | 6 | **條件分支 2** | 檢查結果 `verdict` 是不是 `pass`？是 → 7；否 → 8 | |
@@ -167,7 +168,7 @@ japan-ferry-kb/
 ## 重現步驟
 
 1. 依 [`docs/dify-setup.md`](docs/dify-setup.md) 設定模型供應商與知識庫（需自備 Gemini API key，**不要提交 key**）。
-2. 上傳 `knowledge/` 底下的文件（三條航線加總覽，共 4 份）。
+2. 上傳 `knowledge/` 底下的文件（四條航線加總覽，共 5 份）。
 3. 用 [`evaluation/questions.csv`](evaluation/questions.csv) 在 Dify「召回測試」逐題檢查，或用 `evaluation/run_recall.py` 自動跑。
 4. 依 [`chatbot/app-config.md`](chatbot/app-config.md) 建立聊天流，系統提示詞見 [`chatbot/system-prompt.md`](chatbot/system-prompt.md)；修改後要**按「發布更新」**，API 跑的是已發布版本。
 5. 在 `.env` 設定 `DIFY_APP_API_KEY`（參考 `.env.example`），用 `python evaluation/run_chat.py` 與 `score_chat.py` 跑回答層測試（日常用 `--smoke`）。
@@ -180,7 +181,7 @@ japan-ferry-kb/
 |---|---|---|
 | Phase 1 | 知識庫、召回調校、聊天機器人與系統提示、基本評測 | **完成** |
 | 西日本擴充 第 1 階段 | 博多–釜山（Camellia Line） | **完成**（2026-12-08 上線，[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)） |
-| 西日本擴充 第 2 階段 | 下關–釜山（關釜渡輪）等 | 調查中，尚未決定上線時間（[調查筆記](docs/expansion/routes/international/kampu-ferry.md)） |
+| 西日本擴充 第 2 階段 | 下關–釜山（關釜渡輪） | **完成**（2026-12-25 上線，[FKB-016](docs/issues/FKB-016-west-japan-expansion-kampu-and-maintenance.md)；同一份文件記錄資料過期的維護方式） |
 | Phase 2 | FastAPI 串接 Dify API、PostgreSQL、國內航線資料 | 未開始 |
 | Phase 3 以後 | 工作流程自動化、人工審核、品質評測、部署 | 未規劃細節 |
 

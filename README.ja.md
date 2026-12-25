@@ -4,7 +4,7 @@
 
 > 中文版：[README.md](README.md)
 >
-> **状況（2026-12-17）**：Phase 1 は完了し、西日本展開の第 1 段階も終えました。**博多–釜山（Camellia Line）を 2026-12-08 に公開**し、現在は 3 つの国際航路を扱います（プロンプト v5.6.0）。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証は完了。開発と公開は STG／PROD の 2 環境に分けています（[`docs/environments.md`](docs/environments.md)）。残る制限は下の「既知の制限」を参照してください。
+> **状況（2026-12-25）**：Phase 1 は完了し、西日本展開の第 2 段階まで終えました。**博多–釜山（Camellia Line）を 2026-12-08 に、下関–釜山（関釜フェリー）を 2026-12-25 に公開**し、現在は 4 つの国際航路を扱います（プロンプト v5.7.2）。ナレッジベース、検索（リトリーバル）の調整、Dify のチャットボット（Chatflow）、回答レベルの自動テスト、金額の出力検証は完了。開発と公開は STG／PROD の 2 環境に分けています（[`docs/environments.md`](docs/environments.md)）。残る制限は下の「既知の制限」を参照してください。
 > 問題と対応の経過は、Jira 形式で [`docs/issues/`](docs/issues/README.md) に 1 件ずつ記録しています（各ファイルは中国語、一覧には日本語の概要つき）。
 
 ## 目次
@@ -31,8 +31,9 @@
 | 大阪 ⇄ 釜山 | PANSTAR Cruise Ferry（日本代理店 サンスターライン） | 公式サイトに運休告知なし。最新の時刻表は確認できず | [`knowledge/osaka-busan-panstar.md`](knowledge/osaka-busan-panstar.md) |
 | 大阪／神戸 ⇄ 上海 | 日中国際フェリー「鑑真号」 | **旅客輸送を中断中**（公式告知）。公式サイトの運航表は矛盾 | [`knowledge/kansai-shanghai-shinganjin.md`](knowledge/kansai-shanghai-shinganjin.md) |
 | 博多 ⇄ 釜山 | カメリアライン「ニューかめりあ」（Camellia Line）。2026-12-08 公開 | 運航中。公式サイトのトップに異常告知なし（2026-11-30 確認）。実際の運航日は公式サイトのカレンダーで確認 | [`knowledge/hakata-busan-camellia.md`](knowledge/hakata-busan-camellia.md) |
+| 下関 ⇄ 釜山 | 関釜フェリー（Kampu Ferry）「はまゆう」「星希」。2026-12-25 公開 | 運航中（2026-12-17 確認）。2026-12-30〜2027-01-03 は全便運休 | [`knowledge/shimonoseki-busan-kampu.md`](knowledge/shimonoseki-busan-kampu.md) |
 
-ほかに、航路の概要をまとめた [`knowledge/overview-routes.md`](knowledge/overview-routes.md) があり、「どんな航路があるか」といった概括的な質問でも検索にヒットするようにしています。現在は 3 つの国際航路（大阪–釜山、大阪／神戸–上海、博多–釜山）が対象で、国内航路（神戸〜高松など）や下関–釜山などの国際航路は今後のフェーズで扱います。2 つの「釜山」航路はラベルを「大阪–釜山」「博多–釜山」と分けており、質問が「釜山」だけのときは両方を示します。博多航路の運賃は円（¥）、大阪–釜山はウォン（₩）で、為替換算はしません。
+ほかに、航路の概要をまとめた [`knowledge/overview-routes.md`](knowledge/overview-routes.md) があり、「どんな航路があるか」といった概括的な質問でも検索にヒットするようにしています。現在は 4 つの国際航路（大阪–釜山、大阪／神戸–上海、博多–釜山、下関–釜山）が対象で、国内航路（神戸〜高松など）は今後のフェーズで扱います。3 つの「釜山」航路はラベルを「大阪–釜山」「博多–釜山」「下関–釜山」と分けており、質問が「釜山」だけのときは 3 つすべてを示します。博多・下関航路の運賃は円（¥）、大阪–釜山はウォン（₩）で、為替換算はしません。
 
 ## 1 枚の図で分かる回答フロー
 
@@ -44,7 +45,7 @@
 |---|---|---|---|
 | 1 | 開始 → **知識検索**（画面：知識檢索） | ユーザーの質問でナレッジベースをベクトル検索し、関連度の高い 4 チャンクを取得。スコアが **0.71** 未満のチャンクは捨てる | 閾値は 24 問の実測で調整した。安全に使える範囲はとても狭い（[発見 4](#このプロジェクトで分かったこと)） |
 | 2 | **条件分岐**（画面：條件分支） | 検索結果があるか？ あり → 3、なし → 4 | 範囲外の質問を、LLM の自由な回答に任せない |
-| 3 | **LLM** | Gemini 3.5 Flash-Lite + システムプロンプト（v5.6.0）。検索結果だけで回答。「失敗時の再試行」はオフ | ルールと根拠は [`chatbot/system-prompt.md`](chatbot/system-prompt.md)。再試行が、2 回分の出力が連結される原因だった（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
+| 3 | **LLM** | Gemini 3.5 Flash-Lite + システムプロンプト（v5.7.2）。検索結果だけで回答。「失敗時の再試行」はオフ | ルールと根拠は [`chatbot/system-prompt.md`](chatbot/system-prompt.md)。再試行が、2 回分の出力が連結される原因だった（[FKB-008](docs/issues/FKB-008-glued-two-generations.md)） |
 | 4 | **回答**（画面：直接回覆 2） | 「ナレッジベースに情報がありません」という固定メッセージ（3 言語）と、試せる質問例 3 つ | このルートは **LLM を呼ばない**ので、でたらめな回答が生成されることがない。質問例は、閾値が概括的な質問を弾いてしまう問題への対策（[FKB-012](docs/issues/FKB-012-overview-questions-miss-threshold.md)） |
 | 5 | **コード実行**（画面：程式碼執行） | 金額チェック：回答中の通貨記号付きの金額をすべて取り出し、検索結果と照合 | プロンプトで下げられるのは誤りの確率まで。モデルに頼らず、コードで検証する最後の関門（[FKB-007](docs/issues/FKB-007-nondeterministic-price-hallucination.md)、[FKB-013](docs/issues/FKB-013-output-amount-guardrail.md)） |
 | 6 | **条件分岐 2**（画面：條件分支 2） | 判定結果 `verdict` が `pass` か？ はい → 7、いいえ → 8 | |
@@ -162,7 +163,7 @@ japan-ferry-kb/
 ## 再現手順
 
 1. [`docs/dify-setup.md`](docs/dify-setup.md) に従い、モデルプロバイダとナレッジベースを設定します（Gemini API キーは各自で用意。**キーをコミットしないこと**）。
-2. `knowledge/` の文書（3 航路＋概要の計 4 本）をアップロードします。
+2. `knowledge/` の文書（4 航路＋概要の計 5 本）をアップロードします。
 3. [`evaluation/questions.csv`](evaluation/questions.csv) を使い、Dify の「検索テスト」で 1 問ずつ確認するか、`evaluation/run_recall.py` で自動実行します。
 4. [`chatbot/app-config.md`](chatbot/app-config.md) に従ってチャットフローを作成します（システムプロンプトは [`chatbot/system-prompt.md`](chatbot/system-prompt.md)）。変更後は**必ず**「更新を公開」してください。API が実行するのは公開済みのバージョンです。
 5. `.env` に `DIFY_APP_API_KEY` を設定し（`.env.example` を参照）、`python evaluation/run_chat.py` と `score_chat.py` で回答テストを実行します（普段は `--smoke`）。
@@ -174,7 +175,7 @@ japan-ferry-kb/
 |---|---|---|
 | Phase 1 | ナレッジベース、検索の調整、チャットボットとシステムプロンプト、基本的な評価 | **完了** |
 | 西日本展開 フェーズ 1 | 博多–釜山（Camellia Line） | **完了**（2026-12-08 公開、[FKB-015](docs/issues/FKB-015-west-japan-expansion-hakata-busan.md)） |
-| 西日本展開 フェーズ 2 | 下関–釜山（関釜フェリー）など | 調査中。公開時期は未定（[調査メモ](docs/expansion/routes/international/kampu-ferry.md)） |
+| 西日本展開 フェーズ 2 | 下関–釜山（関釜フェリー） | **完了**（2026-12-25 公開、[FKB-016](docs/issues/FKB-016-west-japan-expansion-kampu-and-maintenance.md)。データの期限切れへの保守方法も同じ文書に記載） |
 | Phase 2 | FastAPI で Dify API と連携、PostgreSQL、国内航路のデータ | 未着手 |
 | Phase 3 以降 | ワークフロー自動化、人手による確認、品質評価、デプロイ | 詳細未定 |
 
