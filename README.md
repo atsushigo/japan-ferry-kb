@@ -2,9 +2,9 @@
 
 以 **Dify Cloud** 建立的「從大阪／神戶／博多出發的國際渡輪」知識庫聊天機器人。重點不只是做出聊天機器人，而是示範：**資料怎麼查證、怎麼整理、怎麼測試、怎麼在資料矛盾或過期時不讓機器人亂答**。
 
-[![解說影片（日語，約 3 分半）。點擊開啟播放頁](docs/assets/video/poster.jpg)](docs/assets/video/ferry-kb-intro-ja.mp4)
+[![解說影片（日語，約 3 分半）。點擊開啟播放頁](docs/assets/video/poster.jpg)](https://cdn.jsdelivr.net/gh/atsushigo/japan-ferry-kb@03bad4fcd0ae70e3b109cebe25c3490e8f80a2d4/docs/assets/video/ferry-kb-intro-ja.mp4)
 
-**▶ 解說影片（日語旁白、日文字幕，約 3 分半）**：點擊後會開啟影片播放頁。依序說明專案**目的**、**為什麼不讓 AI 直接回答**（3 個具體例子）、**回答流程**與**測試結果**。講解角色「ふぇりー船長」與語音（Windows 內建日語語音）皆為自動生成（AI）。
+**▶ 解說影片（日語旁白、日文字幕，約 3 分半）**：點擊後會開啟影片播放頁。依序說明專案**目的**、**為什麼不讓 AI 直接回答**（3 個具體例子）、**回答流程**與**測試結果**。講解角色「ふぇりー船長」與語音（Windows 內建日語語音）皆為自動生成（AI）。 影片檔（mp4、約 3.3MB）放在 [`docs/assets/video/`](docs/assets/video/)；播放連結使用公開 CDN（jsDelivr）。
 
 <details>
 <summary>影片章節（含時間）</summary>
